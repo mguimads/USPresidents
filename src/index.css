@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --color-presidential-parchment: #f5f0e6;
+  --color-presidential-charcoal: #2c2c2c;
+  --color-presidential-blue: #1e3a5f;
+  --color-presidential-blue-light: #2a5082;
+  --color-presidential-crimson: #8b2332;
+  --font-serif: "Libre Baskerville", Georgia, "Times New Roman", serif;
+  --font-sans: "Source Sans 3", system-ui, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+  --shadow-editorial: 0 1px 3px rgba(30, 58, 95, 0.08), 0 4px 12px rgba(30, 58, 95, 0.04);
+  --shadow-editorial-hover: 0 4px 16px rgba(30, 58, 95, 0.12), 0 8px 24px rgba(30, 58, 95, 0.06);
+}
+
+@layer base {
+  body {
+    margin: 0;
+  }
+
+  #root {
+    min-height: 100svh;
+  }
+}
+
+@layer utilities {
+  .shadow-editorial {
+    box-shadow: var(--shadow-editorial);
+  }
+
+  .shadow-editorial-hover {
+    box-shadow: var(--shadow-editorial-hover);
+  }
+}

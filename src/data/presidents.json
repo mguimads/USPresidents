@@ -1,0 +1,1716 @@
+[
+  {
+    "id": 1,
+    "number": 1,
+    "fullName": "George Washington",
+    "nickname": "Father of His Country",
+    "party": "Independent",
+    "era": "Founding Era",
+    "term": { "start": "1789", "end": "1797" },
+    "legacySummary": "Established the precedents of the presidency, guided the new nation through its formative years, and voluntarily relinquished power after two terms.",
+    "consensusRating": "Great",
+    "score": 93,
+    "scoreBreakdown": { "leadership": 97, "domesticPolicy": 85, "foreignPolicy": 90, "character": 98, "legacy": 99 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg",
+    "born": "February 22, 1732",
+    "died": "December 14, 1799",
+    "birthState": "Virginia (Colony)",
+    "vicePresidents": ["John Adams"],
+    "previousRole": "Commander-in-Chief of the Continental Army",
+    "notableQuote": "It is better to offer no excuse than a bad one.",
+    "keyAchievements": [
+      { "title": "Establishment of Presidential Precedents", "description": "Created the cabinet system, the two-term tradition, and the tone of executive leadership that shaped the office for centuries.", "year": "1789", "impact": "positive" },
+      { "title": "Neutrality Proclamation", "description": "Kept the young nation out of the French Revolutionary Wars, preserving American sovereignty and economic stability.", "year": "1793", "impact": "positive" },
+      { "title": "Whiskey Rebellion Suppression", "description": "Demonstrated federal authority by personally leading troops to suppress a tax revolt in western Pennsylvania.", "year": "1794", "impact": "positive" },
+      { "title": "Jay Treaty", "description": "Secured peace with Britain despite controversy, averting a potential second war the nation could not afford.", "year": "1795", "impact": "mixed" },
+      { "title": "Farewell Address", "description": "Warned against political factions, foreign entanglements, and sectionalism in a letter that became a foundational political document.", "year": "1796", "impact": "positive" }
+    ],
+    "controversies": [
+      "Owned over 300 enslaved people at Mount Vernon, a deep contradiction to the ideals of liberty he championed.",
+      "The Jay Treaty was deeply unpopular and seen as too favorable to Britain.",
+      "Suppression of the Whiskey Rebellion was viewed by some as excessive federal overreach."
+    ],
+    "funFacts": [
+      "He was the only president unanimously elected by the Electoral College — twice.",
+      "His teeth were not wooden but were made from hippopotamus ivory, gold, and other materials.",
+      "He never lived in the White House; the capital moved to Washington, D.C. after his presidency."
+    ],
+    "evaluation": "George Washington is nearly universally ranked as one of the greatest presidents. His decision to voluntarily step down after two terms established democratic norms that endured for 150 years. He navigated intense partisan divisions, kept the fragile new nation at peace, and built the institutional framework of the executive branch. His moral authority and restraint set the standard against which all subsequent presidents are measured."
+  },
+  {
+    "id": 2,
+    "number": 2,
+    "fullName": "John Adams",
+    "nickname": "Atlas of Independence",
+    "party": "Federalist",
+    "era": "Founding Era",
+    "term": { "start": "1797", "end": "1801" },
+    "legacySummary": "Defended American sovereignty during the Quasi-War with France and signed the controversial Alien and Sedition Acts amid rising partisan tensions.",
+    "consensusRating": "Above Average",
+    "score": 61,
+    "scoreBreakdown": { "leadership": 55, "domesticPolicy": 45, "foreignPolicy": 72, "character": 80, "legacy": 60 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/John_Adams_A18236.jpg",
+    "born": "October 30, 1735",
+    "died": "July 4, 1826",
+    "birthState": "Massachusetts (Colony)",
+    "vicePresidents": ["Thomas Jefferson"],
+    "previousRole": "Vice President of the United States",
+    "notableQuote": "Facts are stubborn things; and whatever may be our wishes, our inclinations, or the dictates of our passions, they cannot alter the state of facts and evidence.",
+    "keyAchievements": [
+      { "title": "Quasi-War Diplomacy", "description": "Avoided full-scale war with France through skillful diplomacy, sending a peace commission that secured the Convention of 1800.", "year": "1798", "impact": "positive" },
+      { "title": "Alien and Sedition Acts", "description": "Signed four laws restricting immigration and criminalizing criticism of the government, undermining First Amendment freedoms.", "year": "1798", "impact": "negative" },
+      { "title": "Midnight Judges Appointments", "description": "Appointed numerous federal judges in his final days, including John Marshall as Chief Justice, who shaped constitutional law for decades.", "year": "1801", "impact": "mixed" },
+      { "title": "Peaceful Transfer of Power", "description": "Accepted electoral defeat and peacefully transferred power to Jefferson, establishing a critical democratic precedent.", "year": "1801", "impact": "positive" }
+    ],
+    "controversies": [
+      "The Alien and Sedition Acts were widely condemned as authoritarian attacks on free speech and press freedom.",
+      "His presidency was marked by bitter rivalry with Thomas Jefferson, his own vice president.",
+      "Appointed 'midnight judges' in his final hours in office, seen as a partisan power grab."
+    ],
+    "funFacts": [
+      "He and Thomas Jefferson both died on July 4, 1826 — the 50th anniversary of the Declaration of Independence.",
+      "He was the first president to live in the White House, moving in before it was fully finished.",
+      "His last words were reportedly 'Thomas Jefferson still survives' — not knowing Jefferson had died hours earlier."
+    ],
+    "evaluation": "John Adams kept the nation out of a costly war with France and ensured the first peaceful transfer of power in American history. However, the Alien and Sedition Acts remain a significant stain on his record, representing a dangerous overreach of federal power. His independence from party pressures cost him politically but demonstrated principled leadership. He is generally regarded as a capable but flawed president."
+  },
+  {
+    "id": 3,
+    "number": 3,
+    "fullName": "Thomas Jefferson",
+    "nickname": "Man of the People",
+    "party": "Democratic-Republican",
+    "era": "Early Republic",
+    "term": { "start": "1801", "end": "1809" },
+    "legacySummary": "Doubled the size of the nation through the Louisiana Purchase and championed agrarian democracy and limited federal power.",
+    "consensusRating": "Great",
+    "score": 85,
+    "scoreBreakdown": { "leadership": 82, "domesticPolicy": 88, "foreignPolicy": 80, "character": 70, "legacy": 95 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Thomas_Jefferson_by_Rembrandt_Peale%2C_1800.jpg",
+    "born": "April 13, 1743",
+    "died": "July 4, 1826",
+    "birthState": "Virginia (Colony)",
+    "vicePresidents": ["Aaron Burr", "George Clinton"],
+    "previousRole": "Vice President of the United States; Author of the Declaration of Independence",
+    "notableQuote": "I cannot live without books.",
+    "keyAchievements": [
+      { "title": "Louisiana Purchase", "description": "Acquired 828,000 square miles from France for $15 million, doubling the nation's size and securing control of the Mississippi River.", "year": "1803", "impact": "positive" },
+      { "title": "Lewis and Clark Expedition", "description": "Commissioned the exploration of the western territories, mapping the continent and establishing American claims to the Pacific Northwest.", "year": "1804", "impact": "positive" },
+      { "title": "Embargo Act of 1807", "description": "Imposed a total trade embargo to avoid war with Britain and France, devastating the American economy and proving deeply unpopular.", "year": "1807", "impact": "negative" },
+      { "title": "Abolition of the Slave Trade", "description": "Signed legislation banning the importation of enslaved people, though enforcement was inconsistent.", "year": "1807", "impact": "positive" }
+    ],
+    "controversies": [
+      "Owned over 600 enslaved people throughout his life while writing 'all men are created equal.'",
+      "The Embargo Act caused severe economic hardship and was widely regarded as a policy failure.",
+      "His relationship with Sally Hemings, an enslaved woman, has been confirmed through DNA evidence."
+    ],
+    "funFacts": [
+      "He sold his personal library of 6,487 books to the government to restart the Library of Congress after the British burned it.",
+      "He designed his own home, Monticello, and the University of Virginia campus.",
+      "He died on July 4, 1826, the same day as John Adams and the 50th anniversary of the Declaration of Independence."
+    ],
+    "evaluation": "Thomas Jefferson's Louisiana Purchase ranks among the greatest presidential achievements, transforming the nation from a coastal republic into a continental power. His vision of an agrarian democracy and individual liberty shaped American political philosophy for generations. However, his personal ownership of enslaved people represents a profound moral contradiction. The disastrous Embargo Act also demonstrated the limits of his idealism when confronted with international power politics."
+  },
+  {
+    "id": 4,
+    "number": 4,
+    "fullName": "James Madison",
+    "nickname": "Father of the Constitution",
+    "party": "Democratic-Republican",
+    "era": "Early Republic",
+    "term": { "start": "1809", "end": "1817" },
+    "legacySummary": "Led the nation through the War of 1812 and co-authored the Federalist Papers that shaped constitutional interpretation.",
+    "consensusRating": "Above Average",
+    "score": 64,
+    "scoreBreakdown": { "leadership": 55, "domesticPolicy": 65, "foreignPolicy": 58, "character": 78, "legacy": 80 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/James_Madison.jpg",
+    "born": "March 16, 1751",
+    "died": "June 28, 1836",
+    "birthState": "Virginia (Colony)",
+    "vicePresidents": ["George Clinton", "Elbridge Gerry"],
+    "previousRole": "Secretary of State",
+    "notableQuote": "If men were angels, no government would be necessary.",
+    "keyAchievements": [
+      { "title": "War of 1812", "description": "Led the nation through a difficult war with Britain that ended in a draw but boosted American nationalism and independence.", "year": "1812", "impact": "mixed" },
+      { "title": "Treaty of Ghent", "description": "Ended the War of 1812 and restored pre-war borders, though it resolved none of the original disputes.", "year": "1814", "impact": "mixed" },
+      { "title": "Second Bank of the United States", "description": "Chartered the Second Bank to stabilize the economy after wartime financial chaos.", "year": "1816", "impact": "positive" }
+    ],
+    "controversies": [
+      "The burning of Washington, D.C. by British forces in 1814 was a national humiliation that reflected poor military preparedness.",
+      "He was widely criticized for entering the War of 1812 without adequate military preparation.",
+      "Owned enslaved people throughout his life despite his contributions to constitutional liberty."
+    ],
+    "funFacts": [
+      "At 5'4\" and under 100 pounds, he was the smallest president in American history.",
+      "He is the only president to have two vice presidents die in office.",
+      "His wife Dolley saved the famous portrait of George Washington when the British burned the White House."
+    ],
+    "evaluation": "James Madison's intellectual contributions to the Constitution and the Federalist Papers are unmatched, but his presidency was more uneven. The War of 1812 nearly proved disastrous, with the capital burned, yet the conflict's conclusion fostered a new wave of national pride. His second-term recovery and post-war economic stabilization helped redeem his record. He ranks as an above-average president whose pre-presidential legacy far outshines his time in office."
+  },
+  {
+    "id": 5,
+    "number": 5,
+    "fullName": "James Monroe",
+    "nickname": "Era of Good Feelings",
+    "party": "Democratic-Republican",
+    "era": "Early Republic",
+    "term": { "start": "1817", "end": "1825" },
+    "legacySummary": "Presided over a period of national unity and issued the Monroe Doctrine, warning European powers against further colonization in the Americas.",
+    "consensusRating": "Above Average",
+    "score": 63,
+    "scoreBreakdown": { "leadership": 60, "domesticPolicy": 58, "foreignPolicy": 78, "character": 65, "legacy": 70 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/James_Monroe_White_House_portrait_1819.jpg",
+    "born": "April 28, 1758",
+    "died": "July 4, 1831",
+    "birthState": "Virginia (Colony)",
+    "vicePresidents": ["Daniel D. Tompkins"],
+    "previousRole": "Secretary of State and Secretary of War",
+    "notableQuote": "National honor is the national property of the highest value.",
+    "keyAchievements": [
+      { "title": "Monroe Doctrine", "description": "Declared the Western Hemisphere closed to European colonization, becoming a cornerstone of American foreign policy for two centuries.", "year": "1823", "impact": "positive" },
+      { "title": "Missouri Compromise", "description": "Supported the compromise admitting Missouri as a slave state and Maine as free, temporarily defusing sectional tensions.", "year": "1820", "impact": "mixed" },
+      { "title": "Acquisition of Florida", "description": "Negotiated the Adams-Onís Treaty, acquiring Florida from Spain and defining the western boundary of the Louisiana Purchase.", "year": "1819", "impact": "positive" }
+    ],
+    "controversies": [
+      "The Missouri Compromise merely postponed the slavery crisis rather than resolving it.",
+      "The Panic of 1819 caused widespread economic hardship during his first term.",
+      "His 'Era of Good Feelings' masked deepening sectional and economic divisions."
+    ],
+    "funFacts": [
+      "He was the third president to die on July 4th (1831).",
+      "He ran nearly unopposed for re-election in 1820, receiving all but one electoral vote.",
+      "He was the last president of the 'Virginia Dynasty' — four of the first five presidents were Virginians."
+    ],
+    "evaluation": "James Monroe presided over a rare period of political calm and national expansion. The Monroe Doctrine became one of the most consequential foreign policy declarations in American history, shaping hemispheric relations for centuries. His acquisition of Florida and management of the Missouri Compromise showed pragmatic leadership. However, the Era of Good Feelings was superficial, and deeper divisions over slavery were only temporarily suppressed."
+  },
+  {
+    "id": 6,
+    "number": 6,
+    "fullName": "John Quincy Adams",
+    "nickname": "Old Man Eloquent",
+    "party": "Democratic-Republican",
+    "era": "Early Republic",
+    "term": { "start": "1825", "end": "1829" },
+    "legacySummary": "Advocated internal improvements and scientific advancement despite a contested election and opposition-dominated Congress.",
+    "consensusRating": "Above Average",
+    "score": 58,
+    "scoreBreakdown": { "leadership": 45, "domesticPolicy": 55, "foreignPolicy": 65, "character": 85, "legacy": 55 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/John_Quincy_Adams_by_Charles_Osgood.jpg",
+    "born": "July 11, 1767",
+    "died": "February 23, 1848",
+    "birthState": "Massachusetts",
+    "vicePresidents": ["John C. Calhoun"],
+    "previousRole": "Secretary of State",
+    "notableQuote": "If your actions inspire others to dream more, learn more, do more and become more, you are a leader.",
+    "keyAchievements": [
+      { "title": "National Infrastructure Vision", "description": "Proposed an ambitious system of national roads, canals, and a national university, though Congress blocked most of it.", "year": "1825", "impact": "mixed" },
+      { "title": "Erie Canal Completion", "description": "Supported infrastructure projects that facilitated westward expansion and economic growth.", "year": "1825", "impact": "positive" },
+      { "title": "Smithsonian Institution Advocacy", "description": "Championed science and education, later helping establish the Smithsonian Institution during his post-presidential Congressional career.", "year": "1826", "impact": "positive" }
+    ],
+    "controversies": [
+      "Won the presidency through the 'Corrupt Bargain' — a deal with Henry Clay after no candidate won an Electoral College majority.",
+      "His ambitious domestic agenda was blocked by a hostile Congress loyal to Andrew Jackson.",
+      "Critics called him an elitist out of touch with the common people."
+    ],
+    "funFacts": [
+      "He is the only president to serve in the House of Representatives after leaving office, where he served for 17 years.",
+      "He regularly swam naked in the Potomac River at dawn.",
+      "He collapsed on the floor of the House and died two days later — literally serving until his last breath."
+    ],
+    "evaluation": "John Quincy Adams was perhaps the most intellectually gifted president, with a visionary domestic agenda that was decades ahead of its time. His presidency was largely frustrated by political opposition, making it one of the least productive despite his brilliance. His greater legacy came before and after his presidency — as architect of the Monroe Doctrine and as an anti-slavery champion in Congress. He is rated above average largely for his character and vision rather than his presidential accomplishments."
+  },
+  {
+    "id": 7,
+    "number": 7,
+    "fullName": "Andrew Jackson",
+    "nickname": "Old Hickory",
+    "party": "Democrat",
+    "era": "Jacksonian Era",
+    "term": { "start": "1829", "end": "1837" },
+    "legacySummary": "Expanded executive power, destroyed the Second Bank, and forcibly relocated Native American tribes along the Trail of Tears.",
+    "consensusRating": "Average",
+    "score": 52,
+    "scoreBreakdown": { "leadership": 75, "domesticPolicy": 40, "foreignPolicy": 50, "character": 35, "legacy": 60 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Andrew_jackson_head.jpg",
+    "born": "March 15, 1767",
+    "died": "June 8, 1845",
+    "birthState": "South Carolina (Colony)",
+    "vicePresidents": ["John C. Calhoun", "Martin Van Buren"],
+    "previousRole": "U.S. Senator; Military Hero of the Battle of New Orleans",
+    "notableQuote": "The brave man inattentive to his duty, is worth little more to his country than the coward who deserts in the hour of danger.",
+    "keyAchievements": [
+      { "title": "Bank War", "description": "Vetoed the recharter of the Second Bank of the United States, destroying central banking and shifting financial power.", "year": "1832", "impact": "mixed" },
+      { "title": "Indian Removal Act", "description": "Signed the law forcing the relocation of tens of thousands of Native Americans, resulting in the Trail of Tears and thousands of deaths.", "year": "1830", "impact": "negative" },
+      { "title": "Nullification Crisis", "description": "Faced down South Carolina's attempt to nullify federal tariffs, preserving the Union and federal authority.", "year": "1832", "impact": "positive" },
+      { "title": "Expansion of Democracy", "description": "Championed voting rights for all white men regardless of property, though excluded women and people of color.", "year": "1829", "impact": "mixed" }
+    ],
+    "controversies": [
+      "The Trail of Tears resulted in the deaths of thousands of Cherokee, Choctaw, and other Native Americans during forced relocations.",
+      "His destruction of the Second Bank contributed to the Panic of 1837.",
+      "He was a slaveholder who owned about 150 enslaved people and fought against abolitionist efforts."
+    ],
+    "funFacts": [
+      "He was the first president to survive an assassination attempt — both of the assailant's pistols misfired.",
+      "He held a massive public inauguration party at the White House that turned into a drunken brawl.",
+      "He fought in at least 13 duels and carried two bullets in his body for most of his life."
+    ],
+    "evaluation": "Andrew Jackson was a transformative but deeply divisive president. His forceful leadership expanded democratic participation and preserved federal authority during the Nullification Crisis. However, the Indian Removal Act constitutes one of the most shameful episodes in American history, and his destruction of the National Bank contributed to economic instability. His expansion of executive power created the template for the modern 'strong' presidency, for better and worse."
+  },
+  {
+    "id": 8,
+    "number": 8,
+    "fullName": "Martin Van Buren",
+    "nickname": "Little Magician",
+    "party": "Democrat",
+    "era": "Jacksonian Era",
+    "term": { "start": "1837", "end": "1841" },
+    "legacySummary": "Presided over the Panic of 1837 and established the independent treasury system to separate government funds from private banks.",
+    "consensusRating": "Below Average",
+    "score": 35,
+    "scoreBreakdown": { "leadership": 40, "domesticPolicy": 30, "foreignPolicy": 35, "character": 45, "legacy": 30 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Martin_Van_Buren_edit.jpg",
+    "born": "December 5, 1782",
+    "died": "July 24, 1862",
+    "birthState": "New York",
+    "vicePresidents": ["Richard Mentor Johnson"],
+    "previousRole": "Vice President of the United States",
+    "notableQuote": "It is easier to do a job right than to explain why you didn't.",
+    "keyAchievements": [
+      { "title": "Independent Treasury System", "description": "Created a system separating government funds from private banks, a reform that lasted until the Federal Reserve era.", "year": "1840", "impact": "positive" },
+      { "title": "Panic of 1837 Response", "description": "Faced a severe economic depression but refused to provide direct government relief, adhering to laissez-faire principles.", "year": "1837", "impact": "negative" },
+      { "title": "Aroostook War Prevention", "description": "Defused a border dispute with Britain over Maine without resorting to armed conflict.", "year": "1839", "impact": "positive" }
+    ],
+    "controversies": [
+      "Widely blamed for the Panic of 1837, though it was largely caused by Jackson's bank policies.",
+      "Continued Jackson's Indian removal policies, including the Trail of Tears.",
+      "Criticized as an aristocratic dandy out of touch with common Americans."
+    ],
+    "funFacts": [
+      "He was the first president born as a U.S. citizen — all previous presidents were born as British subjects.",
+      "His first language was Dutch, making him the only president whose first language was not English.",
+      "The phrase 'OK' may have originated from his nickname 'Old Kinderhook.'"
+    ],
+    "evaluation": "Martin Van Buren was a masterful political organizer who helped build the modern Democratic Party, but his presidency was overshadowed by economic catastrophe. His refusal to intervene during the Panic of 1837 reflected prevailing economic orthodoxy but left millions suffering. The independent treasury system was a lasting institutional achievement. He is generally rated below average, though some of his failures were inherited rather than created."
+  },
+  {
+    "id": 9,
+    "number": 9,
+    "fullName": "William Henry Harrison",
+    "nickname": "Tippecanoe",
+    "party": "Whig",
+    "era": "Jacksonian Era",
+    "term": { "start": "1841", "end": "1841" },
+    "legacySummary": "Delivered the longest inaugural address in history and died just 31 days into office, the shortest presidency on record.",
+    "consensusRating": "Poor",
+    "score": 18,
+    "scoreBreakdown": { "leadership": 20, "domesticPolicy": 10, "foreignPolicy": 10, "character": 40, "legacy": 15 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/William_Henry_Harrison_daguerreotype_edit.jpg",
+    "born": "February 9, 1773",
+    "died": "April 4, 1841",
+    "birthState": "Virginia",
+    "vicePresidents": ["John Tyler"],
+    "previousRole": "U.S. Senator; Military Governor of Indiana Territory",
+    "notableQuote": "There is nothing more corrupting, nothing more destructive of the noblest and finest feelings of our nature, than the exercise of unlimited power.",
+    "keyAchievements": [
+      { "title": "Longest Inaugural Address", "description": "Delivered a nearly two-hour inaugural speech in cold rain without a coat, contributing to the illness that killed him.", "year": "1841", "impact": "negative" },
+      { "title": "Presidential Succession Precedent", "description": "His death established the first test of presidential succession, though he did not live to shape its outcome.", "year": "1841", "impact": "mixed" }
+    ],
+    "controversies": [
+      "His 31-day presidency left no substantive policy record to evaluate.",
+      "His 'Log Cabin and Hard Cider' campaign was one of the first major exercises in political image-making over substance."
+    ],
+    "funFacts": [
+      "His inaugural address was 8,445 words — the longest ever — and he spoke for nearly two hours in freezing rain.",
+      "He was the grandfather of Benjamin Harrison, the 23rd president.",
+      "He was the first president to die in office and served the shortest term of any president."
+    ],
+    "evaluation": "William Henry Harrison's presidency is impossible to evaluate on policy grounds, as he died just 31 days after taking office. His greatest impact was inadvertent: his death created the first presidential succession crisis, which John Tyler resolved by asserting full presidential authority. Harrison's campaign, however, pioneered modern political marketing with its 'Log Cabin and Hard Cider' imagery."
+  },
+  {
+    "id": 10,
+    "number": 10,
+    "fullName": "John Tyler",
+    "nickname": "His Accidency",
+    "party": "Whig",
+    "era": "Jacksonian Era",
+    "term": { "start": "1841", "end": "1845" },
+    "legacySummary": "First vice president to succeed a deceased president, annexed Texas, and was expelled from his own party for vetoing Whig legislation.",
+    "consensusRating": "Below Average",
+    "score": 32,
+    "scoreBreakdown": { "leadership": 35, "domesticPolicy": 25, "foreignPolicy": 40, "character": 30, "legacy": 35 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/John_Tyler%2C_Jr.jpg",
+    "born": "March 29, 1790",
+    "died": "January 18, 1862",
+    "birthState": "Virginia",
+    "vicePresidents": [],
+    "previousRole": "Vice President of the United States",
+    "notableQuote": "Wealth can only be accumulated by the earnings of industry and the savings of frugality.",
+    "keyAchievements": [
+      { "title": "Presidential Succession Precedent", "description": "Asserted that a vice president who succeeds a dead president holds full presidential power, not merely acting authority.", "year": "1841", "impact": "positive" },
+      { "title": "Annexation of Texas", "description": "Pushed through the annexation of Texas just days before leaving office, expanding American territory but inflaming the slavery debate.", "year": "1845", "impact": "mixed" },
+      { "title": "Webster-Ashburton Treaty", "description": "Resolved border disputes with Britain along the Maine-Canada boundary, avoiding potential conflict.", "year": "1842", "impact": "positive" }
+    ],
+    "controversies": [
+      "Was expelled from his own Whig Party after vetoing bank legislation, becoming a president without a party.",
+      "Later sided with the Confederacy during the Civil War and was elected to the Confederate Congress.",
+      "His push for Texas annexation intensified the slavery crisis and helped precipitate the Mexican-American War."
+    ],
+    "funFacts": [
+      "He fathered 15 children — more than any other president.",
+      "He has a grandson who was still alive in the 2020s, despite Tyler being born in 1790.",
+      "He is the only president to have his death not officially recognized by the U.S. government, as he had joined the Confederacy."
+    ],
+    "evaluation": "John Tyler's most enduring contribution was establishing the precedent that vice presidents who succeed fallen presidents hold full executive authority. His presidency was otherwise marked by conflict with Congress and his own party. The annexation of Texas was consequential but controversial. His later support of the Confederacy permanently tarnished his historical reputation."
+  },
+  {
+    "id": 11,
+    "number": 11,
+    "fullName": "James K. Polk",
+    "nickname": "Young Hickory",
+    "party": "Democrat",
+    "era": "Antebellum Era",
+    "term": { "start": "1845", "end": "1849" },
+    "legacySummary": "Achieved all four of his stated territorial goals, expanding the nation to the Pacific through war with Mexico.",
+    "consensusRating": "Above Average",
+    "score": 68,
+    "scoreBreakdown": { "leadership": 80, "domesticPolicy": 60, "foreignPolicy": 75, "character": 55, "legacy": 70 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/JKP.jpg",
+    "born": "November 2, 1795",
+    "died": "June 15, 1849",
+    "birthState": "North Carolina",
+    "vicePresidents": ["George M. Dallas"],
+    "previousRole": "Governor of Tennessee; Speaker of the House",
+    "notableQuote": "No president who performs his duties faithfully and conscientiously can have any leisure.",
+    "keyAchievements": [
+      { "title": "Mexican-American War Victory", "description": "Waged war against Mexico, resulting in the acquisition of California, Nevada, Utah, and parts of several other states.", "year": "1846", "impact": "mixed" },
+      { "title": "Oregon Territory Settlement", "description": "Negotiated the Oregon Treaty with Britain, establishing the 49th parallel as the U.S.-Canada border.", "year": "1846", "impact": "positive" },
+      { "title": "Walker Tariff", "description": "Reduced tariffs significantly, promoting free trade and economic growth.", "year": "1846", "impact": "positive" },
+      { "title": "Independent Treasury Restoration", "description": "Re-established the Independent Treasury system that Van Buren had created.", "year": "1846", "impact": "positive" }
+    ],
+    "controversies": [
+      "The Mexican-American War was seen by many — including Abraham Lincoln — as an unjust war of aggression.",
+      "Territorial gains reignited the slavery debate, directly leading to the crisis of the 1850s.",
+      "He was a slaveholder who secretly purchased enslaved people while in office."
+    ],
+    "funFacts": [
+      "He is the only president to have served as Speaker of the House before becoming president.",
+      "He pledged to serve only one term and kept that promise, dying just three months after leaving office.",
+      "He was the youngest president at that time, taking office at age 49."
+    ],
+    "evaluation": "James K. Polk was one of the most effective presidents at achieving his stated goals. He set four major objectives — acquiring California, settling the Oregon boundary, lowering tariffs, and establishing an independent treasury — and accomplished all four in a single term. However, the Mexican-American War was controversial and its territorial spoils poured gasoline on the slavery fire. He is widely ranked as one of the most effective one-term presidents."
+  },
+  {
+    "id": 12,
+    "number": 12,
+    "fullName": "Zachary Taylor",
+    "nickname": "Old Rough and Ready",
+    "party": "Whig",
+    "era": "Antebellum Era",
+    "term": { "start": "1849", "end": "1850" },
+    "legacySummary": "A Mexican War hero who died in office amid fierce debates over slavery in newly acquired territories.",
+    "consensusRating": "Below Average",
+    "score": 36,
+    "scoreBreakdown": { "leadership": 40, "domesticPolicy": 30, "foreignPolicy": 35, "character": 50, "legacy": 25 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Zachary_Taylor_restored_and_cropped.jpg",
+    "born": "November 24, 1784",
+    "died": "July 9, 1850",
+    "birthState": "Virginia",
+    "vicePresidents": ["Millard Fillmore"],
+    "previousRole": "Major General, U.S. Army",
+    "notableQuote": "I have always done my duty. I am ready to die. My only regret is for the friends I leave behind me.",
+    "keyAchievements": [
+      { "title": "Opposition to Compromise of 1850", "description": "Resisted congressional compromise on slavery expansion, favoring direct admission of California as a free state.", "year": "1850", "impact": "mixed" },
+      { "title": "Clayton-Bulwer Treaty", "description": "Negotiated an agreement with Britain to jointly control any future canal across Central America.", "year": "1850", "impact": "positive" }
+    ],
+    "controversies": [
+      "Despite being a slaveholder himself, he opposed the expansion of slavery into new territories, angering both sides.",
+      "His sudden death led to conspiracy theories about poisoning, though modern analysis found no evidence.",
+      "He had no political experience before becoming president."
+    ],
+    "funFacts": [
+      "He never voted in an election before his own presidential race because he moved too frequently as a military officer.",
+      "His horse, Old Whitey, grazed on the White House lawn and visitors would pluck hairs from its tail as souvenirs.",
+      "He wore plain farmer's clothes and was once mistaken for a common old man by visitors to his camp."
+    ],
+    "evaluation": "Zachary Taylor's presidency was too short to leave a major mark, though his stance against the expansion of slavery showed unexpected moral courage for a slaveholder. His death after just 16 months in office prevented him from shaping the compromise that his successor would enact. Military heroism brought him to office, but he had virtually no political experience to draw upon."
+  },
+  {
+    "id": 13,
+    "number": 13,
+    "fullName": "Millard Fillmore",
+    "nickname": "The American Louis Philippe",
+    "party": "Whig",
+    "era": "Antebellum Era",
+    "term": { "start": "1850", "end": "1853" },
+    "legacySummary": "Signed the Compromise of 1850 including the Fugitive Slave Act and opened trade with Japan through Commodore Perry.",
+    "consensusRating": "Below Average",
+    "score": 30,
+    "scoreBreakdown": { "leadership": 30, "domesticPolicy": 25, "foreignPolicy": 40, "character": 35, "legacy": 25 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Millard_Fillmore-Edit1.jpg",
+    "born": "January 7, 1800",
+    "died": "March 8, 1874",
+    "birthState": "New York",
+    "vicePresidents": [],
+    "previousRole": "Vice President of the United States",
+    "notableQuote": "An honorable defeat is better than a dishonorable victory.",
+    "keyAchievements": [
+      { "title": "Compromise of 1850", "description": "Signed legislation that temporarily preserved the Union by admitting California as a free state while strengthening the Fugitive Slave Act.", "year": "1850", "impact": "mixed" },
+      { "title": "Perry Expedition to Japan", "description": "Authorized Commodore Matthew Perry's mission to open Japan to Western trade, ending over 200 years of Japanese isolation.", "year": "1852", "impact": "positive" },
+      { "title": "Fugitive Slave Act Enforcement", "description": "Vigorously enforced the Fugitive Slave Act, requiring northern states to return escaped enslaved people, infuriating abolitionists.", "year": "1850", "impact": "negative" }
+    ],
+    "controversies": [
+      "The Fugitive Slave Act was one of the most reviled laws in American history and radicalized the abolitionist movement.",
+      "Later ran for president on the anti-immigrant Know-Nothing Party ticket in 1856.",
+      "His enforcement of the Fugitive Slave Act deepened sectional divisions."
+    ],
+    "funFacts": [
+      "He was the last Whig president — the party collapsed during his tenure.",
+      "He installed the first bathtub and the first kitchen stove in the White House.",
+      "He was a self-educated man who rose from extreme poverty in a log cabin."
+    ],
+    "evaluation": "Millard Fillmore's signing of the Compromise of 1850 temporarily preserved the Union but at the moral cost of the Fugitive Slave Act, which only deepened the divisions it sought to resolve. His opening of Japan to Western trade proved historically significant. He is generally ranked among the below-average presidents for his failure to confront the fundamental moral crisis of slavery."
+  },
+  {
+    "id": 14,
+    "number": 14,
+    "fullName": "Franklin Pierce",
+    "nickname": "Young Hickory of the Granite Hills",
+    "party": "Democrat",
+    "era": "Antebellum Era",
+    "term": { "start": "1853", "end": "1857" },
+    "legacySummary": "Signed the Kansas-Nebraska Act, reopening the slavery question and accelerating sectional conflict toward civil war.",
+    "consensusRating": "Poor",
+    "score": 20,
+    "scoreBreakdown": { "leadership": 18, "domesticPolicy": 12, "foreignPolicy": 25, "character": 30, "legacy": 15 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Mathew_Brady%2C_Franklin_Pierce%2C_circa_1855.jpg",
+    "born": "November 23, 1804",
+    "died": "October 8, 1869",
+    "birthState": "New Hampshire",
+    "vicePresidents": ["William R. King"],
+    "previousRole": "U.S. Senator; Brigadier General in the Mexican-American War",
+    "notableQuote": "The storm of frenzy and faction must inevitably dash itself in vain against the unshaken rock of the Constitution.",
+    "keyAchievements": [
+      { "title": "Kansas-Nebraska Act", "description": "Signed the act that repealed the Missouri Compromise, allowing popular sovereignty on slavery and triggering violent conflict in Kansas.", "year": "1854", "impact": "negative" },
+      { "title": "Gadsden Purchase", "description": "Acquired southern Arizona and New Mexico from Mexico, completing the continental boundaries of the lower 48 states.", "year": "1853", "impact": "positive" },
+      { "title": "Ostend Manifesto", "description": "Supported a secret plan to acquire Cuba from Spain, which was leaked and widely condemned as proslavery imperialism.", "year": "1854", "impact": "negative" }
+    ],
+    "controversies": [
+      "The Kansas-Nebraska Act led directly to 'Bleeding Kansas,' a prelude to the Civil War.",
+      "His proslavery sympathies alienated northern Democrats and helped create the Republican Party.",
+      "He struggled with alcoholism throughout his presidency."
+    ],
+    "funFacts": [
+      "He memorized his entire inaugural address and delivered it without notes.",
+      "His vice president, William R. King, died just 45 days into his term and was never replaced.",
+      "He is the only elected president who sought but was denied renomination by his own party."
+    ],
+    "evaluation": "Franklin Pierce is consistently ranked among the worst presidents. The Kansas-Nebraska Act was a catastrophic policy failure that reopened the slavery question, destroyed the Whig Party, created the Republican Party, and accelerated the nation toward civil war. His proslavery sympathies and personal struggles with alcohol further diminished his effectiveness. The Gadsden Purchase was his only lasting positive achievement."
+  },
+  {
+    "id": 15,
+    "number": 15,
+    "fullName": "James Buchanan",
+    "nickname": "Old Public Functionary",
+    "party": "Democrat",
+    "era": "Antebellum Era",
+    "term": { "start": "1857", "end": "1861" },
+    "legacySummary": "Failed to prevent Southern secession as the nation fractured on the eve of the Civil War, widely regarded as among the weakest presidents.",
+    "consensusRating": "Poor",
+    "score": 12,
+    "scoreBreakdown": { "leadership": 10, "domesticPolicy": 8, "foreignPolicy": 15, "character": 20, "legacy": 10 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/James_Buchanan.jpg",
+    "born": "April 23, 1791",
+    "died": "June 1, 1868",
+    "birthState": "Pennsylvania",
+    "vicePresidents": ["John C. Breckinridge"],
+    "previousRole": "Secretary of State; Minister to the United Kingdom",
+    "notableQuote": "Whatever the result may be, I shall carry to my grave the consciousness that I at least meant well for my country.",
+    "keyAchievements": [
+      { "title": "Dred Scott Endorsement", "description": "Inappropriately lobbied Supreme Court justices and endorsed the Dred Scott decision, which declared enslaved people had no rights.", "year": "1857", "impact": "negative" },
+      { "title": "Lecompton Constitution Crisis", "description": "Supported the fraudulent proslavery Lecompton constitution for Kansas, splitting his own party.", "year": "1858", "impact": "negative" },
+      { "title": "Inaction on Secession", "description": "Declared secession illegal but also claimed the federal government had no authority to prevent it, paralyzing the response.", "year": "1860", "impact": "negative" }
+    ],
+    "controversies": [
+      "His inaction as Southern states seceded is widely considered the greatest failure of presidential leadership in American history.",
+      "He lobbied the Supreme Court on the Dred Scott case, a severe breach of the separation of powers.",
+      "He allowed his cabinet members to transfer weapons and funds to Southern states before secession."
+    ],
+    "funFacts": [
+      "He is the only president who never married.",
+      "He had a condition that caused one eye to look straight ahead and the other to the side, so he would tilt his head.",
+      "He was 65 when inaugurated, the oldest president until Ronald Reagan."
+    ],
+    "evaluation": "James Buchanan is almost universally ranked as the worst or second-worst president. His catastrophic inaction as the Union dissolved, his interference in the Dred Scott case, and his support for proslavery forces in Kansas all contributed directly to the outbreak of the Civil War. Despite extensive diplomatic experience, he proved wholly unable to meet the existential crisis facing the nation. His presidency stands as a cautionary tale of how timidity and moral cowardice can prove more destructive than active malice."
+  },
+  {
+    "id": 16,
+    "number": 16,
+    "fullName": "Abraham Lincoln",
+    "nickname": "Honest Abe",
+    "party": "Republican",
+    "era": "Civil War & Reconstruction",
+    "term": { "start": "1861", "end": "1865" },
+    "legacySummary": "Preserved the Union through the Civil War, issued the Emancipation Proclamation, and laid the groundwork for abolition.",
+    "consensusRating": "Great",
+    "score": 97,
+    "scoreBreakdown": { "leadership": 99, "domesticPolicy": 92, "foreignPolicy": 88, "character": 98, "legacy": 100 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+    "born": "February 12, 1809",
+    "died": "April 15, 1865",
+    "birthState": "Kentucky",
+    "vicePresidents": ["Hannibal Hamlin", "Andrew Johnson"],
+    "previousRole": "U.S. Representative from Illinois",
+    "notableQuote": "Nearly all men can stand adversity, but if you want to test a man's character, give him power.",
+    "keyAchievements": [
+      { "title": "Emancipation Proclamation", "description": "Declared freedom for enslaved people in Confederate states, transforming the war into a fight for human liberty.", "year": "1863", "impact": "positive" },
+      { "title": "Preservation of the Union", "description": "Led the nation through the Civil War, keeping the United States intact through its greatest existential crisis.", "year": "1865", "impact": "positive" },
+      { "title": "Gettysburg Address", "description": "Delivered a brief but transformative speech redefining the purpose of the war and the meaning of American democracy.", "year": "1863", "impact": "positive" },
+      { "title": "Thirteenth Amendment", "description": "Championed the constitutional amendment that permanently abolished slavery in the United States.", "year": "1865", "impact": "positive" },
+      { "title": "Homestead Act", "description": "Signed legislation granting 160-acre plots of public land to settlers, accelerating westward expansion.", "year": "1862", "impact": "positive" }
+    ],
+    "controversies": [
+      "Suspended habeas corpus during the war, allowing the detention of thousands without trial.",
+      "His Reconstruction plans were considered too lenient by Radical Republicans.",
+      "The Emancipation Proclamation only freed enslaved people in Confederate states, not border states loyal to the Union."
+    ],
+    "funFacts": [
+      "At 6'4\", he remains the tallest president in American history.",
+      "He is the only president to hold a patent — for a device to lift boats over shoals.",
+      "He was a champion wrestler in his youth, reportedly losing only one match out of roughly 300."
+    ],
+    "evaluation": "Abraham Lincoln is consistently ranked as the greatest or second-greatest American president. He preserved the Union through its most catastrophic crisis, issued the Emancipation Proclamation that began the end of slavery, and articulated a vision of democratic government that resonates worldwide. His leadership combined moral conviction with political pragmatism, and his assassination made him a martyr whose legacy transcended politics. No other president faced comparable challenges or rose to meet them with such skill."
+  },
+  {
+    "id": 17,
+    "number": 17,
+    "fullName": "Andrew Johnson",
+    "nickname": "The Tennessee Tailor",
+    "party": "National Union",
+    "era": "Civil War & Reconstruction",
+    "term": { "start": "1865", "end": "1869" },
+    "legacySummary": "Implemented a lenient Reconstruction policy, clashed with Radical Republicans, and became the first president impeached by the House.",
+    "consensusRating": "Poor",
+    "score": 15,
+    "scoreBreakdown": { "leadership": 12, "domesticPolicy": 10, "foreignPolicy": 25, "character": 15, "legacy": 12 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Andrew_Johnson_photo_portrait_head_and_shoulders%2C_c1870-1880-Edit1.jpg",
+    "born": "December 29, 1808",
+    "died": "July 31, 1875",
+    "birthState": "North Carolina",
+    "vicePresidents": [],
+    "previousRole": "Vice President; Military Governor of Tennessee",
+    "notableQuote": "Honest conviction is my courage; the Constitution is my guide.",
+    "keyAchievements": [
+      { "title": "Alaska Purchase", "description": "Approved Secretary Seward's purchase of Alaska from Russia for $7.2 million, mocked as 'Seward's Folly' but later recognized as a masterstroke.", "year": "1867", "impact": "positive" },
+      { "title": "First Presidential Impeachment", "description": "Impeached by the House for violating the Tenure of Office Act; acquitted by the Senate by a single vote.", "year": "1868", "impact": "negative" },
+      { "title": "Lenient Reconstruction", "description": "Vetoed civil rights legislation and allowed former Confederates to regain power, undermining protections for freed enslaved people.", "year": "1866", "impact": "negative" }
+    ],
+    "controversies": [
+      "His vetoes of civil rights legislation and opposition to the Fourteenth Amendment emboldened white supremacist violence across the South.",
+      "He was impeached by the House and narrowly avoided removal.",
+      "His Reconstruction policies effectively abandoned freed Black Americans to their former enslavers."
+    ],
+    "funFacts": [
+      "He never attended school and was taught to read by his wife.",
+      "He was the only sitting senator from a Confederate state to remain loyal to the Union.",
+      "He later returned to the Senate, the only former president to do so."
+    ],
+    "evaluation": "Andrew Johnson is ranked among the worst presidents for his obstruction of Reconstruction and his racist opposition to civil rights for freed enslaved people. His lenient policies toward the defeated South allowed the reimposition of near-slavery conditions through Black Codes and laid the groundwork for a century of Jim Crow segregation. The Alaska Purchase was a genuine achievement, but it cannot offset the profound damage his presidency inflicted on the cause of racial justice."
+  },
+  {
+    "id": 18,
+    "number": 18,
+    "fullName": "Ulysses S. Grant",
+    "nickname": "Unconditional Surrender",
+    "party": "Republican",
+    "era": "Civil War & Reconstruction",
+    "term": { "start": "1869", "end": "1877" },
+    "legacySummary": "Championed civil rights enforcement during Reconstruction while his administration was marred by widespread corruption scandals.",
+    "consensusRating": "Average",
+    "score": 48,
+    "scoreBreakdown": { "leadership": 50, "domesticPolicy": 55, "foreignPolicy": 45, "character": 40, "legacy": 50 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Ulysses_S._Grant_1870-1880.jpg",
+    "born": "April 27, 1822",
+    "died": "July 23, 1885",
+    "birthState": "Ohio",
+    "vicePresidents": ["Schuyler Colfax", "Henry Wilson"],
+    "previousRole": "Commanding General of the U.S. Army",
+    "notableQuote": "The art of war is simple enough. Find out where your enemy is. Get at him as soon as you can. Strike him as hard as you can, and keep moving on.",
+    "keyAchievements": [
+      { "title": "Fifteenth Amendment Ratification", "description": "Championed the amendment prohibiting racial discrimination in voting rights.", "year": "1870", "impact": "positive" },
+      { "title": "Ku Klux Klan Suppression", "description": "Used federal troops to suppress the KKK and enforce civil rights in the South through the Enforcement Acts.", "year": "1871", "impact": "positive" },
+      { "title": "Treaty of Washington", "description": "Peacefully resolved disputes with Britain over Civil War damages and Canadian border issues.", "year": "1871", "impact": "positive" },
+      { "title": "Corruption Scandals", "description": "His administration was plagued by scandals including Credit Mobilier and the Whiskey Ring, though Grant was not personally implicated.", "year": "1875", "impact": "negative" }
+    ],
+    "controversies": [
+      "Numerous corruption scandals within his administration tarnished his reputation despite his personal integrity.",
+      "His Indian Peace Policy gave way to aggressive campaigns against Native American tribes.",
+      "The Panic of 1873 caused a severe economic depression during his second term."
+    ],
+    "funFacts": [
+      "He was once arrested for speeding on his horse in Washington, D.C. — the only sitting president arrested.",
+      "His birth name was Hiram Ulysses Grant; 'Ulysses S.' was a clerical error at West Point.",
+      "He wrote his memoirs while dying of throat cancer, finishing days before his death — they are considered a literary masterpiece."
+    ],
+    "evaluation": "Ulysses S. Grant's presidency has been significantly re-evaluated in recent decades. His vigorous enforcement of civil rights during Reconstruction — crushing the KKK and championing the Fifteenth Amendment — represented the high point of federal commitment to racial equality until the 1960s. However, rampant corruption within his administration and the economic devastation of the Panic of 1873 significantly diminish his record. He was a better president than his long-standing poor reputation suggests."
+  },
+  {
+    "id": 19,
+    "number": 19,
+    "fullName": "Rutherford B. Hayes",
+    "nickname": "Rutherfraud",
+    "party": "Republican",
+    "era": "Gilded Age",
+    "term": { "start": "1877", "end": "1881" },
+    "legacySummary": "Ended Reconstruction through the Compromise of 1877 and pursued civil service reform amid disputed election results.",
+    "consensusRating": "Below Average",
+    "score": 34,
+    "scoreBreakdown": { "leadership": 35, "domesticPolicy": 35, "foreignPolicy": 30, "character": 50, "legacy": 25 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/President_Rutherford_Hayes_1870_-_1880_Restored.jpg",
+    "born": "October 4, 1822",
+    "died": "January 17, 1893",
+    "birthState": "Ohio",
+    "vicePresidents": ["William A. Wheeler"],
+    "previousRole": "Governor of Ohio",
+    "notableQuote": "He serves his party best who serves the country best.",
+    "keyAchievements": [
+      { "title": "End of Reconstruction", "description": "Withdrew federal troops from the South as part of the Compromise of 1877, effectively ending Reconstruction and federal protection of Black civil rights.", "year": "1877", "impact": "negative" },
+      { "title": "Civil Service Reform", "description": "Issued an executive order forbidding federal employees from being required to make political contributions.", "year": "1877", "impact": "positive" },
+      { "title": "Great Railroad Strike Response", "description": "Deployed federal troops to suppress the first major nationwide labor strike.", "year": "1877", "impact": "mixed" }
+    ],
+    "controversies": [
+      "The Compromise of 1877 that gave him the presidency abandoned Black Americans in the South to Jim Crow oppression.",
+      "His election was the most disputed in American history until 2000, with widespread allegations of fraud.",
+      "His withdrawal of federal troops enabled decades of racial violence and disenfranchisement."
+    ],
+    "funFacts": [
+      "He was the first president to have a telephone installed in the White House.",
+      "His wife Lucy banned alcohol from the White House, earning the nickname 'Lemonade Lucy.'",
+      "He pledged to serve only one term and kept that promise."
+    ],
+    "evaluation": "Rutherford B. Hayes entered office under a cloud of illegitimacy and his greatest act — ending Reconstruction — is now viewed as a catastrophic abandonment of African Americans. His civil service reform efforts were admirable but modest. His presidency is most consequential for what it ended rather than what it began, as the withdrawal of federal troops enabled a century of Jim Crow segregation."
+  },
+  {
+    "id": 20,
+    "number": 20,
+    "fullName": "James A. Garfield",
+    "nickname": "Martyr President",
+    "party": "Republican",
+    "era": "Gilded Age",
+    "term": { "start": "1881", "end": "1881" },
+    "legacySummary": "Assassinated just months into office after advocating civil service reform and confronting Stalwart patronage politics.",
+    "consensusRating": "Below Average",
+    "score": 37,
+    "scoreBreakdown": { "leadership": 45, "domesticPolicy": 35, "foreignPolicy": 30, "character": 55, "legacy": 30 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/James_Abram_Garfield%2C_photo_portrait_seated.jpg",
+    "born": "November 19, 1831",
+    "died": "September 19, 1881",
+    "birthState": "Ohio",
+    "vicePresidents": ["Chester A. Arthur"],
+    "previousRole": "U.S. Representative from Ohio",
+    "notableQuote": "The truth will set you free, but first it will make you miserable.",
+    "keyAchievements": [
+      { "title": "Civil Service Reform Advocacy", "description": "Challenged the Stalwart faction's patronage system, galvanizing support for reform that his assassination would accelerate.", "year": "1881", "impact": "positive" },
+      { "title": "Star Route Fraud Investigation", "description": "Initiated prosecution of postal route corruption, challenging entrenched graft.", "year": "1881", "impact": "positive" }
+    ],
+    "controversies": [
+      "His presidency was too short to generate significant policy controversies.",
+      "His assassination by Charles Guiteau, a disappointed office-seeker, highlighted the dangers of the patronage system."
+    ],
+    "funFacts": [
+      "He was the last president born in a log cabin.",
+      "He could simultaneously write in Latin with one hand and Greek with the other.",
+      "He likely would have survived his assassination if his doctors hadn't repeatedly probed his wound with unsterilized instruments."
+    ],
+    "evaluation": "James A. Garfield's presidency lasted only 200 days, most of which he spent dying from his assassin's bullet. He showed promising leadership in challenging patronage corruption, and his death catalyzed the civil service reform movement that produced the Pendleton Act. Like Harrison, his presidency is too brief to evaluate fully, though his intellectual gifts and reformist instincts suggest unrealized potential."
+  },
+  {
+    "id": 21,
+    "number": 21,
+    "fullName": "Chester A. Arthur",
+    "nickname": "Elegant Arthur",
+    "party": "Republican",
+    "era": "Gilded Age",
+    "term": { "start": "1881", "end": "1885" },
+    "legacySummary": "Surprised critics by signing the Pendleton Civil Service Reform Act, transforming federal hiring away from patronage.",
+    "consensusRating": "Average",
+    "score": 47,
+    "scoreBreakdown": { "leadership": 45, "domesticPolicy": 55, "foreignPolicy": 40, "character": 50, "legacy": 45 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Chester_Alan_Arthur.jpg",
+    "born": "October 5, 1829",
+    "died": "November 18, 1886",
+    "birthState": "Vermont",
+    "vicePresidents": [],
+    "previousRole": "Vice President; Collector of the Port of New York",
+    "notableQuote": "I may be president of the United States, but my private life is nobody's damn business.",
+    "keyAchievements": [
+      { "title": "Pendleton Civil Service Reform Act", "description": "Signed landmark legislation establishing merit-based federal hiring, ending decades of corrupt patronage politics.", "year": "1883", "impact": "positive" },
+      { "title": "Modern Navy Expansion", "description": "Initiated the rebuilding of the U.S. Navy, commissioning the first steel warships.", "year": "1882", "impact": "positive" },
+      { "title": "Chinese Exclusion Act", "description": "Signed the first major law restricting immigration based on nationality, barring Chinese laborers for ten years.", "year": "1882", "impact": "negative" }
+    ],
+    "controversies": [
+      "The Chinese Exclusion Act was one of the most racially discriminatory laws in American history.",
+      "Before becoming president, he was a key figure in the corrupt New York Custom House patronage machine.",
+      "He concealed a fatal kidney disease during his presidency."
+    ],
+    "funFacts": [
+      "He owned 80 pairs of pants and was known as the best-dressed president.",
+      "He had a Tiffany-designed screen installed in the White House and redecorated lavishly.",
+      "He sold 24 wagonloads of White House furniture at auction, including items dating to John Adams."
+    ],
+    "evaluation": "Chester Arthur is the rare president who exceeded expectations dramatically. A former patronage machine operative, he signed the very civil service reform act that his faction had opposed. His naval modernization laid the groundwork for America's emergence as a global power. However, the Chinese Exclusion Act remains a deeply shameful chapter. He is generally rated as an average president who showed unexpected integrity."
+  },
+  {
+    "id": 22,
+    "number": 22,
+    "fullName": "Grover Cleveland",
+    "nickname": "Grover the Good",
+    "party": "Democrat",
+    "era": "Gilded Age",
+    "term": { "start": "1885", "end": "1889" },
+    "legacySummary": "Known for honesty and vetoing excessive spending, he was the only president to serve two non-consecutive terms.",
+    "consensusRating": "Above Average",
+    "score": 58,
+    "scoreBreakdown": { "leadership": 55, "domesticPolicy": 55, "foreignPolicy": 50, "character": 75, "legacy": 50 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Grover_Cleveland_-_NARA_-_518139_%28cropped%29.jpg",
+    "born": "March 18, 1837",
+    "died": "June 24, 1908",
+    "birthState": "New Jersey",
+    "vicePresidents": ["Thomas A. Hendricks"],
+    "previousRole": "Governor of New York",
+    "notableQuote": "A public office is a public trust.",
+    "keyAchievements": [
+      { "title": "Interstate Commerce Act", "description": "Signed the first federal law regulating private industry, establishing the Interstate Commerce Commission to oversee railroads.", "year": "1887", "impact": "positive" },
+      { "title": "Record Vetoes", "description": "Vetoed more bills than all previous presidents combined, blocking special-interest legislation and pension fraud.", "year": "1886", "impact": "positive" },
+      { "title": "Dawes Act", "description": "Signed legislation breaking up Native American tribal lands, intended to assimilate Indigenous peoples but resulting in massive land loss.", "year": "1887", "impact": "negative" }
+    ],
+    "controversies": [
+      "Admitted to fathering a child out of wedlock during his campaign, though he handled the scandal with unusual honesty.",
+      "The Dawes Act caused devastating loss of Native American lands and cultural disruption.",
+      "He was criticized for being too conservative and resistant to reform."
+    ],
+    "funFacts": [
+      "He is the only president to serve two non-consecutive terms (22nd and 24th president).",
+      "He personally answered the White House telephone.",
+      "He had secret surgery to remove a cancerous tumor from his jaw on a yacht to avoid public panic."
+    ],
+    "evaluation": "Grover Cleveland's first term was marked by integrity and fiscal conservatism in an era of rampant corruption. His willingness to veto special-interest legislation earned him broad respect. The Interstate Commerce Act was a landmark in federal regulation. However, his conservative philosophy left him ill-equipped to address the growing economic inequality and labor unrest of the Gilded Age."
+  },
+  {
+    "id": 23,
+    "number": 23,
+    "fullName": "Benjamin Harrison",
+    "nickname": "Little Ben",
+    "party": "Republican",
+    "era": "Gilded Age",
+    "term": { "start": "1889", "end": "1893" },
+    "legacySummary": "Signed the Sherman Antitrust Act and oversaw the admission of six new western states to the Union.",
+    "consensusRating": "Below Average",
+    "score": 38,
+    "scoreBreakdown": { "leadership": 35, "domesticPolicy": 40, "foreignPolicy": 40, "character": 45, "legacy": 35 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Benjamin_Harrison%2C_head_and_shoulders_bw_photo%2C_1896.jpg",
+    "born": "August 20, 1833",
+    "died": "March 13, 1901",
+    "birthState": "Ohio",
+    "vicePresidents": ["Levi P. Morton"],
+    "previousRole": "U.S. Senator from Indiana",
+    "notableQuote": "Great lives never go out; they go on.",
+    "keyAchievements": [
+      { "title": "Sherman Antitrust Act", "description": "Signed the first federal law attempting to regulate monopolies and promote competition, though it was weakly enforced.", "year": "1890", "impact": "positive" },
+      { "title": "Six New States Admitted", "description": "Oversaw the admission of North Dakota, South Dakota, Montana, Washington, Idaho, and Wyoming to the Union.", "year": "1889", "impact": "positive" },
+      { "title": "McKinley Tariff", "description": "Signed a tariff that raised import duties to record levels, protecting domestic industry but raising consumer prices.", "year": "1890", "impact": "mixed" }
+    ],
+    "controversies": [
+      "Won the presidency despite losing the popular vote to Grover Cleveland.",
+      "The McKinley Tariff was blamed for rising prices and contributed to Republican losses in the 1890 midterms.",
+      "His administration was seen as controlled by party bosses and business interests."
+    ],
+    "funFacts": [
+      "He was the grandson of William Henry Harrison, the 9th president.",
+      "He was the first president to have electricity in the White House but was too afraid to touch the light switches.",
+      "He was known as 'the human iceberg' for his cold personality."
+    ],
+    "evaluation": "Benjamin Harrison's presidency produced significant legislation, including the Sherman Antitrust Act, but his cold personality and perceived subservience to party bosses limited his effectiveness. The admission of six states expanded the national map considerably. However, his high-tariff policies and lavish spending alienated voters, and he lost his re-election bid to the man he had defeated four years earlier."
+  },
+  {
+    "id": 24,
+    "number": 24,
+    "fullName": "Grover Cleveland",
+    "nickname": "Grover the Good",
+    "party": "Democrat",
+    "era": "Gilded Age",
+    "term": { "start": "1893", "end": "1897" },
+    "legacySummary": "Returned to office during the Panic of 1893, sending federal troops to break the Pullman Strike amid economic depression.",
+    "consensusRating": "Above Average",
+    "score": 55,
+    "scoreBreakdown": { "leadership": 50, "domesticPolicy": 45, "foreignPolicy": 55, "character": 70, "legacy": 50 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Grover_Cleveland_-_NARA_-_518139_%28cropped%29.jpg",
+    "born": "March 18, 1837",
+    "died": "June 24, 1908",
+    "birthState": "New Jersey",
+    "vicePresidents": ["Adlai Stevenson I"],
+    "previousRole": "Former President of the United States",
+    "notableQuote": "What is the use of being elected or re-elected unless you stand for something?",
+    "keyAchievements": [
+      { "title": "Pullman Strike Intervention", "description": "Sent federal troops to break the Pullman railroad strike, establishing precedent for federal intervention in labor disputes.", "year": "1894", "impact": "mixed" },
+      { "title": "Gold Standard Defense", "description": "Repealed the Sherman Silver Purchase Act to maintain the gold standard during the economic crisis.", "year": "1893", "impact": "mixed" },
+      { "title": "Venezuela Boundary Crisis", "description": "Invoked the Monroe Doctrine to force Britain to accept arbitration over a border dispute with Venezuela.", "year": "1895", "impact": "positive" }
+    ],
+    "controversies": [
+      "His use of federal troops to break the Pullman Strike was seen as siding with corporations against workers.",
+      "The Panic of 1893 caused widespread unemployment and suffering during his second term.",
+      "His rigid adherence to the gold standard deepened the economic depression."
+    ],
+    "funFacts": [
+      "He is counted as both the 22nd and 24th president — the only person to hold the office non-consecutively.",
+      "He had secret jaw surgery on a friend's yacht during his second term to remove a cancerous growth.",
+      "Baby Ruth candy bars were reportedly named after his daughter Ruth, not Babe Ruth."
+    ],
+    "evaluation": "Cleveland's second term was far more difficult than his first, dominated by the severe Panic of 1893 and labor unrest. His rigid economic orthodoxy worsened the depression, and his use of troops against the Pullman strikers alienated labor. His invocation of the Monroe Doctrine in the Venezuela crisis showed foreign policy assertiveness. His second term is generally rated lower than his first."
+  },
+  {
+    "id": 25,
+    "number": 25,
+    "fullName": "William McKinley",
+    "nickname": "Major McKinley",
+    "party": "Republican",
+    "era": "Progressive Era",
+    "term": { "start": "1897", "end": "1901" },
+    "legacySummary": "Led the nation to victory in the Spanish-American War, acquiring Puerto Rico, Guam, and the Philippines.",
+    "consensusRating": "Above Average",
+    "score": 59,
+    "scoreBreakdown": { "leadership": 60, "domesticPolicy": 55, "foreignPolicy": 65, "character": 60, "legacy": 55 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Mckinley.jpg",
+    "born": "January 29, 1843",
+    "died": "September 14, 1901",
+    "birthState": "Ohio",
+    "vicePresidents": ["Garret Hobart", "Theodore Roosevelt"],
+    "previousRole": "Governor of Ohio",
+    "notableQuote": "In the time of darkest defeat, victory may be nearest.",
+    "keyAchievements": [
+      { "title": "Spanish-American War", "description": "Led the nation to a swift victory over Spain, acquiring Puerto Rico, Guam, and the Philippines and making America a global power.", "year": "1898", "impact": "mixed" },
+      { "title": "Gold Standard Act", "description": "Formally established the gold standard as the basis of the U.S. monetary system.", "year": "1900", "impact": "positive" },
+      { "title": "Open Door Policy", "description": "Established the policy of equal trading rights in China, asserting American commercial interests in Asia.", "year": "1899", "impact": "positive" }
+    ],
+    "controversies": [
+      "The annexation of the Philippines led to a brutal three-year war that killed hundreds of thousands of Filipinos.",
+      "The Spanish-American War was fueled by yellow journalism and imperialist ambitions.",
+      "His high-tariff policies favored industrial interests over consumers and farmers."
+    ],
+    "funFacts": [
+      "He was the last president to have fought in the Civil War.",
+      "He always wore a lucky red carnation in his lapel — he gave it away just before being shot.",
+      "His assassination led to the creation of the Secret Service's presidential protection detail."
+    ],
+    "evaluation": "William McKinley transformed the United States from a continental power into an imperial one. The Spanish-American War was swift and decisive, but the brutal Filipino-American War that followed raised troubling questions about American imperialism. His economic policies produced prosperity, and his political coalition dominated American politics for decades. His assassination cut short a presidency that was gaining in confidence and ambition."
+  },
+  {
+    "id": 26,
+    "number": 26,
+    "fullName": "Theodore Roosevelt",
+    "nickname": "Teddy",
+    "party": "Republican",
+    "era": "Progressive Era",
+    "term": { "start": "1901", "end": "1909" },
+    "legacySummary": "Transformed the presidency into a bully pulpit for progressive reform, trust-busting, and conservation of natural resources.",
+    "consensusRating": "Great",
+    "score": 88,
+    "scoreBreakdown": { "leadership": 95, "domesticPolicy": 88, "foreignPolicy": 85, "character": 80, "legacy": 92 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/President_Roosevelt_-_Pach_Bros_%28cropped%29.jpg",
+    "born": "October 27, 1858",
+    "died": "January 6, 1919",
+    "birthState": "New York",
+    "vicePresidents": ["Charles W. Fairbanks"],
+    "previousRole": "Vice President; Governor of New York",
+    "notableQuote": "Do what you can, with what you have, where you are.",
+    "keyAchievements": [
+      { "title": "Trust-Busting", "description": "Filed 44 antitrust suits against major corporations, breaking up monopolies like Northern Securities Company.", "year": "1902", "impact": "positive" },
+      { "title": "Panama Canal", "description": "Secured the canal zone and began construction of the Panama Canal, transforming global trade and naval strategy.", "year": "1903", "impact": "positive" },
+      { "title": "National Parks and Conservation", "description": "Protected 230 million acres of public land, establishing five national parks and creating the U.S. Forest Service.", "year": "1905", "impact": "positive" },
+      { "title": "Nobel Peace Prize", "description": "Won the Nobel Peace Prize for mediating the end of the Russo-Japanese War — the first American to win a Nobel Prize.", "year": "1906", "impact": "positive" },
+      { "title": "Pure Food and Drug Act", "description": "Signed consumer protection laws regulating food and drug safety after muckraking journalists exposed industry abuses.", "year": "1906", "impact": "positive" }
+    ],
+    "controversies": [
+      "His 'Big Stick' foreign policy and the Panama Canal zone acquisition involved questionable tactics, including supporting Panama's secession from Colombia.",
+      "His racial views were complex — he invited Booker T. Washington to dinner at the White House but also held paternalistic views about non-white peoples.",
+      "His split with Taft and the Republican Party in 1912 handed the election to Woodrow Wilson."
+    ],
+    "funFacts": [
+      "He was shot during a campaign speech and continued speaking for 90 minutes with the bullet in his chest.",
+      "Teddy bears are named after him — he refused to shoot a tied-up bear on a hunting trip.",
+      "He read an average of one book per day throughout his life."
+    ],
+    "evaluation": "Theodore Roosevelt redefined the presidency as a force for progressive reform and national greatness. His trust-busting, conservation legacy, consumer protection laws, and assertion of American global power set the template for the modern activist presidency. His energy, vision, and charisma remain unmatched. While his imperialism and racial attitudes are rightly criticized today, his overall impact on American governance was transformative and largely positive."
+  },
+  {
+    "id": 27,
+    "number": 27,
+    "fullName": "William Howard Taft",
+    "nickname": "Big Bill",
+    "party": "Republican",
+    "era": "Progressive Era",
+    "term": { "start": "1909", "end": "1913" },
+    "legacySummary": "Continued trust-busting and later served as Chief Justice of the Supreme Court, the only person to hold both offices.",
+    "consensusRating": "Average",
+    "score": 50,
+    "scoreBreakdown": { "leadership": 40, "domesticPolicy": 55, "foreignPolicy": 45, "character": 65, "legacy": 50 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/William_Howard_Taft_-_Harris_and_Ewing.jpg",
+    "born": "September 15, 1857",
+    "died": "March 8, 1930",
+    "birthState": "Ohio",
+    "vicePresidents": ["James S. Sherman"],
+    "previousRole": "Secretary of War; Governor-General of the Philippines",
+    "notableQuote": "Don't write so that you can be understood, write so that you can't be misunderstood.",
+    "keyAchievements": [
+      { "title": "Trust-Busting Record", "description": "Actually filed more antitrust suits than Roosevelt, including the breakup of Standard Oil and American Tobacco.", "year": "1911", "impact": "positive" },
+      { "title": "Sixteenth Amendment", "description": "Supported the constitutional amendment allowing a federal income tax, fundamentally changing government finance.", "year": "1913", "impact": "positive" },
+      { "title": "Dollar Diplomacy", "description": "Promoted American economic interests abroad through financial investment rather than military intervention.", "year": "1909", "impact": "mixed" }
+    ],
+    "controversies": [
+      "His firing of conservationist Gifford Pinchot in the Ballinger-Pinchot affair alienated progressive Republicans.",
+      "His friendship with Roosevelt disintegrated, leading to a bitter split that divided the Republican Party.",
+      "He was seen as too conservative and beholden to business interests despite his trust-busting record."
+    ],
+    "funFacts": [
+      "At over 300 pounds, he was the heaviest president and reportedly got stuck in the White House bathtub.",
+      "He is the only person to serve as both President and Chief Justice of the Supreme Court.",
+      "He actually preferred the Chief Justice role and said it was his greatest achievement."
+    ],
+    "evaluation": "William Howard Taft was a more effective trust-buster than his predecessor Roosevelt, yet is remembered as a disappointment because of the comparison. His support for the income tax amendment was historically significant. His presidency suffered from poor political skills and the fatal split with Roosevelt. His later service as Chief Justice was distinguished, and he is the only person to have led both the executive and judicial branches."
+  },
+  {
+    "id": 28,
+    "number": 28,
+    "fullName": "Woodrow Wilson",
+    "nickname": "Professor",
+    "party": "Democrat",
+    "era": "Progressive Era",
+    "term": { "start": "1913", "end": "1921" },
+    "legacySummary": "Led America through World War I, championed the League of Nations, and implemented progressive domestic reforms.",
+    "consensusRating": "Above Average",
+    "score": 62,
+    "scoreBreakdown": { "leadership": 65, "domesticPolicy": 70, "foreignPolicy": 60, "character": 45, "legacy": 70 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Woodrow_Wilson-H%26E.jpg",
+    "born": "December 28, 1856",
+    "died": "February 3, 1924",
+    "birthState": "Virginia",
+    "vicePresidents": ["Thomas R. Marshall"],
+    "previousRole": "Governor of New Jersey; President of Princeton University",
+    "notableQuote": "The world must be made safe for democracy.",
+    "keyAchievements": [
+      { "title": "Federal Reserve Act", "description": "Created the Federal Reserve System, establishing central banking and giving the government tools to manage the economy.", "year": "1913", "impact": "positive" },
+      { "title": "World War I Leadership", "description": "Led America into WWI and helped shape the Allied victory, then proposed the Fourteen Points peace plan.", "year": "1917", "impact": "mixed" },
+      { "title": "League of Nations", "description": "Championed the creation of the League of Nations, a precursor to the United Nations, though the Senate rejected U.S. membership.", "year": "1919", "impact": "mixed" },
+      { "title": "Nineteenth Amendment Support", "description": "Eventually supported women's suffrage, helping pass the constitutional amendment granting women the right to vote.", "year": "1920", "impact": "positive" }
+    ],
+    "controversies": [
+      "He re-segregated the federal workforce and screened the racist film 'Birth of a Nation' at the White House.",
+      "He suffered a severe stroke in 1919 and his wife Edith effectively ran the government for months.",
+      "His rigid refusal to compromise with the Senate doomed U.S. participation in the League of Nations."
+    ],
+    "funFacts": [
+      "He is the only president to hold a Ph.D. (in political science from Johns Hopkins University).",
+      "He kept a flock of sheep on the White House lawn during WWI to save on groundskeeping costs.",
+      "He is the only president buried in Washington, D.C. (at the National Cathedral)."
+    ],
+    "evaluation": "Woodrow Wilson's presidency combined transformative domestic achievements with a deeply flawed personal record on race. The Federal Reserve Act and other progressive reforms reshaped American governance. His vision for a post-war international order was ahead of its time, but his rigid personality prevented the compromise needed to secure U.S. participation in the League of Nations. His re-segregation of the federal government is a permanent stain on his legacy."
+  },
+  {
+    "id": 29,
+    "number": 29,
+    "fullName": "Warren G. Harding",
+    "nickname": "Wobbly Warren",
+    "party": "Republican",
+    "era": "Interwar Period",
+    "term": { "start": "1921", "end": "1923" },
+    "legacySummary": "Promised a return to normalcy after WWI but his administration collapsed under Teapot Dome and other corruption scandals.",
+    "consensusRating": "Poor",
+    "score": 22,
+    "scoreBreakdown": { "leadership": 20, "domesticPolicy": 25, "foreignPolicy": 30, "character": 15, "legacy": 18 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Warren_G_Harding-Harris_%26_Ewing.jpg",
+    "born": "November 2, 1865",
+    "died": "August 2, 1923",
+    "birthState": "Ohio",
+    "vicePresidents": ["Calvin Coolidge"],
+    "previousRole": "U.S. Senator from Ohio",
+    "notableQuote": "America's present need is not heroics but healing; not nostrums but normalcy.",
+    "keyAchievements": [
+      { "title": "Washington Naval Conference", "description": "Hosted the first major international disarmament conference, resulting in agreements to limit naval weapons.", "year": "1921", "impact": "positive" },
+      { "title": "Budget and Accounting Act", "description": "Created the Bureau of the Budget (later OMB), establishing modern federal budgeting processes.", "year": "1921", "impact": "positive" },
+      { "title": "Teapot Dome Scandal", "description": "His interior secretary secretly leased federal oil reserves to private companies in exchange for bribes.", "year": "1922", "impact": "negative" }
+    ],
+    "controversies": [
+      "The Teapot Dome scandal was the worst government corruption case until Watergate.",
+      "Multiple administration officials were convicted of crimes including bribery and fraud.",
+      "He had numerous extramarital affairs, including fathering a child with Nan Britton."
+    ],
+    "funFacts": [
+      "He won the presidency in the first election in which women could vote nationwide.",
+      "He lost the White House china set in a poker game.",
+      "He was the first president to ride to his inauguration in an automobile."
+    ],
+    "evaluation": "Warren Harding's presidency is almost universally ranked near the bottom. While the Washington Naval Conference and Budget Act were genuine achievements, the rampant corruption in his administration — particularly Teapot Dome — defined his legacy. His personal conduct was similarly problematic. He died before the full extent of the scandals became known, and historians debate whether he was complicit or merely incompetent at choosing associates."
+  },
+  {
+    "id": 30,
+    "number": 30,
+    "fullName": "Calvin Coolidge",
+    "nickname": "Silent Cal",
+    "party": "Republican",
+    "era": "Interwar Period",
+    "term": { "start": "1923", "end": "1929" },
+    "legacySummary": "Presided over the Roaring Twenties with laissez-faire economics and famously declared the business of America is business.",
+    "consensusRating": "Below Average",
+    "score": 38,
+    "scoreBreakdown": { "leadership": 35, "domesticPolicy": 35, "foreignPolicy": 30, "character": 55, "legacy": 35 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Calvin_Coolidge_cph.3g10777_%28cropped%29.jpg",
+    "born": "July 4, 1872",
+    "died": "January 5, 1933",
+    "birthState": "Vermont",
+    "vicePresidents": ["Charles G. Dawes"],
+    "previousRole": "Vice President; Governor of Massachusetts",
+    "notableQuote": "The chief business of the American people is business.",
+    "keyAchievements": [
+      { "title": "Revenue Act Tax Cuts", "description": "Signed multiple tax reduction bills that spurred economic growth during the Roaring Twenties.", "year": "1924", "impact": "mixed" },
+      { "title": "Kellogg-Briand Pact", "description": "Signed the international agreement renouncing war as an instrument of national policy, though it proved unenforceable.", "year": "1928", "impact": "mixed" },
+      { "title": "Immigration Act of 1924", "description": "Signed severely restrictive immigration quotas that discriminated against Southern and Eastern Europeans and banned Asian immigration entirely.", "year": "1924", "impact": "negative" }
+    ],
+    "controversies": [
+      "His laissez-faire policies and deregulation of financial markets are widely blamed for contributing to the 1929 crash and Great Depression.",
+      "The Immigration Act of 1924 was deeply discriminatory and reduced immigration to a trickle.",
+      "He vetoed farm relief legislation twice, ignoring agricultural distress that foreshadowed the Depression."
+    ],
+    "funFacts": [
+      "He is the only president born on the Fourth of July.",
+      "He was famously taciturn — when a woman told him she bet she could get more than two words out of him, he replied: 'You lose.'",
+      "He was sworn in as president by his own father, a notary public, in a Vermont farmhouse by kerosene lamp."
+    ],
+    "evaluation": "Calvin Coolidge's small-government philosophy produced short-term prosperity but failed to address the speculative excesses and structural weaknesses that led to the Great Depression. His personal integrity was unquestioned, and his restraint was principled, but his refusal to regulate the financial system or address growing inequality had devastating consequences. He is a polarizing figure — admired by fiscal conservatives but criticized by those who see his inaction as negligent."
+  },
+  {
+    "id": 31,
+    "number": 31,
+    "fullName": "Herbert Hoover",
+    "nickname": "The Great Engineer",
+    "party": "Republican",
+    "era": "Interwar Period",
+    "term": { "start": "1929", "end": "1933" },
+    "legacySummary": "Presided over the stock market crash and the early years of the Great Depression, widely blamed for inadequate federal response.",
+    "consensusRating": "Poor",
+    "score": 25,
+    "scoreBreakdown": { "leadership": 25, "domesticPolicy": 18, "foreignPolicy": 30, "character": 50, "legacy": 20 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Herbert_Hoover_-_NARA_-_532049.jpg",
+    "born": "August 10, 1874",
+    "died": "October 20, 1964",
+    "birthState": "Iowa",
+    "vicePresidents": ["Charles Curtis"],
+    "previousRole": "Secretary of Commerce; International Relief Coordinator",
+    "notableQuote": "Blessed are the young, for they shall inherit the national debt.",
+    "keyAchievements": [
+      { "title": "Hoover Dam Authorization", "description": "Authorized the construction of the massive dam on the Colorado River, a landmark infrastructure project.", "year": "1930", "impact": "positive" },
+      { "title": "Reconstruction Finance Corporation", "description": "Created the RFC to provide emergency loans to banks, railroads, and businesses — a precursor to New Deal interventionism.", "year": "1932", "impact": "positive" },
+      { "title": "Smoot-Hawley Tariff", "description": "Signed the disastrous tariff that raised import duties to record levels, triggering international retaliation and deepening the Depression.", "year": "1930", "impact": "negative" }
+    ],
+    "controversies": [
+      "His ideological opposition to direct federal relief left millions of unemployed Americans without support.",
+      "He ordered the U.S. Army to violently disperse the Bonus Army of WWI veterans camping in Washington.",
+      "The Smoot-Hawley Tariff is widely considered one of the worst economic policy decisions in American history."
+    ],
+    "funFacts": [
+      "Before his presidency, he was one of the most admired men in America for his humanitarian relief work in Europe during and after WWI.",
+      "He spoke Mandarin Chinese fluently and lived in China with his wife.",
+      "He donated his entire presidential salary to charity."
+    ],
+    "evaluation": "Herbert Hoover was a brilliant humanitarian and administrator who proved tragically unable to respond to the Great Depression. His philosophical commitment to voluntarism and limited government prevented him from taking the bold action the crisis demanded. The Smoot-Hawley Tariff worsened the global downturn, and the violent dispersal of the Bonus Army destroyed his remaining public support. His pre-presidential career was extraordinary, making his presidential failure all the more poignant."
+  },
+  {
+    "id": 32,
+    "number": 32,
+    "fullName": "Franklin D. Roosevelt",
+    "nickname": "FDR",
+    "party": "Democrat",
+    "era": "World War II & Cold War",
+    "term": { "start": "1933", "end": "1945" },
+    "legacySummary": "Led the nation through the Great Depression and World War II with the New Deal and wartime alliance-building.",
+    "consensusRating": "Great",
+    "score": 94,
+    "scoreBreakdown": { "leadership": 98, "domesticPolicy": 92, "foreignPolicy": 95, "character": 78, "legacy": 98 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/FDR_1944_Color_Portrait.jpg",
+    "born": "January 30, 1882",
+    "died": "April 12, 1945",
+    "birthState": "New York",
+    "vicePresidents": ["John Nance Garner", "Henry A. Wallace", "Harry S. Truman"],
+    "previousRole": "Governor of New York",
+    "notableQuote": "The only thing we have to fear is fear itself.",
+    "keyAchievements": [
+      { "title": "New Deal", "description": "Implemented sweeping economic reforms including Social Security, the SEC, FDIC, and massive public works programs that transformed American government.", "year": "1933", "impact": "positive" },
+      { "title": "World War II Leadership", "description": "Led the nation through WWII, building the Allied coalition and overseeing the transformation of the U.S. into a global superpower.", "year": "1941", "impact": "positive" },
+      { "title": "Lend-Lease Act", "description": "Provided vital military aid to Britain and the Allies before U.S. entry into WWII, helping sustain the fight against Nazism.", "year": "1941", "impact": "positive" },
+      { "title": "Social Security Act", "description": "Created the social safety net that remains the foundation of American retirement and disability protection.", "year": "1935", "impact": "positive" },
+      { "title": "D-Day Planning", "description": "Made the strategic decision to open the Western Front with the Normandy invasion, the largest amphibious assault in history.", "year": "1944", "impact": "positive" }
+    ],
+    "controversies": [
+      "Executive Order 9066 authorized the internment of over 120,000 Japanese Americans, one of the worst civil liberties violations in U.S. history.",
+      "His court-packing scheme sought to add justices to the Supreme Court after it blocked New Deal programs.",
+      "He broke the two-term tradition by running for and winning four terms."
+    ],
+    "funFacts": [
+      "He served as president for 12 years — longer than any other president. The 22nd Amendment later limited presidents to two terms.",
+      "He used a wheelchair due to polio but the press cooperated in rarely photographing him in it.",
+      "He held 998 press conferences during his presidency — an average of about two per week."
+    ],
+    "evaluation": "Franklin D. Roosevelt is consistently ranked among the top two or three presidents alongside Washington and Lincoln. He guided the nation through its two greatest 20th-century crises — the Great Depression and World War II — with bold leadership and rhetorical brilliance. The New Deal fundamentally reshaped the relationship between the federal government and its citizens. However, the internment of Japanese Americans remains an indelible moral failure. His four terms in office transformed both the presidency and the nation."
+  },
+  {
+    "id": 33,
+    "number": 33,
+    "fullName": "Harry S. Truman",
+    "nickname": "Give Em Hell Harry",
+    "party": "Democrat",
+    "era": "World War II & Cold War",
+    "term": { "start": "1945", "end": "1953" },
+    "legacySummary": "Made the decision to use atomic weapons, implemented the Marshall Plan, and led America into the Cold War and Korean War.",
+    "consensusRating": "Near Great",
+    "score": 75,
+    "scoreBreakdown": { "leadership": 80, "domesticPolicy": 65, "foreignPolicy": 85, "character": 78, "legacy": 75 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Harry_S._Truman.jpg",
+    "born": "May 8, 1884",
+    "died": "December 26, 1972",
+    "birthState": "Missouri",
+    "vicePresidents": ["Alben W. Barkley"],
+    "previousRole": "Vice President; U.S. Senator from Missouri",
+    "notableQuote": "The buck stops here.",
+    "keyAchievements": [
+      { "title": "Marshall Plan", "description": "Implemented the massive economic aid program that rebuilt Western Europe and prevented the spread of communism.", "year": "1948", "impact": "positive" },
+      { "title": "Truman Doctrine", "description": "Established the policy of containing Soviet expansion, committing the U.S. to supporting free peoples threatened by communism.", "year": "1947", "impact": "positive" },
+      { "title": "NATO Creation", "description": "Helped establish the North Atlantic Treaty Organization, creating the Western military alliance that endures today.", "year": "1949", "impact": "positive" },
+      { "title": "Desegregation of the Military", "description": "Issued Executive Order 9981 ending racial segregation in the U.S. Armed Forces.", "year": "1948", "impact": "positive" },
+      { "title": "Atomic Bomb Decision", "description": "Authorized the use of nuclear weapons against Hiroshima and Nagasaki, ending WWII but ushering in the nuclear age.", "year": "1945", "impact": "mixed" }
+    ],
+    "controversies": [
+      "The decision to use atomic weapons against Japan remains one of the most debated in history.",
+      "The Korean War became a costly stalemate after Chinese intervention.",
+      "He fired General Douglas MacArthur for insubordination, causing a public firestorm."
+    ],
+    "funFacts": [
+      "He left office as one of the least popular presidents but is now ranked among the near-great.",
+      "His middle initial 'S' doesn't stand for anything — it honors both grandfathers.",
+      "He never went to college, making him the last president without a college degree."
+    ],
+    "evaluation": "Harry Truman inherited the presidency at a pivotal moment and rose to meet extraordinary challenges. The Marshall Plan, Truman Doctrine, and NATO creation established the architecture of the Western alliance that won the Cold War. His desegregation of the military was a landmark civil rights achievement. The atomic bomb decision remains morally complex, and the Korean War ended inconclusively. His reputation has risen significantly since he left office, and he is now considered a near-great president."
+  },
+  {
+    "id": 34,
+    "number": 34,
+    "fullName": "Dwight D. Eisenhower",
+    "nickname": "Ike",
+    "party": "Republican",
+    "era": "World War II & Cold War",
+    "term": { "start": "1953", "end": "1961" },
+    "legacySummary": "Built the interstate highway system, ended the Korean War, and warned of the military-industrial complex in his farewell address.",
+    "consensusRating": "Near Great",
+    "score": 78,
+    "scoreBreakdown": { "leadership": 82, "domesticPolicy": 72, "foreignPolicy": 80, "character": 85, "legacy": 78 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Dwight_D._Eisenhower%2C_official_photo_portrait%2C_May_29%2C_1959.jpg",
+    "born": "October 14, 1890",
+    "died": "March 28, 1969",
+    "birthState": "Texas",
+    "vicePresidents": ["Richard Nixon"],
+    "previousRole": "Supreme Allied Commander in Europe (WWII)",
+    "notableQuote": "In the councils of government, we must guard against the acquisition of unwarranted influence by the military-industrial complex.",
+    "keyAchievements": [
+      { "title": "Interstate Highway System", "description": "Signed the Federal Aid Highway Act creating 41,000 miles of interstate highways, the largest public works project in history.", "year": "1956", "impact": "positive" },
+      { "title": "Korean War Armistice", "description": "Negotiated an end to the Korean War within his first year, fulfilling his campaign promise.", "year": "1953", "impact": "positive" },
+      { "title": "NASA Creation", "description": "Established NASA and the space program in response to the Soviet Sputnik launch.", "year": "1958", "impact": "positive" },
+      { "title": "Military-Industrial Complex Warning", "description": "Warned the nation about the growing influence of the defense industry in his farewell address.", "year": "1961", "impact": "positive" }
+    ],
+    "controversies": [
+      "His administration's CIA-backed coups in Iran and Guatemala installed authoritarian regimes with lasting negative consequences.",
+      "He was criticized for a slow response to the civil rights movement, though he sent troops to enforce desegregation in Little Rock.",
+      "The U-2 spy plane incident damaged U.S.-Soviet relations and embarrassed his administration."
+    ],
+    "funFacts": [
+      "He was an avid golfer who played over 800 rounds during his presidency.",
+      "He was the first president to appear on color television.",
+      "As Supreme Allied Commander, he made the decision to launch D-Day."
+    ],
+    "evaluation": "Dwight Eisenhower brought military leadership experience and steady temperament to the presidency during a dangerous period of the Cold War. The interstate highway system remains his most visible legacy, transforming American transportation and commerce. He ended the Korean War, maintained peace, and presided over broad prosperity. His covert operations abroad had lasting negative consequences, but his farewell warning about the military-industrial complex demonstrated remarkable foresight. He is solidly ranked among the near-great presidents."
+  },
+  {
+    "id": 35,
+    "number": 35,
+    "fullName": "John F. Kennedy",
+    "nickname": "JFK",
+    "party": "Democrat",
+    "era": "Modern Presidency",
+    "term": { "start": "1961", "end": "1963" },
+    "legacySummary": "Inspirational Cold War leader who navigated the Cuban Missile Crisis and set America on a course to the moon before his assassination.",
+    "consensusRating": "Above Average",
+    "score": 68,
+    "scoreBreakdown": { "leadership": 75, "domesticPolicy": 55, "foreignPolicy": 72, "character": 60, "legacy": 80 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/John_F._Kennedy%2C_White_House_color_photo_portrait.jpg",
+    "born": "May 29, 1917",
+    "died": "November 22, 1963",
+    "birthState": "Massachusetts",
+    "vicePresidents": ["Lyndon B. Johnson"],
+    "previousRole": "U.S. Senator from Massachusetts",
+    "notableQuote": "Ask not what your country can do for you — ask what you can do for your country.",
+    "keyAchievements": [
+      { "title": "Cuban Missile Crisis Resolution", "description": "Navigated the most dangerous moment of the Cold War, bringing the world back from the brink of nuclear war through careful diplomacy.", "year": "1962", "impact": "positive" },
+      { "title": "Apollo Program", "description": "Set the goal of landing a man on the moon by the end of the decade, inspiring the nation and driving technological innovation.", "year": "1961", "impact": "positive" },
+      { "title": "Peace Corps", "description": "Created the Peace Corps, sending American volunteers to developing countries for service and cultural exchange.", "year": "1961", "impact": "positive" },
+      { "title": "Nuclear Test Ban Treaty", "description": "Negotiated the first treaty limiting nuclear weapons testing, easing Cold War tensions.", "year": "1963", "impact": "positive" }
+    ],
+    "controversies": [
+      "The Bay of Pigs invasion was a humiliating failure in his first months in office.",
+      "He escalated U.S. military involvement in Vietnam, laying groundwork for the war that would follow.",
+      "His numerous extramarital affairs were concealed from the public during his presidency."
+    ],
+    "funFacts": [
+      "At 43, he was the youngest elected president (Theodore Roosevelt was younger when he assumed office after McKinley's assassination).",
+      "He was the first Catholic president and the first born in the 20th century.",
+      "He donated his entire presidential salary to charity."
+    ],
+    "evaluation": "John F. Kennedy's brief presidency is defined by the Cuban Missile Crisis, where his cool judgment may have saved civilization. His inspirational rhetoric and the Apollo program captured the American imagination. However, his domestic legislative record was thin, and he escalated involvement in Vietnam. His assassination at age 46 froze him in the public memory as a symbol of youthful idealism. Historians rate him above average, though his mystique often exceeds his concrete accomplishments."
+  },
+  {
+    "id": 36,
+    "number": 36,
+    "fullName": "Lyndon B. Johnson",
+    "nickname": "LBJ",
+    "party": "Democrat",
+    "era": "Modern Presidency",
+    "term": { "start": "1963", "end": "1969" },
+    "legacySummary": "Passed landmark civil rights and Great Society legislation while escalating the Vietnam War, which ultimately divided the nation.",
+    "consensusRating": "Above Average",
+    "score": 65,
+    "scoreBreakdown": { "leadership": 78, "domesticPolicy": 90, "foreignPolicy": 30, "character": 45, "legacy": 75 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/37_Lyndon_Johnson_3x4.jpg",
+    "born": "August 27, 1908",
+    "died": "January 22, 1973",
+    "birthState": "Texas",
+    "vicePresidents": ["Hubert Humphrey"],
+    "previousRole": "Vice President; Senate Majority Leader",
+    "notableQuote": "We shall overcome.",
+    "keyAchievements": [
+      { "title": "Civil Rights Act of 1964", "description": "Signed the landmark law banning discrimination based on race, color, religion, sex, or national origin.", "year": "1964", "impact": "positive" },
+      { "title": "Voting Rights Act of 1965", "description": "Outlawed discriminatory voting practices, enabling millions of African Americans to exercise their right to vote.", "year": "1965", "impact": "positive" },
+      { "title": "Medicare and Medicaid", "description": "Created health insurance programs for the elderly and low-income Americans, transforming healthcare access.", "year": "1965", "impact": "positive" },
+      { "title": "Great Society Programs", "description": "Launched ambitious anti-poverty, education, and environmental programs including Head Start and the Elementary and Secondary Education Act.", "year": "1965", "impact": "positive" },
+      { "title": "Vietnam War Escalation", "description": "Escalated U.S. military involvement in Vietnam from 16,000 advisors to over 500,000 troops, dividing the nation.", "year": "1965", "impact": "negative" }
+    ],
+    "controversies": [
+      "The Vietnam War became the defining tragedy of his presidency, costing 58,000 American lives.",
+      "The Gulf of Tonkin Resolution was based on disputed intelligence, giving Johnson broad war powers.",
+      "His crude personal style and manipulative political tactics alienated many allies."
+    ],
+    "funFacts": [
+      "He took the oath of office on Air Force One just hours after Kennedy's assassination, with Jackie Kennedy standing beside him.",
+      "He owned an amphibious car and enjoyed startling guests by driving it into a lake while pretending the brakes had failed.",
+      "He passed more landmark legislation than any president since FDR."
+    ],
+    "evaluation": "Lyndon Johnson's presidency represents the ultimate paradox of American leadership. His domestic achievements — civil rights legislation, Medicare, Medicaid, and the Great Society — constitute the most ambitious legislative agenda since the New Deal and transformed millions of lives. Yet the Vietnam War destroyed his presidency, divided the nation, and overshadowed his domestic legacy. He is perhaps the most consequential and most tragic president of the 20th century's second half."
+  },
+  {
+    "id": 37,
+    "number": 37,
+    "fullName": "Richard Nixon",
+    "nickname": "Tricky Dick",
+    "party": "Republican",
+    "era": "Modern Presidency",
+    "term": { "start": "1969", "end": "1974" },
+    "legacySummary": "Opened relations with China and ended Vietnam involvement but resigned in disgrace over the Watergate scandal.",
+    "consensusRating": "Below Average",
+    "score": 33,
+    "scoreBreakdown": { "leadership": 50, "domesticPolicy": 45, "foreignPolicy": 65, "character": 10, "legacy": 30 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Richard_M._Nixon%2C_ca._1935_-_1982_-_NARA_-_530679.jpg",
+    "born": "January 9, 1913",
+    "died": "April 22, 1994",
+    "birthState": "California",
+    "vicePresidents": ["Spiro Agnew", "Gerald Ford"],
+    "previousRole": "Vice President; U.S. Senator from California",
+    "notableQuote": "I am not a crook.",
+    "keyAchievements": [
+      { "title": "Opening to China", "description": "Made a historic visit to Communist China, fundamentally reshaping Cold War geopolitics and global diplomacy.", "year": "1972", "impact": "positive" },
+      { "title": "EPA Creation", "description": "Established the Environmental Protection Agency and signed the Clean Air Act, launching modern environmental regulation.", "year": "1970", "impact": "positive" },
+      { "title": "Vietnam War Withdrawal", "description": "Negotiated the Paris Peace Accords, ending direct U.S. military involvement in Vietnam.", "year": "1973", "impact": "mixed" },
+      { "title": "Watergate Scandal", "description": "His involvement in covering up the break-in at Democratic headquarters led to his resignation — the only presidential resignation in history.", "year": "1974", "impact": "negative" }
+    ],
+    "controversies": [
+      "Watergate remains the defining presidential scandal — Nixon resigned to avoid certain impeachment and removal.",
+      "He secretly bombed Cambodia without congressional authorization, expanding the Vietnam War.",
+      "His 'Southern Strategy' exploited racial tensions for political gain, reshaping American politics."
+    ],
+    "funFacts": [
+      "He is the only president to resign from office.",
+      "He was an accomplished pianist and once performed on 'The Jack Paar Show.'",
+      "He is the only person to be elected twice as vice president and twice as president."
+    ],
+    "evaluation": "Richard Nixon was a brilliant strategist whose foreign policy achievements — particularly the opening to China — reshaped the global order. His domestic record included notable achievements like the EPA and clean air legislation. However, the Watergate scandal represents the most egregious abuse of presidential power in American history. His resignation saved the nation from a constitutional crisis but permanently destroyed public trust in government. His legacy is a study in how exceptional talent can be undone by fatal character flaws."
+  },
+  {
+    "id": 38,
+    "number": 38,
+    "fullName": "Gerald Ford",
+    "nickname": "Accidental President",
+    "party": "Republican",
+    "era": "Modern Presidency",
+    "term": { "start": "1974", "end": "1977" },
+    "legacySummary": "Restored stability after Watergate by pardoning Nixon and guiding the nation through economic stagflation.",
+    "consensusRating": "Below Average",
+    "score": 39,
+    "scoreBreakdown": { "leadership": 40, "domesticPolicy": 35, "foreignPolicy": 40, "character": 60, "legacy": 30 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Gerald_Ford_presidential_portrait_%28cropped_2%29.jpg",
+    "born": "July 14, 1913",
+    "died": "December 26, 2006",
+    "birthState": "Nebraska",
+    "vicePresidents": ["Nelson Rockefeller"],
+    "previousRole": "Vice President; House Minority Leader",
+    "notableQuote": "Our long national nightmare is over.",
+    "keyAchievements": [
+      { "title": "Nixon Pardon", "description": "Pardoned Richard Nixon for all Watergate-related offenses, a decision initially unpopular but later seen by many as necessary for national healing.", "year": "1974", "impact": "mixed" },
+      { "title": "Helsinki Accords", "description": "Signed the Helsinki Accords, advancing human rights in the Soviet bloc and helping legitimize dissident movements.", "year": "1975", "impact": "positive" },
+      { "title": "Restoration of Trust", "description": "Brought decency and transparency back to the Oval Office after the trauma of Watergate.", "year": "1974", "impact": "positive" }
+    ],
+    "controversies": [
+      "The Nixon pardon was intensely unpopular and likely cost Ford the 1976 election.",
+      "He oversaw the fall of Saigon and the chaotic end of U.S. involvement in Vietnam.",
+      "His 'Whip Inflation Now' campaign was widely mocked as ineffective."
+    ],
+    "funFacts": [
+      "He was the only president never elected to either the presidency or the vice presidency.",
+      "He was a star football player at the University of Michigan and turned down offers from the NFL.",
+      "He survived two assassination attempts within 17 days in September 1975."
+    ],
+    "evaluation": "Gerald Ford's presidency was defined by the impossible challenge of healing the nation after Watergate. The Nixon pardon was politically devastating but is now widely seen as a necessary act of statesmanship. His personal decency and transparency restored faith in the office. However, he was unable to solve the economic problems of stagflation, and the fall of Saigon occurred on his watch. He is rated below average as a president but highly regarded for his character."
+  },
+  {
+    "id": 39,
+    "number": 39,
+    "fullName": "Jimmy Carter",
+    "nickname": "The Peanut Farmer",
+    "party": "Democrat",
+    "era": "Modern Presidency",
+    "term": { "start": "1977", "end": "1981" },
+    "legacySummary": "Championed human rights abroad and brokered the Camp David Accords but struggled with inflation and the Iran hostage crisis.",
+    "consensusRating": "Below Average",
+    "score": 36,
+    "scoreBreakdown": { "leadership": 30, "domesticPolicy": 28, "foreignPolicy": 50, "character": 90, "legacy": 35 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/JimmyCarterPortrait2.jpg",
+    "born": "October 1, 1924",
+    "died": "December 29, 2024",
+    "birthState": "Georgia",
+    "vicePresidents": ["Walter Mondale"],
+    "previousRole": "Governor of Georgia",
+    "notableQuote": "Human rights is the soul of our foreign policy.",
+    "keyAchievements": [
+      { "title": "Camp David Accords", "description": "Brokered the historic peace agreement between Egypt and Israel, the first peace treaty between Israel and an Arab nation.", "year": "1978", "impact": "positive" },
+      { "title": "Panama Canal Treaties", "description": "Negotiated the transfer of the Panama Canal to Panama, improving U.S.-Latin American relations.", "year": "1977", "impact": "positive" },
+      { "title": "Department of Energy and Education", "description": "Created two new cabinet departments to address energy policy and education.", "year": "1979", "impact": "positive" },
+      { "title": "Iran Hostage Crisis", "description": "444-day captivity of American embassy personnel in Iran dominated the end of his presidency and undermined public confidence.", "year": "1979", "impact": "negative" }
+    ],
+    "controversies": [
+      "The Iran hostage crisis lasted 444 days and became a symbol of American impotence.",
+      "Rampant inflation and an energy crisis plagued his entire term.",
+      "His 'malaise speech' (he never used that word) was criticized as blaming the American people."
+    ],
+    "funFacts": [
+      "He was the first president born in a hospital.",
+      "He won the Nobel Peace Prize in 2002 for his post-presidential humanitarian work.",
+      "He taught Sunday School regularly for decades after his presidency."
+    ],
+    "evaluation": "Jimmy Carter's presidency is generally rated below average despite the landmark Camp David Accords. Rampant inflation, the energy crisis, and the Iran hostage crisis overwhelmed his administration. His emphasis on human rights in foreign policy was morally significant but inconsistently applied. Ironically, his post-presidential career — decades of humanitarian work, conflict mediation, and a Nobel Peace Prize — is far more admired than his time in office. He is widely regarded as a better person than he was a president."
+  },
+  {
+    "id": 40,
+    "number": 40,
+    "fullName": "Ronald Reagan",
+    "nickname": "The Gipper",
+    "party": "Republican",
+    "era": "Modern Presidency",
+    "term": { "start": "1981", "end": "1989" },
+    "legacySummary": "Revitalized conservatism, cut taxes, expanded military spending, and helped bring about the end of the Cold War.",
+    "consensusRating": "Near Great",
+    "score": 73,
+    "scoreBreakdown": { "leadership": 85, "domesticPolicy": 60, "foreignPolicy": 78, "character": 70, "legacy": 80 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Portrait_of_President_Reagan_1981.jpg",
+    "born": "February 6, 1911",
+    "died": "June 5, 2004",
+    "birthState": "Illinois",
+    "vicePresidents": ["George H. W. Bush"],
+    "previousRole": "Governor of California; Actor",
+    "notableQuote": "Mr. Gorbachev, tear down this wall!",
+    "keyAchievements": [
+      { "title": "Cold War Endgame", "description": "His military buildup and diplomatic engagement with Gorbachev contributed to the end of the Cold War and the fall of the Berlin Wall.", "year": "1987", "impact": "positive" },
+      { "title": "Tax Reform Act", "description": "Signed sweeping tax reform that simplified the tax code and reduced top marginal rates.", "year": "1986", "impact": "mixed" },
+      { "title": "Economic Recovery", "description": "Presided over the longest peacetime economic expansion at that time, following a deep recession.", "year": "1983", "impact": "positive" },
+      { "title": "INF Treaty", "description": "Signed the Intermediate-Range Nuclear Forces Treaty with the Soviet Union, eliminating an entire class of nuclear weapons.", "year": "1987", "impact": "positive" }
+    ],
+    "controversies": [
+      "The Iran-Contra affair involved illegally selling arms to Iran and funneling profits to Nicaraguan rebels.",
+      "His tax cuts tripled the national debt from $1 trillion to $2.9 trillion.",
+      "His slow response to the AIDS crisis was widely criticized as callous."
+    ],
+    "funFacts": [
+      "He was the oldest president at the time of his inauguration (69) and left office at 77.",
+      "He survived an assassination attempt in 1981, joking with surgeons: 'I hope you're all Republicans.'",
+      "He was the only president who had been a professional actor and head of a labor union (Screen Actors Guild)."
+    ],
+    "evaluation": "Ronald Reagan is the most consequential conservative president of the 20th century. His role in ending the Cold War and his restoration of American economic confidence are his greatest achievements. His communication skills and optimistic vision reinvigorated the presidency after a period of malaise. However, the Iran-Contra scandal, the ballooning national debt, and his neglect of the AIDS crisis are significant criticisms. He remains a polarizing figure whose legacy continues to shape American politics."
+  },
+  {
+    "id": 41,
+    "number": 41,
+    "fullName": "George H. W. Bush",
+    "nickname": "Poppy",
+    "party": "Republican",
+    "era": "Post-Cold War",
+    "term": { "start": "1989", "end": "1993" },
+    "legacySummary": "Led a coalition victory in the Gulf War and oversaw the peaceful dissolution of the Soviet Union.",
+    "consensusRating": "Above Average",
+    "score": 60,
+    "scoreBreakdown": { "leadership": 65, "domesticPolicy": 45, "foreignPolicy": 80, "character": 72, "legacy": 55 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/George_H._W._Bush_presidential_portrait_%28cropped%29.jpg",
+    "born": "June 12, 1924",
+    "died": "November 30, 2018",
+    "birthState": "Massachusetts",
+    "vicePresidents": ["Dan Quayle"],
+    "previousRole": "Vice President; CIA Director; Ambassador to the United Nations",
+    "notableQuote": "A thousand points of light.",
+    "keyAchievements": [
+      { "title": "Gulf War Coalition Victory", "description": "Assembled a 34-nation coalition that liberated Kuwait from Iraqi invasion in a swift military campaign.", "year": "1991", "impact": "positive" },
+      { "title": "Americans with Disabilities Act", "description": "Signed landmark civil rights legislation protecting people with disabilities from discrimination.", "year": "1990", "impact": "positive" },
+      { "title": "German Reunification", "description": "Skillfully managed the peaceful reunification of Germany and the dissolution of the Soviet Union.", "year": "1990", "impact": "positive" },
+      { "title": "Clean Air Act Amendments", "description": "Signed significant strengthening of clean air regulations, including acid rain provisions.", "year": "1990", "impact": "positive" }
+    ],
+    "controversies": [
+      "He broke his famous 'Read my lips: no new taxes' pledge, raising taxes to address the deficit.",
+      "His response to domestic economic recession was seen as detached and insufficient.",
+      "He pardoned several Iran-Contra figures on his way out of office."
+    ],
+    "funFacts": [
+      "He was the youngest naval aviator when he received his wings at age 18 during WWII.",
+      "He celebrated his 90th birthday by skydiving.",
+      "He and his wife Barbara were married for 73 years — the longest presidential marriage in history."
+    ],
+    "evaluation": "George H. W. Bush was one of the most experienced foreign policy presidents and his management of the end of the Cold War was masterful. The Gulf War was a decisive military success, and the ADA was a lasting domestic achievement. However, his inability to connect with voters on domestic economic issues and his broken tax pledge cost him re-election. He is increasingly recognized as a steady, skilled foreign policy president whose domestic leadership was less effective."
+  },
+  {
+    "id": 42,
+    "number": 42,
+    "fullName": "Bill Clinton",
+    "nickname": "Slick Willie",
+    "party": "Democrat",
+    "era": "Post-Cold War",
+    "term": { "start": "1993", "end": "2001" },
+    "legacySummary": "Presided over economic prosperity and budget surpluses but was impeached over the Lewinsky scandal.",
+    "consensusRating": "Above Average",
+    "score": 63,
+    "scoreBreakdown": { "leadership": 65, "domesticPolicy": 75, "foreignPolicy": 55, "character": 40, "legacy": 65 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Bill_Clinton.jpg",
+    "born": "August 19, 1946",
+    "died": null,
+    "birthState": "Arkansas",
+    "vicePresidents": ["Al Gore"],
+    "previousRole": "Governor of Arkansas",
+    "notableQuote": "There is nothing wrong with America that cannot be cured by what is right with America.",
+    "keyAchievements": [
+      { "title": "Balanced Budget and Surplus", "description": "Achieved the first federal budget surplus in nearly 30 years, paying down the national debt.", "year": "1998", "impact": "positive" },
+      { "title": "NAFTA Implementation", "description": "Signed the North American Free Trade Agreement, creating the world's largest free trade zone.", "year": "1993", "impact": "mixed" },
+      { "title": "Economic Prosperity", "description": "Presided over the longest peacetime economic expansion in history, with 22 million new jobs created.", "year": "1999", "impact": "positive" },
+      { "title": "Family and Medical Leave Act", "description": "Signed legislation requiring employers to provide unpaid leave for family and medical emergencies.", "year": "1993", "impact": "positive" }
+    ],
+    "controversies": [
+      "He was impeached by the House for perjury and obstruction of justice related to the Monica Lewinsky scandal.",
+      "His failure to intervene in the Rwandan genocide is considered a significant moral failing.",
+      "NAFTA was blamed for manufacturing job losses in the Midwest."
+    ],
+    "funFacts": [
+      "He was the third-youngest president when inaugurated at age 46.",
+      "He is an accomplished saxophone player and performed on 'The Arsenio Hall Show' during his campaign.",
+      "He was the second president to be impeached, but was acquitted by the Senate."
+    ],
+    "evaluation": "Bill Clinton presided over an era of remarkable economic prosperity, with balanced budgets, low unemployment, and rising wages. His 'Third Way' centrism reshaped the Democratic Party. However, the Lewinsky scandal and his impeachment consumed his second term and diminished his moral authority. His failure to act during the Rwandan genocide and the mixed legacy of welfare reform are significant criticisms. He is rated above average, with strong economic marks tempered by personal misconduct."
+  },
+  {
+    "id": 43,
+    "number": 43,
+    "fullName": "George W. Bush",
+    "nickname": "Dubya",
+    "party": "Republican",
+    "era": "Contemporary Era",
+    "term": { "start": "2001", "end": "2009" },
+    "legacySummary": "Responded to 9/11 with the War on Terror, invading Afghanistan and Iraq while expanding homeland security.",
+    "consensusRating": "Below Average",
+    "score": 33,
+    "scoreBreakdown": { "leadership": 45, "domesticPolicy": 30, "foreignPolicy": 25, "character": 50, "legacy": 28 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/George-W-Bush.jpeg",
+    "born": "July 6, 1946",
+    "died": null,
+    "birthState": "Connecticut",
+    "vicePresidents": ["Dick Cheney"],
+    "previousRole": "Governor of Texas",
+    "notableQuote": "Whether we bring our enemies to justice, or bring justice to our enemies, justice will be done.",
+    "keyAchievements": [
+      { "title": "Post-9/11 Response", "description": "United the nation after the September 11 attacks and launched the war in Afghanistan to dismantle al-Qaeda.", "year": "2001", "impact": "mixed" },
+      { "title": "PEPFAR", "description": "Created the President's Emergency Plan for AIDS Relief, saving an estimated 25 million lives in Africa.", "year": "2003", "impact": "positive" },
+      { "title": "No Child Left Behind", "description": "Signed education reform legislation requiring standardized testing and accountability for schools.", "year": "2002", "impact": "mixed" },
+      { "title": "Iraq War", "description": "Invaded Iraq based on flawed intelligence about weapons of mass destruction, leading to a long and costly occupation.", "year": "2003", "impact": "negative" }
+    ],
+    "controversies": [
+      "The Iraq War was launched based on faulty intelligence about weapons of mass destruction that did not exist.",
+      "The response to Hurricane Katrina was widely condemned as inadequate.",
+      "Enhanced interrogation techniques (torture) and warrantless surveillance raised serious civil liberties concerns."
+    ],
+    "funFacts": [
+      "He is one of only two sons of a former president to become president himself (the other is John Quincy Adams).",
+      "He was a co-owner of the Texas Rangers baseball team before entering politics.",
+      "He took up painting after his presidency and has had several exhibitions of his work."
+    ],
+    "evaluation": "George W. Bush's presidency was defined by the 9/11 attacks and his response to them. His initial leadership after the attacks was widely praised, but the Iraq War — launched on false pretenses — proved to be one of the most costly foreign policy errors in American history. PEPFAR stands as a major humanitarian achievement. The 2008 financial crisis closed his presidency on a deeply negative note. He is generally rated below average, with his foreign policy failures outweighing his domestic achievements."
+  },
+  {
+    "id": 44,
+    "number": 44,
+    "fullName": "Barack Obama",
+    "nickname": "No Drama Obama",
+    "party": "Democrat",
+    "era": "Contemporary Era",
+    "term": { "start": "2009", "end": "2017" },
+    "legacySummary": "First African American president who passed the Affordable Care Act and navigated the Great Recession recovery.",
+    "consensusRating": "Above Average",
+    "score": 62,
+    "scoreBreakdown": { "leadership": 70, "domesticPolicy": 68, "foreignPolicy": 55, "character": 78, "legacy": 65 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/President_Barack_Obama.jpg",
+    "born": "August 4, 1961",
+    "died": null,
+    "birthState": "Hawaii",
+    "vicePresidents": ["Joe Biden"],
+    "previousRole": "U.S. Senator from Illinois",
+    "notableQuote": "Yes we can.",
+    "keyAchievements": [
+      { "title": "Affordable Care Act", "description": "Signed the most significant healthcare reform since Medicare, extending coverage to over 20 million uninsured Americans.", "year": "2010", "impact": "positive" },
+      { "title": "Economic Recovery", "description": "Steered the nation through the Great Recession with the American Recovery and Reinvestment Act, stabilizing the economy.", "year": "2009", "impact": "positive" },
+      { "title": "Operation Neptune Spear", "description": "Authorized the special forces raid that killed Osama bin Laden, the mastermind of the 9/11 attacks.", "year": "2011", "impact": "positive" },
+      { "title": "Paris Climate Agreement", "description": "Led U.S. participation in the landmark global climate agreement to reduce greenhouse gas emissions.", "year": "2015", "impact": "positive" }
+    ],
+    "controversies": [
+      "The rollout of Healthcare.gov was plagued by technical failures.",
+      "His use of drone strikes in counterterrorism raised significant legal and ethical concerns.",
+      "Republicans blocked many of his legislative priorities, including a Supreme Court nomination."
+    ],
+    "funFacts": [
+      "He was the first African American president of the United States.",
+      "He won the Nobel Peace Prize in 2009, in his first year of office.",
+      "He is left-handed, joining a notable group of left-handed presidents."
+    ],
+    "evaluation": "Barack Obama's historic election as the first African American president was a transformative moment for the nation. The Affordable Care Act expanded healthcare access to millions, and his stewardship of the economic recovery prevented a second Great Depression. The killing of Osama bin Laden was a major foreign policy success. His presidency faced unprecedented partisan opposition, limiting his legislative achievements in his second term. He is rated above average with a legacy still being evaluated."
+  },
+  {
+    "id": 45,
+    "number": 45,
+    "fullName": "Donald Trump",
+    "nickname": "The Donald",
+    "party": "Republican",
+    "era": "Contemporary Era",
+    "term": { "start": "2017", "end": "2021" },
+    "legacySummary": "Disruptive populist who cut taxes, appointed three Supreme Court justices, and was impeached twice — the second time for incitement of insurrection after the January 6 Capitol riot.",
+    "consensusRating": "Below Average",
+    "score": 28,
+    "scoreBreakdown": { "leadership": 25, "domesticPolicy": 35, "foreignPolicy": 20, "character": 15, "legacy": 30 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Donald_Trump_official_portrait.jpg",
+    "born": "June 14, 1946",
+    "died": null,
+    "birthState": "New York",
+    "vicePresidents": ["Mike Pence"],
+    "previousRole": "Business Executive; Television Personality",
+    "notableQuote": "Make America Great Again.",
+    "keyAchievements": [
+      { "title": "Tax Cuts and Jobs Act", "description": "Signed the largest tax overhaul in 30 years, reducing corporate rates and temporarily cutting individual rates.", "year": "2017", "impact": "mixed" },
+      { "title": "Operation Warp Speed", "description": "Accelerated COVID-19 vaccine development, producing effective vaccines in record time.", "year": "2020", "impact": "positive" },
+      { "title": "Abraham Accords", "description": "Brokered normalization agreements between Israel and several Arab states.", "year": "2020", "impact": "positive" },
+      { "title": "Three Supreme Court Appointments", "description": "Appointed Neil Gorsuch, Brett Kavanaugh, and Amy Coney Barrett, shifting the Court's ideological balance for a generation.", "year": "2020", "impact": "mixed" }
+    ],
+    "controversies": [
+      "He was impeached twice — first for abuse of power regarding Ukraine, then for incitement of insurrection on January 6, 2021.",
+      "His handling of the COVID-19 pandemic was widely criticized as erratic and insufficiently focused.",
+      "He refused to accept the results of the 2020 election and encouraged the January 6 Capitol riot."
+    ],
+    "funFacts": [
+      "He was the first president with no prior political or military experience.",
+      "He was the third president to be impeached and the only one to be impeached twice.",
+      "He is the first president since Grover Cleveland to win a second non-consecutive term."
+    ],
+    "evaluation": "Donald Trump's first term was defined by norm-breaking disruption, populist rhetoric, and deep polarization. Operation Warp Speed was a genuine achievement that saved millions of lives. The Tax Cuts and Jobs Act and three Supreme Court appointments reshaped domestic policy. However, two impeachments, the chaotic pandemic response, and the January 6 Capitol riot represent unprecedented challenges to democratic norms. Historians are divided, but early scholarly assessments place him in the below-average category."
+  },
+  {
+    "id": 46,
+    "number": 46,
+    "fullName": "Joe Biden",
+    "nickname": "Amtrak Joe",
+    "party": "Democrat",
+    "era": "Contemporary Era",
+    "term": { "start": "2021", "end": "2025" },
+    "legacySummary": "Oversaw pandemic recovery legislation, infrastructure investment, and renewed NATO solidarity following Russias invasion of Ukraine.",
+    "consensusRating": "Average",
+    "score": 50,
+    "scoreBreakdown": { "leadership": 50, "domesticPolicy": 58, "foreignPolicy": 52, "character": 55, "legacy": 45 },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Joe_Biden_presidential_portrait.jpg",
+    "born": "November 20, 1942",
+    "died": null,
+    "birthState": "Pennsylvania",
+    "vicePresidents": ["Kamala Harris"],
+    "previousRole": "Vice President; U.S. Senator from Delaware (36 years)",
+    "notableQuote": "America is an idea — the most powerful idea in the history of the world.",
+    "keyAchievements": [
+      { "title": "Infrastructure Investment and Jobs Act", "description": "Signed a bipartisan $1.2 trillion infrastructure package investing in roads, bridges, broadband, and clean energy.", "year": "2021", "impact": "positive" },
+      { "title": "Inflation Reduction Act", "description": "Signed the largest climate investment in U.S. history while also lowering prescription drug costs.", "year": "2022", "impact": "positive" },
+      { "title": "NATO Expansion", "description": "Led the Western response to Russia's invasion of Ukraine and oversaw Finland and Sweden joining NATO.", "year": "2022", "impact": "positive" },
+      { "title": "American Rescue Plan", "description": "Signed $1.9 trillion in pandemic relief spending to accelerate economic recovery.", "year": "2021", "impact": "mixed" }
+    ],
+    "controversies": [
+      "Persistent concerns about his age and cognitive fitness led to his unprecedented decision to drop out of the 2024 race.",
+      "The chaotic withdrawal from Afghanistan in August 2021 drew widespread criticism.",
+      "Rising inflation during 2021-2023 eroded public confidence in his economic management."
+    ],
+    "funFacts": [
+      "At 78, he was the oldest person to be inaugurated as president.",
+      "He is the first president from Delaware.",
+      "Kamala Harris was the first woman, first Black person, and first Asian American to serve as vice president."
+    ],
+    "evaluation": "Joe Biden's presidency featured significant legislative achievements, including the largest infrastructure investment in decades and the most ambitious climate legislation in American history. His leadership in rallying NATO against Russian aggression was widely praised. However, inflation, the Afghanistan withdrawal, and concerns about his age overshadowed these accomplishments. His decision to step aside from the 2024 race was historically unprecedented. Early assessments place him in the average range with notable legislative achievements."
+  },
+  {
+    "id": 47,
+    "number": 47,
+    "fullName": "Donald Trump",
+    "nickname": "The Donald",
+    "party": "Republican",
+    "era": "Contemporary Era",
+    "term": { "start": "2025", "end": "Incumbent" },
+    "legacySummary": "Returned to office as the second president to serve non-consecutive terms, pursuing an agenda of tariffs, deregulation, and immigration enforcement.",
+    "consensusRating": "Too Early",
+    "score": null,
+    "scoreBreakdown": { "leadership": null, "domesticPolicy": null, "foreignPolicy": null, "character": null, "legacy": null },
+    "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Donald_Trump_official_portrait.jpg",
+    "born": "June 14, 1946",
+    "died": null,
+    "birthState": "New York",
+    "vicePresidents": ["JD Vance"],
+    "previousRole": "45th President of the United States",
+    "notableQuote": "Make America Great Again.",
+    "keyAchievements": [
+      { "title": "Second Non-Consecutive Term", "description": "Became only the second president in history to win a non-consecutive term, following Grover Cleveland.", "year": "2025", "impact": "mixed" },
+      { "title": "DOGE Government Efficiency Initiative", "description": "Launched the Department of Government Efficiency initiative to reduce federal spending and streamline government operations.", "year": "2025", "impact": "mixed" }
+    ],
+    "controversies": [
+      "His presidency is ongoing and a full assessment of controversies is premature.",
+      "His tariff policies have generated debate over their economic impact."
+    ],
+    "funFacts": [
+      "He is the second president to serve non-consecutive terms, joining Grover Cleveland.",
+      "He is the oldest person to take the presidential oath at 78 years old.",
+      "JD Vance is one of the youngest vice presidents in modern history."
+    ],
+    "evaluation": "Donald Trump's second term is ongoing and cannot yet be fully evaluated. His return to office as only the second president to serve non-consecutive terms is historically significant. His agenda of tariffs, immigration enforcement, and government efficiency initiatives represents a continuation of the populist approach from his first term. A comprehensive assessment must await the completion of his presidency."
+  }
+]
