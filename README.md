@@ -1,16 +1,21 @@
-# React + Vite
+# The American Presidency
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive reference to the 47 presidencies of the United States: profiles, key events, quotations, and two published expert surveys shown side by side.
 
-Currently, two official plugins are available:
+## Run it
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```
+npm install
+npm run dev       # local site
+npm run verify    # data checks
+npm run build     # production build in dist/
+```
 
-## React Compiler
+## Where the data comes from
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Ratings**: 2024 Presidential Greatness Project expert survey (45 people) and C-SPAN Historians Survey 2021 (44 people). Exact figures, scales and caveats are in `sources/surveys.json`. The site never averages the two.
+- **Quotations**: each has its occasion and date in `src/data/presidents.json` (`quoteSource`, `quoteStatus`).
+- **Portraits**: loaded from Wikimedia Commons (still to do: store them with the site).
+- **Texts**: written for this site. `CORRECTIONS.md` lists what the December 2026 fact-check changed.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The "positive / mixed / negative" labels on events are an editorial judgement, not data.

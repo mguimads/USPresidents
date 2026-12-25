@@ -1,0 +1,907 @@
+{
+ "apsa2024": {
+  "title": "2024 Presidential Greatness Project Expert Survey",
+  "authors": "Brandon Rottinghaus and Justin S. Vaughn",
+  "scale": "0-100 (0 = failure, 50 = average, 100 = great), mean of expert ratings",
+  "fielded": "15 November - 31 December 2023",
+  "responses": 154,
+  "note": "Table 1 of the official results. The report's text gives Lincoln as 95.03, its table 93.87; the table is used here. Donald Trump's rating covers his first term only. Joe Biden was rated while still in office. Grover Cleveland has one rating for both terms.",
+  "ratings": {
+   "Abraham Lincoln": [
+    1,
+    93.87
+   ],
+   "Franklin D. Roosevelt": [
+    2,
+    90.83
+   ],
+   "George Washington": [
+    3,
+    90.32
+   ],
+   "Theodore Roosevelt": [
+    4,
+    78.58
+   ],
+   "Thomas Jefferson": [
+    5,
+    77.53
+   ],
+   "Harry S. Truman": [
+    6,
+    75.34
+   ],
+   "Barack Obama": [
+    7,
+    73.8
+   ],
+   "Dwight D. Eisenhower": [
+    8,
+    73.73
+   ],
+   "Lyndon B. Johnson": [
+    9,
+    72.86
+   ],
+   "John F. Kennedy": [
+    10,
+    68.37
+   ],
+   "James Madison": [
+    11,
+    67.16
+   ],
+   "Bill Clinton": [
+    12,
+    66.42
+   ],
+   "John Adams": [
+    13,
+    62.66
+   ],
+   "Joe Biden": [
+    14,
+    62.66
+   ],
+   "Woodrow Wilson": [
+    15,
+    61.8
+   ],
+   "Ronald Reagan": [
+    16,
+    61.62
+   ],
+   "Ulysses S. Grant": [
+    17,
+    60.93
+   ],
+   "James Monroe": [
+    18,
+    60.15
+   ],
+   "George H. W. Bush": [
+    19,
+    58.54
+   ],
+   "John Quincy Adams": [
+    20,
+    55.41
+   ],
+   "Andrew Jackson": [
+    21,
+    54.7
+   ],
+   "Jimmy Carter": [
+    22,
+    54.26
+   ],
+   "William Howard Taft": [
+    23,
+    51.67
+   ],
+   "William McKinley": [
+    24,
+    51.23
+   ],
+   "James K. Polk": [
+    25,
+    49.83
+   ],
+   "Grover Cleveland": [
+    26,
+    48.31
+   ],
+   "Gerald Ford": [
+    27,
+    46.09
+   ],
+   "Martin Van Buren": [
+    28,
+    45.46
+   ],
+   "Rutherford B. Hayes": [
+    29,
+    41.15
+   ],
+   "James A. Garfield": [
+    30,
+    40.98
+   ],
+   "Benjamin Harrison": [
+    31,
+    40.64
+   ],
+   "George W. Bush": [
+    32,
+    40.43
+   ],
+   "Chester A. Arthur": [
+    33,
+    39.61
+   ],
+   "Calvin Coolidge": [
+    34,
+    39.38
+   ],
+   "Richard Nixon": [
+    35,
+    36.41
+   ],
+   "Herbert Hoover": [
+    36,
+    34.08
+   ],
+   "John Tyler": [
+    37,
+    32.99
+   ],
+   "Zachary Taylor": [
+    38,
+    32.97
+   ],
+   "Millard Fillmore": [
+    39,
+    30.33
+   ],
+   "Warren G. Harding": [
+    40,
+    27.76
+   ],
+   "William Henry Harrison": [
+    41,
+    26.01
+   ],
+   "Franklin Pierce": [
+    42,
+    24.6
+   ],
+   "Andrew Johnson": [
+    43,
+    21.56
+   ],
+   "James Buchanan": [
+    44,
+    16.71
+   ],
+   "Donald Trump": [
+    45,
+    10.92
+   ]
+  }
+ },
+ "cspan2021": {
+  "title": "C-SPAN Historians Survey of Presidential Leadership 2021",
+  "scale": "0-1000, total of ten leadership categories",
+  "responses": 142,
+  "note": "Covers the 44 people who had completed a presidency by 2021. Joe Biden was not included. No newer edition had been published when this was checked (December 2026).",
+  "ratings": {
+   "Abraham Lincoln": [
+    1,
+    897
+   ],
+   "George Washington": [
+    2,
+    851
+   ],
+   "Franklin D. Roosevelt": [
+    3,
+    841
+   ],
+   "Theodore Roosevelt": [
+    4,
+    785
+   ],
+   "Dwight D. Eisenhower": [
+    5,
+    734
+   ],
+   "Harry S. Truman": [
+    6,
+    713
+   ],
+   "Thomas Jefferson": [
+    7,
+    704
+   ],
+   "John F. Kennedy": [
+    8,
+    699
+   ],
+   "Ronald Reagan": [
+    9,
+    681
+   ],
+   "Barack Obama": [
+    10,
+    664
+   ],
+   "Lyndon B. Johnson": [
+    11,
+    654
+   ],
+   "James Monroe": [
+    12,
+    643
+   ],
+   "Woodrow Wilson": [
+    13,
+    617
+   ],
+   "William McKinley": [
+    14,
+    612
+   ],
+   "John Adams": [
+    15,
+    609
+   ],
+   "James Madison": [
+    16,
+    604
+   ],
+   "John Quincy Adams": [
+    17,
+    603
+   ],
+   "James K. Polk": [
+    18,
+    599
+   ],
+   "Bill Clinton": [
+    19,
+    594
+   ],
+   "Ulysses S. Grant": [
+    20,
+    590
+   ],
+   "George H. W. Bush": [
+    21,
+    585
+   ],
+   "Andrew Jackson": [
+    22,
+    568
+   ],
+   "William Howard Taft": [
+    23,
+    543
+   ],
+   "Calvin Coolidge": [
+    24,
+    535
+   ],
+   "Grover Cleveland": [
+    25,
+    523
+   ],
+   "Jimmy Carter": [
+    26,
+    506
+   ],
+   "James A. Garfield": [
+    27,
+    506
+   ],
+   "Gerald Ford": [
+    28,
+    498
+   ],
+   "George W. Bush": [
+    29,
+    495
+   ],
+   "Chester A. Arthur": [
+    30,
+    472
+   ],
+   "Richard Nixon": [
+    31,
+    464
+   ],
+   "Benjamin Harrison": [
+    32,
+    462
+   ],
+   "Rutherford B. Hayes": [
+    33,
+    456
+   ],
+   "Martin Van Buren": [
+    34,
+    455
+   ],
+   "Zachary Taylor": [
+    35,
+    449
+   ],
+   "Herbert Hoover": [
+    36,
+    396
+   ],
+   "Warren G. Harding": [
+    37,
+    388
+   ],
+   "Millard Fillmore": [
+    38,
+    378
+   ],
+   "John Tyler": [
+    39,
+    354
+   ],
+   "William Henry Harrison": [
+    40,
+    354
+   ],
+   "Donald Trump": [
+    41,
+    312
+   ],
+   "Franklin Pierce": [
+    42,
+    312
+   ],
+   "Andrew Johnson": [
+    43,
+    230
+   ],
+   "James Buchanan": [
+    44,
+    227
+   ]
+  },
+  "categories": {
+   "Abraham Lincoln": {
+    "publicPersuasion": 2,
+    "crisisLeadership": 1,
+    "economicManagement": 1,
+    "moralAuthority": 1,
+    "internationalRelations": 3,
+    "administrativeSkills": 1,
+    "relationsWithCongress": 4,
+    "visionAgenda": 1,
+    "equalJustice": 1,
+    "contextOfTimes": 1
+   },
+   "George Washington": {
+    "publicPersuasion": 4,
+    "crisisLeadership": 2,
+    "economicManagement": 2,
+    "moralAuthority": 2,
+    "internationalRelations": 2,
+    "administrativeSkills": 2,
+    "relationsWithCongress": 1,
+    "visionAgenda": 2,
+    "equalJustice": 14,
+    "contextOfTimes": 2
+   },
+   "Franklin D. Roosevelt": {
+    "publicPersuasion": 1,
+    "crisisLeadership": 3,
+    "economicManagement": 3,
+    "moralAuthority": 3,
+    "internationalRelations": 1,
+    "administrativeSkills": 3,
+    "relationsWithCongress": 3,
+    "visionAgenda": 3,
+    "equalJustice": 9,
+    "contextOfTimes": 3
+   },
+   "Theodore Roosevelt": {
+    "publicPersuasion": 3,
+    "crisisLeadership": 4,
+    "economicManagement": 4,
+    "moralAuthority": 5,
+    "internationalRelations": 4,
+    "administrativeSkills": 5,
+    "relationsWithCongress": 7,
+    "visionAgenda": 4,
+    "equalJustice": 11,
+    "contextOfTimes": 4
+   },
+   "Dwight D. Eisenhower": {
+    "publicPersuasion": 11,
+    "crisisLeadership": 6,
+    "economicManagement": 6,
+    "moralAuthority": 4,
+    "internationalRelations": 5,
+    "administrativeSkills": 4,
+    "relationsWithCongress": 6,
+    "visionAgenda": 16,
+    "equalJustice": 12,
+    "contextOfTimes": 7
+   },
+   "Harry S. Truman": {
+    "publicPersuasion": 14,
+    "crisisLeadership": 5,
+    "economicManagement": 8,
+    "moralAuthority": 9,
+    "internationalRelations": 7,
+    "administrativeSkills": 8,
+    "relationsWithCongress": 14,
+    "visionAgenda": 13,
+    "equalJustice": 4,
+    "contextOfTimes": 5
+   },
+   "Thomas Jefferson": {
+    "publicPersuasion": 7,
+    "crisisLeadership": 8,
+    "economicManagement": 11,
+    "moralAuthority": 11,
+    "internationalRelations": 11,
+    "administrativeSkills": 6,
+    "relationsWithCongress": 5,
+    "visionAgenda": 6,
+    "equalJustice": 20,
+    "contextOfTimes": 6
+   },
+   "John F. Kennedy": {
+    "publicPersuasion": 6,
+    "crisisLeadership": 7,
+    "economicManagement": 7,
+    "moralAuthority": 16,
+    "internationalRelations": 15,
+    "administrativeSkills": 18,
+    "relationsWithCongress": 11,
+    "visionAgenda": 7,
+    "equalJustice": 7,
+    "contextOfTimes": 9
+   },
+   "Ronald Reagan": {
+    "publicPersuasion": 5,
+    "crisisLeadership": 9,
+    "economicManagement": 15,
+    "moralAuthority": 13,
+    "internationalRelations": 9,
+    "administrativeSkills": 30,
+    "relationsWithCongress": 8,
+    "visionAgenda": 5,
+    "equalJustice": 22,
+    "contextOfTimes": 8
+   },
+   "Barack Obama": {
+    "publicPersuasion": 9,
+    "crisisLeadership": 17,
+    "economicManagement": 9,
+    "moralAuthority": 6,
+    "internationalRelations": 21,
+    "administrativeSkills": 14,
+    "relationsWithCongress": 32,
+    "visionAgenda": 12,
+    "equalJustice": 3,
+    "contextOfTimes": 10
+   },
+   "Lyndon B. Johnson": {
+    "publicPersuasion": 16,
+    "crisisLeadership": 21,
+    "economicManagement": 18,
+    "moralAuthority": 24,
+    "internationalRelations": 39,
+    "administrativeSkills": 7,
+    "relationsWithCongress": 2,
+    "visionAgenda": 8,
+    "equalJustice": 2,
+    "contextOfTimes": 13
+   },
+   "James Monroe": {
+    "publicPersuasion": 17,
+    "crisisLeadership": 14,
+    "economicManagement": 17,
+    "moralAuthority": 14,
+    "internationalRelations": 6,
+    "administrativeSkills": 10,
+    "relationsWithCongress": 9,
+    "visionAgenda": 14,
+    "equalJustice": 25,
+    "contextOfTimes": 11
+   },
+   "Woodrow Wilson": {
+    "publicPersuasion": 12,
+    "crisisLeadership": 11,
+    "economicManagement": 12,
+    "moralAuthority": 19,
+    "internationalRelations": 13,
+    "administrativeSkills": 11,
+    "relationsWithCongress": 18,
+    "visionAgenda": 9,
+    "equalJustice": 37,
+    "contextOfTimes": 15
+   },
+   "William McKinley": {
+    "publicPersuasion": 15,
+    "crisisLeadership": 15,
+    "economicManagement": 13,
+    "moralAuthority": 21,
+    "internationalRelations": 16,
+    "administrativeSkills": 12,
+    "relationsWithCongress": 10,
+    "visionAgenda": 18,
+    "equalJustice": 26,
+    "contextOfTimes": 14
+   },
+   "John Adams": {
+    "publicPersuasion": 22,
+    "crisisLeadership": 18,
+    "economicManagement": 10,
+    "moralAuthority": 8,
+    "internationalRelations": 14,
+    "administrativeSkills": 19,
+    "relationsWithCongress": 22,
+    "visionAgenda": 20,
+    "equalJustice": 13,
+    "contextOfTimes": 18
+   },
+   "James Madison": {
+    "publicPersuasion": 19,
+    "crisisLeadership": 19,
+    "economicManagement": 20,
+    "moralAuthority": 12,
+    "internationalRelations": 22,
+    "administrativeSkills": 16,
+    "relationsWithCongress": 12,
+    "visionAgenda": 15,
+    "equalJustice": 21,
+    "contextOfTimes": 12
+   },
+   "John Quincy Adams": {
+    "publicPersuasion": 26,
+    "crisisLeadership": 23,
+    "economicManagement": 14,
+    "moralAuthority": 10,
+    "internationalRelations": 10,
+    "administrativeSkills": 17,
+    "relationsWithCongress": 29,
+    "visionAgenda": 17,
+    "equalJustice": 10,
+    "contextOfTimes": 22
+   },
+   "James K. Polk": {
+    "publicPersuasion": 13,
+    "crisisLeadership": 12,
+    "economicManagement": 16,
+    "moralAuthority": 28,
+    "internationalRelations": 17,
+    "administrativeSkills": 9,
+    "relationsWithCongress": 13,
+    "visionAgenda": 11,
+    "equalJustice": 35,
+    "contextOfTimes": 17
+   },
+   "Bill Clinton": {
+    "publicPersuasion": 10,
+    "crisisLeadership": 20,
+    "economicManagement": 5,
+    "moralAuthority": 38,
+    "internationalRelations": 19,
+    "administrativeSkills": 22,
+    "relationsWithCongress": 23,
+    "visionAgenda": 19,
+    "equalJustice": 8,
+    "contextOfTimes": 20
+   },
+   "Ulysses S. Grant": {
+    "publicPersuasion": 18,
+    "crisisLeadership": 16,
+    "economicManagement": 28,
+    "moralAuthority": 17,
+    "internationalRelations": 18,
+    "administrativeSkills": 36,
+    "relationsWithCongress": 16,
+    "visionAgenda": 21,
+    "equalJustice": 6,
+    "contextOfTimes": 16
+   },
+   "George H. W. Bush": {
+    "publicPersuasion": 25,
+    "crisisLeadership": 10,
+    "economicManagement": 23,
+    "moralAuthority": 15,
+    "internationalRelations": 8,
+    "administrativeSkills": 13,
+    "relationsWithCongress": 17,
+    "visionAgenda": 28,
+    "equalJustice": 15,
+    "contextOfTimes": 21
+   },
+   "Andrew Jackson": {
+    "publicPersuasion": 8,
+    "crisisLeadership": 13,
+    "economicManagement": 25,
+    "moralAuthority": 32,
+    "internationalRelations": 23,
+    "administrativeSkills": 27,
+    "relationsWithCongress": 24,
+    "visionAgenda": 10,
+    "equalJustice": 39,
+    "contextOfTimes": 19
+   },
+   "William Howard Taft": {
+    "publicPersuasion": 28,
+    "crisisLeadership": 26,
+    "economicManagement": 19,
+    "moralAuthority": 22,
+    "internationalRelations": 20,
+    "administrativeSkills": 15,
+    "relationsWithCongress": 20,
+    "visionAgenda": 26,
+    "equalJustice": 19,
+    "contextOfTimes": 23
+   },
+   "Calvin Coolidge": {
+    "publicPersuasion": 21,
+    "crisisLeadership": 27,
+    "economicManagement": 21,
+    "moralAuthority": 18,
+    "internationalRelations": 27,
+    "administrativeSkills": 21,
+    "relationsWithCongress": 15,
+    "visionAgenda": 27,
+    "equalJustice": 24,
+    "contextOfTimes": 24
+   },
+   "Grover Cleveland": {
+    "publicPersuasion": 20,
+    "crisisLeadership": 24,
+    "economicManagement": 22,
+    "moralAuthority": 25,
+    "internationalRelations": 24,
+    "administrativeSkills": 23,
+    "relationsWithCongress": 25,
+    "visionAgenda": 22,
+    "equalJustice": 29,
+    "contextOfTimes": 25
+   },
+   "Jimmy Carter": {
+    "publicPersuasion": 35,
+    "crisisLeadership": 35,
+    "economicManagement": 37,
+    "moralAuthority": 7,
+    "internationalRelations": 28,
+    "administrativeSkills": 34,
+    "relationsWithCongress": 34,
+    "visionAgenda": 24,
+    "equalJustice": 5,
+    "contextOfTimes": 30
+   },
+   "James A. Garfield": {
+    "publicPersuasion": 24,
+    "crisisLeadership": 30,
+    "economicManagement": 26,
+    "moralAuthority": 23,
+    "internationalRelations": 36,
+    "administrativeSkills": 28,
+    "relationsWithCongress": 26,
+    "visionAgenda": 29,
+    "equalJustice": 16,
+    "contextOfTimes": 27
+   },
+   "Gerald Ford": {
+    "publicPersuasion": 37,
+    "crisisLeadership": 25,
+    "economicManagement": 33,
+    "moralAuthority": 20,
+    "internationalRelations": 25,
+    "administrativeSkills": 29,
+    "relationsWithCongress": 19,
+    "visionAgenda": 35,
+    "equalJustice": 17,
+    "contextOfTimes": 26
+   },
+   "George W. Bush": {
+    "publicPersuasion": 23,
+    "crisisLeadership": 22,
+    "economicManagement": 35,
+    "moralAuthority": 26,
+    "internationalRelations": 38,
+    "administrativeSkills": 33,
+    "relationsWithCongress": 21,
+    "visionAgenda": 25,
+    "equalJustice": 18,
+    "contextOfTimes": 29
+   },
+   "Chester A. Arthur": {
+    "publicPersuasion": 34,
+    "crisisLeadership": 31,
+    "economicManagement": 27,
+    "moralAuthority": 31,
+    "internationalRelations": 33,
+    "administrativeSkills": 24,
+    "relationsWithCongress": 27,
+    "visionAgenda": 31,
+    "equalJustice": 27,
+    "contextOfTimes": 28
+   },
+   "Richard Nixon": {
+    "publicPersuasion": 27,
+    "crisisLeadership": 28,
+    "economicManagement": 24,
+    "moralAuthority": 41,
+    "internationalRelations": 12,
+    "administrativeSkills": 26,
+    "relationsWithCongress": 38,
+    "visionAgenda": 23,
+    "equalJustice": 28,
+    "contextOfTimes": 35
+   },
+   "Benjamin Harrison": {
+    "publicPersuasion": 36,
+    "crisisLeadership": 32,
+    "economicManagement": 31,
+    "moralAuthority": 27,
+    "internationalRelations": 29,
+    "administrativeSkills": 32,
+    "relationsWithCongress": 30,
+    "visionAgenda": 34,
+    "equalJustice": 23,
+    "contextOfTimes": 31
+   },
+   "Rutherford B. Hayes": {
+    "publicPersuasion": 30,
+    "crisisLeadership": 33,
+    "economicManagement": 29,
+    "moralAuthority": 33,
+    "internationalRelations": 30,
+    "administrativeSkills": 31,
+    "relationsWithCongress": 31,
+    "visionAgenda": 33,
+    "equalJustice": 31,
+    "contextOfTimes": 32
+   },
+   "Martin Van Buren": {
+    "publicPersuasion": 29,
+    "crisisLeadership": 34,
+    "economicManagement": 39,
+    "moralAuthority": 34,
+    "internationalRelations": 26,
+    "administrativeSkills": 25,
+    "relationsWithCongress": 28,
+    "visionAgenda": 30,
+    "equalJustice": 33,
+    "contextOfTimes": 33
+   },
+   "Zachary Taylor": {
+    "publicPersuasion": 31,
+    "crisisLeadership": 29,
+    "economicManagement": 30,
+    "moralAuthority": 29,
+    "internationalRelations": 31,
+    "administrativeSkills": 35,
+    "relationsWithCongress": 37,
+    "visionAgenda": 32,
+    "equalJustice": 34,
+    "contextOfTimes": 34
+   },
+   "Herbert Hoover": {
+    "publicPersuasion": 39,
+    "crisisLeadership": 40,
+    "economicManagement": 44,
+    "moralAuthority": 30,
+    "internationalRelations": 32,
+    "administrativeSkills": 20,
+    "relationsWithCongress": 36,
+    "visionAgenda": 39,
+    "equalJustice": 32,
+    "contextOfTimes": 39
+   },
+   "Warren G. Harding": {
+    "publicPersuasion": 33,
+    "crisisLeadership": 38,
+    "economicManagement": 32,
+    "moralAuthority": 40,
+    "internationalRelations": 34,
+    "administrativeSkills": 41,
+    "relationsWithCongress": 33,
+    "visionAgenda": 38,
+    "equalJustice": 30,
+    "contextOfTimes": 37
+   },
+   "Millard Fillmore": {
+    "publicPersuasion": 41,
+    "crisisLeadership": 37,
+    "economicManagement": 36,
+    "moralAuthority": 36,
+    "internationalRelations": 37,
+    "administrativeSkills": 37,
+    "relationsWithCongress": 35,
+    "visionAgenda": 41,
+    "equalJustice": 38,
+    "contextOfTimes": 36
+   },
+   "John Tyler": {
+    "publicPersuasion": 40,
+    "crisisLeadership": 36,
+    "economicManagement": 40,
+    "moralAuthority": 37,
+    "internationalRelations": 35,
+    "administrativeSkills": 38,
+    "relationsWithCongress": 41,
+    "visionAgenda": 40,
+    "equalJustice": 41,
+    "contextOfTimes": 38
+   },
+   "William Henry Harrison": {
+    "publicPersuasion": 38,
+    "crisisLeadership": 39,
+    "economicManagement": 41,
+    "moralAuthority": 35,
+    "internationalRelations": 41,
+    "administrativeSkills": 40,
+    "relationsWithCongress": 40,
+    "visionAgenda": 37,
+    "equalJustice": 36,
+    "contextOfTimes": 40
+   },
+   "Donald Trump": {
+    "publicPersuasion": 32,
+    "crisisLeadership": 41,
+    "economicManagement": 34,
+    "moralAuthority": 44,
+    "internationalRelations": 43,
+    "administrativeSkills": 44,
+    "relationsWithCongress": 42,
+    "visionAgenda": 36,
+    "equalJustice": 40,
+    "contextOfTimes": 42
+   },
+   "Franklin Pierce": {
+    "publicPersuasion": 42,
+    "crisisLeadership": 42,
+    "economicManagement": 38,
+    "moralAuthority": 39,
+    "internationalRelations": 40,
+    "administrativeSkills": 39,
+    "relationsWithCongress": 39,
+    "visionAgenda": 42,
+    "equalJustice": 42,
+    "contextOfTimes": 41
+   },
+   "Andrew Johnson": {
+    "publicPersuasion": 44,
+    "crisisLeadership": 43,
+    "economicManagement": 42,
+    "moralAuthority": 42,
+    "internationalRelations": 42,
+    "administrativeSkills": 43,
+    "relationsWithCongress": 44,
+    "visionAgenda": 43,
+    "equalJustice": 43,
+    "contextOfTimes": 43
+   },
+   "James Buchanan": {
+    "publicPersuasion": 43,
+    "crisisLeadership": 44,
+    "economicManagement": 43,
+    "moralAuthority": 43,
+    "internationalRelations": 44,
+    "administrativeSkills": 42,
+    "relationsWithCongress": 43,
+    "visionAgenda": 44,
+    "equalJustice": 44,
+    "contextOfTimes": 44
+   }
+  },
+  "categoryNote": "Rank among 44 in each category. Totals and overall ranks come from C-SPAN; category ranks come from the transcription of the C-SPAN tables on Wikipedia, whose overall ranks were checked against C-SPAN and match for all 44."
+ }
+}

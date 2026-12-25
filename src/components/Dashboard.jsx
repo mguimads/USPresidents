@@ -1,6 +1,7 @@
-import React, { useState, useMemo } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { useState, useMemo } from 'react';
+import { Link } from 'react-router-dom';
 import presidentsData from '../data/presidents.json';
+import { STANDINGS, STANDING_STYLE } from '../data/surveys';
 
 const PARTY_THEMES = {
   'Independent': { text: 'text-gray-600', border: 'border-gray-400', bg: 'bg-gray-50', badge: 'bg-gray-100 text-gray-800' },
@@ -22,7 +23,7 @@ export default function Dashboard() {
   const filterOptions = useMemo(() => {
     const parties = ['All', ...new Set(presidentsData.map(p => p.party))];
     const eras = ['All', ...new Set(presidentsData.map(p => p.era))];
-    const ratings = ['All', ...new Set(presidentsData.map(p => p.consensusRating))];
+    const ratings = ['All', ...STANDINGS];
     return { parties, eras, ratings };
   }, []);
 
@@ -36,7 +37,7 @@ export default function Dashboard() {
 
       const matchesParty = selectedParty === 'All' || president.party === selectedParty;
       const matchesEra = selectedEra === 'All' || president.era === selectedEra;
-      const matchesRating = selectedRating === 'All' || president.consensusRating === selectedRating;
+      const matchesRating = selectedRating === 'All' || president.standing === selectedRating;
 
       return matchesSearch && matchesParty && matchesEra && matchesRating;
     });
@@ -99,13 +100,13 @@ export default function Dashboard() {
           onClick={() => setIsMobileFilterOpen(!isMobileFilterOpen)}
           className="md:hidden w-full py-3 bg-presidential-blue text-white font-sans text-sm font-medium rounded shadow"
         >
-          {isMobileFilterOpen ? 'Close Engine Filters' : 'Open Engine Filters'}
+          {isMobileFilterOpen ? 'Hide filters' : 'Show filters'}
         </button>
 
         <aside className={`${isMobileFilterOpen ? 'block' : 'hidden'} md:block w-full md:w-64 shrink-0 space-y-6 transition-all duration-300`}>
           <div className="bg-white p-6 border border-presidential-blue/10 rounded-lg shadow-editorial sticky top-6">
             <div className="flex items-center justify-between border-b border-gray-100 pb-4 mb-4">
-              <h2 className="font-serif font-bold text-lg text-presidential-blue">Filter Engine</h2>
+              <h2 className="font-serif font-bold text-lg text-presidential-blue">Filters</h2>
               <button
                 onClick={resetFilters}
                 className="text-xs font-sans text-presidential-crimson hover:underline"
@@ -153,7 +154,7 @@ export default function Dashboard() {
             </div>
 
             <div>
-              <label className="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2">Historical Rating</label>
+              <label className="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2">Expert Ranking (2024)</label>
               <select
                 value={selectedRating}
                 onChange={(e) => setSelectedRating(e.target.value)}
@@ -191,7 +192,6 @@ export default function Dashboard() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
               {filteredPresidents.map((president) => {
                 const theme = PARTY_THEMES[president.party] || PARTY_THEMES['Independent'];
-                const scoreColor = president.score >= 80 ? 'text-emerald-600' : president.score >= 60 ? 'text-blue-600' : president.score >= 40 ? 'text-amber-600' : president.score != null ? 'text-red-600' : 'text-gray-400';
                 return (
                   <Link
                     to={`/president/${president.id}`}
@@ -240,13 +240,8 @@ export default function Dashboard() {
                         Era: <strong className="text-gray-600 font-medium">{president.era}</strong>
                       </span>
                       <div className="flex items-center gap-3">
-                        {president.score != null && (
-                          <span className={`text-[11px] font-mono font-bold ${scoreColor}`}>
-                            {president.score}/100
-                          </span>
-                        )}
-                        <span className="text-[11px] font-sans font-bold uppercase tracking-wider text-presidential-crimson">
-                          {president.consensusRating}
+                        <span className={`text-[11px] font-sans font-semibold px-2 py-0.5 rounded border ${STANDING_STYLE[president.standing]}`}>
+                          {president.surveys ? `Ranked ${president.surveys.apsa2024.rank} of 45` : 'Not yet rated'}
                         </span>
                       </div>
                     </div>
@@ -260,15 +255,15 @@ export default function Dashboard() {
             </div>
           ) : (
             <div className="bg-white border border-dashed border-gray-200 text-center py-16 px-4 rounded-lg shadow-editorial">
-              <p className="font-serif text-lg text-presidential-blue font-medium">No administrations match your parameters.</p>
+              <p className="font-serif text-lg text-presidential-blue font-medium">No administrations match your search.</p>
               <p className="text-xs font-sans text-gray-400 mt-1 max-w-md mx-auto">
-                Try loosening your system search queries or filters to explore alternative foundational history eras.
+                Try a shorter search or clear a filter.
               </p>
               <button
                 onClick={resetFilters}
                 className="mt-4 px-4 py-2 bg-presidential-blue text-white text-xs font-sans tracking-wide hover:bg-presidential-blue-light transition-all rounded"
               >
-                Reset Engine Parameters
+                Reset filters
               </button>
             </div>
           )}
@@ -278,7 +273,7 @@ export default function Dashboard() {
       <footer className="border-t border-presidential-blue/10 bg-white px-6 py-6 md:px-12 mt-auto">
         <div className="max-w-7xl mx-auto text-center text-xs font-sans text-gray-400">
           <p>The American Presidency &mdash; An Interactive Encyclopedic Reference</p>
-          <p className="mt-1">Click on any president card to view their full profile, evaluation, and historical analysis.</p>
+          <p className="mt-1">Rankings: 2024 Presidential Greatness Project expert survey. <Link to="/sources" className="text-presidential-blue underline">Sources and method</Link></p>
         </div>
       </footer>
     </div>

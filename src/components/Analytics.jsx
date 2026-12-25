@@ -1,6 +1,7 @@
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import presidentsData from '../data/presidents.json';
+import { CSPAN_CATEGORIES } from '../data/surveys';
 
 const PARTY_COLORS = {
   'Republican': '#dc2626',
@@ -10,17 +11,6 @@ const PARTY_COLORS = {
   'Federalist': '#059669',
   'Independent': '#6b7280',
   'National Union': '#0d9488',
-};
-
-const RATING_ORDER = ['Great', 'Near Great', 'Above Average', 'Average', 'Below Average', 'Poor', 'Too Early'];
-const RATING_COLORS = {
-  'Great': '#059669',
-  'Near Great': '#2563eb',
-  'Above Average': '#0ea5e9',
-  'Average': '#d97706',
-  'Below Average': '#ea580c',
-  'Poor': '#dc2626',
-  'Too Early': '#9ca3af',
 };
 
 function SectionCard({ title, subtitle, children, className = '' }) {
@@ -86,34 +76,8 @@ function MiniRankRow({ rank, president, score, highlight }) {
         </span>
         <span className="text-[10px] font-sans text-gray-400">{president.term.start}–{president.term.end}</span>
       </div>
-      <span className={`text-sm font-mono font-bold ${scoreColor} shrink-0`}>{score}</span>
+      <span className={`text-sm font-mono font-bold ${scoreColor} shrink-0`}>{score.toFixed(1)}</span>
     </Link>
-  );
-}
-
-function DonutChart({ segments, size = 160, strokeWidth = 24 }) {
-  const radius = (size - strokeWidth) / 2;
-  const circumference = 2 * Math.PI * radius;
-  const total = segments.reduce((s, seg) => s + seg.value, 0);
-  let offset = 0;
-
-  return (
-    <svg width={size} height={size} className="-rotate-90">
-      {segments.map((seg, i) => {
-        const segLen = (seg.value / total) * circumference;
-        const dash = `${segLen} ${circumference - segLen}`;
-        const el = (
-          <circle
-            key={i}
-            cx={size / 2} cy={size / 2} r={radius}
-            fill="none" stroke={seg.color} strokeWidth={strokeWidth}
-            strokeDasharray={dash} strokeDashoffset={-offset}
-          />
-        );
-        offset += segLen;
-        return el;
-      })}
-    </svg>
   );
 }
 
@@ -171,24 +135,22 @@ function ScatterPlot({ points, width = 700, height = 300 }) {
         return (
           <g key={i}>
             <circle cx={x} cy={y} r={5} fill={pt.color} opacity={0.85} stroke="white" strokeWidth={1.5} />
-            <title>{pt.label}: {pt.y}/100 ({pt.x})</title>
+            <title>{`${pt.label}: ${pt.y} out of 100 (${pt.x})`}</title>
           </g>
         );
       })}
-      <text x={width / 2} y={height - 2} textAnchor="middle" className="fill-gray-400" style={{ fontSize: 10 }}>Inauguration Year</text>
-      <text x={12} y={pad.top + h / 2} textAnchor="middle" transform={`rotate(-90, 12, ${pad.top + h / 2})`} className="fill-gray-400" style={{ fontSize: 10 }}>Score</text>
+      <text x={width / 2} y={height - 2} textAnchor="middle" className="fill-gray-400" style={{ fontSize: 10 }}>Year they took office</text>
+      <text x={12} y={pad.top + h / 2} textAnchor="middle" transform={`rotate(-90, 12, ${pad.top + h / 2})`} className="fill-gray-400" style={{ fontSize: 10 }}>Expert rating</text>
     </svg>
   );
 }
 
 export default function Analytics() {
   const stats = useMemo(() => {
-    const scored = presidentsData.filter(p => p.score != null);
-    const uniquePresidents = [];
+    // One entry per person: the surveys rate Cleveland's two terms together and only Trump's first term.
     const seen = new Set();
-    for (const p of scored) {
-      if (!seen.has(p.fullName)) { seen.add(p.fullName); uniquePresidents.push(p); }
-    }
+    const scored = presidentsData.filter(p => p.score != null && !seen.has(p.personKey) && seen.add(p.personKey));
+    const uniquePresidents = [...new Set(presidentsData.map(p => p.personKey))];
 
     const avgScore = scored.reduce((s, p) => s + p.score, 0) / scored.length;
     const highestScored = [...scored].sort((a, b) => b.score - a.score);
@@ -224,48 +186,37 @@ export default function Analytics() {
       worst: d.presidents.reduce((w, p) => p.score < w.score ? p : w),
     }));
 
-    const ratingDist = {};
-    presidentsData.forEach(p => {
-      ratingDist[p.consensusRating] = (ratingDist[p.consensusRating] || 0) + 1;
-    });
-
-    const breakdownAvgs = { leadership: 0, domesticPolicy: 0, foreignPolicy: 0, character: 0, legacy: 0 };
-    const breakdownScored = scored.filter(p => p.scoreBreakdown && p.scoreBreakdown.leadership != null);
-    breakdownScored.forEach(p => {
-      Object.keys(breakdownAvgs).forEach(k => { breakdownAvgs[k] += p.scoreBreakdown[k]; });
-    });
-    Object.keys(breakdownAvgs).forEach(k => { breakdownAvgs[k] /= breakdownScored.length; });
-
-    const bestByDimension = {};
-    ['leadership', 'domesticPolicy', 'foreignPolicy', 'character', 'legacy'].forEach(dim => {
-      const best = breakdownScored.reduce((b, p) => p.scoreBreakdown[dim] > b.scoreBreakdown[dim] ? p : b);
-      bestByDimension[dim] = { president: best, score: best.scoreBreakdown[dim] };
+    const inBoth = scored.filter(p => p.surveys.cspan2021);
+    // Ranks re-numbered among the 44 people rated by both surveys, so the comparison is like for like.
+    const rank2024 = new Map([...inBoth].sort((a, b) => a.surveys.apsa2024.rank - b.surveys.apsa2024.rank).map((p, i) => [p.id, i + 1]));
+    const gaps = inBoth.map(p => ({ p, a: rank2024.get(p.id), c: p.surveys.cspan2021.rank }))
+      .map(g => ({ ...g, gap: g.c - g.a }))
+      .sort((x, y) => Math.abs(y.gap) - Math.abs(x.gap)).slice(0, 10);
+    const categoryEnds = CSPAN_CATEGORIES.map(([key, label]) => {
+      const o = [...inBoth].sort((a, b) => a.surveys.cspan2021.categories[key] - b.surveys.cspan2021.categories[key]);
+      return { key, label, first: o[0], last: o[o.length - 1] };
     });
 
     const stateCount = {};
+    const born = new Set();
     presidentsData.forEach(p => {
-      if (p.birthState) {
+      if (p.birthState && !born.has(p.personKey)) {
+        born.add(p.personKey);
         const state = p.birthState.replace(' (Colony)', '');
         stateCount[state] = (stateCount[state] || 0) + 1;
       }
     });
     const topStates = Object.entries(stateCount).sort((a, b) => b[1] - a[1]).slice(0, 10);
 
-    const allAchievements = presidentsData.flatMap(p => p.keyAchievements || []);
-    const impactCounts = { positive: 0, negative: 0, mixed: 0 };
-    allAchievements.forEach(a => { if (a.impact) impactCounts[a.impact]++; });
-
-    const termLengths = scored.map(p => {
-      const start = parseInt(p.term.start);
-      const end = p.term.end === 'Incumbent' ? 2026 : parseInt(p.term.end);
-      return { ...p, years: end - start };
+    const yearsServed = {};
+    presidentsData.forEach(p => {
+      if (p.term.end !== 'Incumbent') yearsServed[p.personKey] = (yearsServed[p.personKey] || 0) + (parseInt(p.term.end) - parseInt(p.term.start));
     });
-    const multiTerm = termLengths.filter(p => p.years > 4);
-    const singleTerm = termLengths.filter(p => p.years <= 4 && p.years > 1);
-    const shortTerm = termLengths.filter(p => p.years <= 1);
-
-    const multiTermAvg = multiTerm.length > 0 ? multiTerm.reduce((s, p) => s + p.score, 0) / multiTerm.length : 0;
-    const singleTermAvg = singleTerm.length > 0 ? singleTerm.reduce((s, p) => s + p.score, 0) / singleTerm.length : 0;
+    const mean = a => a.reduce((t, p) => t + p.score, 0) / a.length;
+    const longer = scored.filter(p => yearsServed[p.personKey] > 4);
+    const upTo4 = scored.filter(p => yearsServed[p.personKey] <= 4 && yearsServed[p.personKey] > 1);
+    const brief = scored.filter(p => yearsServed[p.personKey] <= 1);
+    const longerAvg = mean(longer), upTo4Avg = mean(upTo4), briefAvg = mean(brief);
 
     const vpToPres = presidentsData.filter(p => p.previousRole && p.previousRole.toLowerCase().includes('vice president'));
 
@@ -276,20 +227,6 @@ export default function Analytics() {
       label: p.fullName,
     }));
 
-    const decadeScores = {};
-    scored.forEach(p => {
-      const decade = Math.floor(parseInt(p.term.start) / 20) * 20;
-      if (!decadeScores[decade]) decadeScores[decade] = [];
-      decadeScores[decade].push(p.score);
-    });
-
-    const controversyCounts = scored.map(p => ({
-      name: p.fullName,
-      count: (p.controversies || []).length,
-      score: p.score,
-      id: p.id,
-    })).sort((a, b) => b.count - a.count);
-
     const partyTermYears = {};
     presidentsData.forEach(p => {
       const start = parseInt(p.term.start);
@@ -299,15 +236,11 @@ export default function Analytics() {
     const partyYearEntries = Object.entries(partyTermYears).sort((a, b) => b[1] - a[1]);
 
     return {
-      scored, uniquePresidents, avgScore, top10, bottom10, median,
-      partyStats, eraStats, ratingDist, breakdownAvgs, bestByDimension,
-      topStates, impactCounts, allAchievements,
-      multiTermAvg, singleTermAvg, multiTerm, singleTerm, shortTerm,
-      vpToPres, scatterPoints, controversyCounts, partyYearEntries,
+      scored, uniquePresidents, avgScore, top10, bottom10, median, partyStats, eraStats, gaps, categoryEnds, topStates,
+      longer, upTo4, brief, longerAvg, upTo4Avg, briefAvg, vpToPres, scatterPoints, partyYearEntries,
     };
   }, []);
 
-  const maxPartyAvg = Math.max(...stats.partyStats.map(p => p.avg));
   const maxStateCount = stats.topStates[0]?.[1] || 1;
   const maxPartyYears = stats.partyYearEntries[0]?.[1] || 1;
 
@@ -322,7 +255,7 @@ export default function Analytics() {
             </svg>
             Back to Encyclopedia
           </Link>
-          <span className="text-xs font-mono text-gray-400">{stats.scored.length} administrations analyzed</span>
+          <span className="text-xs font-mono text-gray-400">{stats.scored.length} presidents rated</span>
         </div>
       </nav>
 
@@ -331,19 +264,19 @@ export default function Analytics() {
         <div className="max-w-7xl mx-auto">
           <span className="text-xs font-semibold uppercase tracking-widest text-presidential-crimson">Volume II</span>
           <h1 className="font-serif text-3xl md:text-5xl font-bold text-presidential-blue mt-1">Analytics &amp; Statistics</h1>
-          <p className="text-sm font-sans text-gray-500 mt-2 italic">Data-Driven Insights into {stats.scored.length} Administrations of American Leadership</p>
+          <p className="text-sm font-sans text-gray-500 mt-2 italic">What {stats.scored.length} presidents look like through two expert surveys. Ratings are the 2024 Presidential Greatness Project means unless stated.</p>
         </div>
       </header>
 
       {/* Key metrics row */}
       <div className="max-w-7xl mx-auto px-4 md:px-8 -mt-6">
         <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-3">
-          <StatBox label="Avg Score" value={stats.avgScore.toFixed(1)} accent />
-          <StatBox label="Median Score" value={stats.median} />
+          <StatBox label="Average rating" value={stats.avgScore.toFixed(1)} accent />
+          <StatBox label="Median rating" value={stats.median} />
           <StatBox label="Highest" value={stats.top10[0].score} sub={stats.top10[0].fullName} />
           <StatBox label="Lowest" value={stats.bottom10[0].score} sub={stats.bottom10[0].fullName} />
-          <StatBox label="Unique Presidents" value={stats.uniquePresidents.length} />
-          <StatBox label="Total Achievements" value={stats.allAchievements.length} />
+          <StatBox label="People who served" value={stats.uniquePresidents.length} />
+          <StatBox label="Expert responses" value="154" />
         </div>
       </div>
 
@@ -351,8 +284,8 @@ export default function Analytics() {
       <div className="max-w-7xl mx-auto px-4 md:px-8 py-8 space-y-8">
 
         {/* Row 1: Score Timeline + Rankings */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          <SectionCard title="Presidential Scores Over Time" subtitle="Each dot represents an administration, colored by party. Trend line shows moving average." className="lg:col-span-2">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+          <SectionCard title="Expert ratings over time" subtitle="Each dot is one president, coloured by party. The line is a five-president moving average." className="lg:col-span-2">
             <ScatterPlot points={stats.scatterPoints} />
             <div className="flex flex-wrap gap-4 mt-4 justify-center">
               {Object.entries(PARTY_COLORS).map(([party, color]) => (
@@ -364,7 +297,7 @@ export default function Analytics() {
             </div>
           </SectionCard>
 
-          <SectionCard title="Top 10 Presidents" subtitle="Ranked by overall performance score">
+          <SectionCard title="Highest rated" subtitle="2024 expert survey, out of 100">
             <div className="space-y-0.5">
               {stats.top10.map((p, i) => (
                 <MiniRankRow key={p.id} rank={i + 1} president={p} score={p.score} highlight={i < 3} />
@@ -374,8 +307,8 @@ export default function Analytics() {
         </div>
 
         {/* Row 2: Bottom 10 + Rating Distribution */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          <SectionCard title="Bottom 10 Presidents" subtitle="Lowest-scored administrations">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+          <SectionCard title="Lowest rated" subtitle="2024 expert survey, out of 100">
             <div className="space-y-0.5">
               {stats.bottom10.map((p, i) => (
                 <MiniRankRow key={p.id} rank={stats.scored.length - i} president={p} score={p.score} highlight={i < 3} />
@@ -383,36 +316,31 @@ export default function Analytics() {
             </div>
           </SectionCard>
 
-          <SectionCard title="Rating Distribution" subtitle="Historian consensus classification of all 47 administrations">
-            <div className="flex items-center gap-6">
-              <DonutChart
-                segments={RATING_ORDER.filter(r => stats.ratingDist[r]).map(r => ({
-                  value: stats.ratingDist[r],
-                  color: RATING_COLORS[r],
-                }))}
-              />
-              <div className="flex-1 space-y-2">
-                {RATING_ORDER.filter(r => stats.ratingDist[r]).map(r => (
-                  <div key={r} className="flex items-center gap-2">
-                    <span className="w-3 h-3 rounded-sm shrink-0" style={{ backgroundColor: RATING_COLORS[r] }} />
-                    <span className="text-xs font-sans text-gray-600 flex-1">{r}</span>
-                    <span className="text-xs font-mono font-semibold text-gray-700">{stats.ratingDist[r]}</span>
-                  </div>
+          <SectionCard title="Where the two surveys disagree most" subtitle="Rank among the 44 people in both. A plus sign means the 2024 survey ranks them higher than C-SPAN 2021 did">
+            <table className="w-full text-sm font-sans">
+              <thead><tr className="text-left text-xs text-gray-600"><th className="font-semibold pb-2">President</th><th className="font-semibold pb-2 text-right">2024</th><th className="font-semibold pb-2 text-right">C-SPAN</th><th className="font-semibold pb-2 text-right">Difference</th></tr></thead>
+              <tbody>
+                {stats.gaps.map(g => (
+                  <tr key={g.p.id} className="border-t border-gray-100">
+                    <td className="py-1.5"><Link to={`/president/${g.p.id}`} className="text-presidential-blue hover:underline">{g.p.fullName}</Link></td>
+                    <td className="py-1.5 text-right font-mono">{g.a}</td><td className="py-1.5 text-right font-mono">{g.c}</td>
+                    <td className="py-1.5 text-right font-mono">{g.gap > 0 ? `+${g.gap}` : `−${-g.gap}`}</td>
+                  </tr>
                 ))}
-              </div>
-            </div>
+              </tbody>
+            </table>
           </SectionCard>
         </div>
 
         {/* Row 3: Party Analysis */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-          <SectionCard title="Average Score by Party" subtitle="Which political party produced the best presidents?">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+          <SectionCard title="Average rating by party" subtitle="Small groups: a party with one or two presidents says little">
             <div className="space-y-2">
               {stats.partyStats.map(p => (
                 <HBar
                   key={p.party}
                   label={p.party}
-                  sub={`${p.count} admin${p.count > 1 ? 's' : ''}`}
+                  sub={`${p.count} president${p.count > 1 ? 's' : ''}`}
                   value={p.avg}
                   maxValue={100}
                   color={PARTY_COLORS[p.party] || '#6b7280'}
@@ -421,7 +349,7 @@ export default function Analytics() {
             </div>
           </SectionCard>
 
-          <SectionCard title="Years in Power by Party" subtitle="Total years each party held the presidency">
+          <SectionCard title="Years in power by party" subtitle="Total years each party held the presidency">
             <div className="space-y-2">
               {stats.partyYearEntries.map(([party, years]) => (
                 <HBar
@@ -438,14 +366,14 @@ export default function Analytics() {
         </div>
 
         {/* Row 4: Era Analysis + Score Dimensions */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-          <SectionCard title="Average Score by Era" subtitle="How did presidential quality vary across historical periods?">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+          <SectionCard title="Average rating by era" subtitle="Average 2024 expert rating of the presidents in each period">
             <div className="space-y-2">
               {stats.eraStats.map(e => (
                 <HBar
                   key={e.era}
                   label={e.era}
-                  sub={`${e.count} admin${e.count > 1 ? 's' : ''} · Best: ${e.best.fullName}`}
+                  sub={`${e.count} · top: ${e.best.fullName}`}
                   value={e.avg}
                   maxValue={100}
                   color="#1e3a5f"
@@ -454,34 +382,25 @@ export default function Analytics() {
             </div>
           </SectionCard>
 
-          <SectionCard title="Average Score Dimensions" subtitle="Cross-presidential averages across five evaluation categories">
-            <div className="space-y-4">
-              {[
-                { key: 'leadership', label: 'Leadership' },
-                { key: 'domesticPolicy', label: 'Domestic Policy' },
-                { key: 'foreignPolicy', label: 'Foreign Policy' },
-                { key: 'character', label: 'Character & Integrity' },
-                { key: 'legacy', label: 'Historical Legacy' },
-              ].map(dim => (
-                <div key={dim.key}>
-                  <HBar
-                    label={dim.label}
-                    value={stats.breakdownAvgs[dim.key]}
-                    maxValue={100}
-                    color={stats.breakdownAvgs[dim.key] >= 55 ? '#2563eb' : stats.breakdownAvgs[dim.key] >= 40 ? '#d97706' : '#dc2626'}
-                  />
-                  <div className="text-[10px] font-sans text-gray-400 ml-[9.5rem] mt-0.5">
-                    Best: {stats.bestByDimension[dim.key].president.fullName} ({stats.bestByDimension[dim.key].score})
-                  </div>
-                </div>
-              ))}
-            </div>
+          <SectionCard title="First and last in each category" subtitle="C-SPAN 2021 rated ten qualities of leadership separately, for 44 presidents">
+            <table className="w-full text-sm font-sans">
+              <thead><tr className="text-left text-xs text-gray-600"><th className="font-semibold pb-2">Category</th><th className="font-semibold pb-2">Ranked 1st</th><th className="font-semibold pb-2">Ranked 44th</th></tr></thead>
+              <tbody>
+                {stats.categoryEnds.map(c => (
+                  <tr key={c.key} className="border-t border-gray-100 align-top">
+                    <td className="py-1.5 pr-2 text-gray-700">{c.label}</td>
+                    <td className="py-1.5 pr-2"><Link to={`/president/${c.first.id}`} className="text-presidential-blue hover:underline">{c.first.fullName}</Link></td>
+                    <td className="py-1.5"><Link to={`/president/${c.last.id}`} className="text-presidential-blue hover:underline">{c.last.fullName}</Link></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </SectionCard>
         </div>
 
         {/* Row 5: Home States + Term Length */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-          <SectionCard title="Top Birth States" subtitle="Which states have produced the most presidents?">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+          <SectionCard title="Where presidents were born" subtitle="Number of presidents by birth state, top ten">
             <div className="space-y-2">
               {stats.topStates.map(([state, count]) => (
                 <HBar
@@ -490,68 +409,26 @@ export default function Analytics() {
                   value={count}
                   maxValue={maxStateCount}
                   color="#1e3a5f"
-                  suffix={count === 1 ? ' president' : ' presidents'}
                 />
               ))}
             </div>
           </SectionCard>
 
-          <SectionCard title="Term Length vs Performance" subtitle="Do longer-serving presidents perform better?">
-            <div className="grid grid-cols-3 gap-4 mb-6">
-              <div className="text-center p-3 rounded-lg bg-emerald-50 border border-emerald-200">
-                <div className="font-serif text-xl font-bold text-emerald-700">{stats.multiTermAvg.toFixed(1)}</div>
-                <div className="text-[10px] uppercase tracking-wider text-emerald-600 font-sans mt-1">Multi-Term Avg</div>
-                <div className="text-[10px] text-emerald-500 font-sans">{stats.multiTerm.length} presidents</div>
-              </div>
-              <div className="text-center p-3 rounded-lg bg-blue-50 border border-blue-200">
-                <div className="font-serif text-xl font-bold text-blue-700">{stats.singleTermAvg.toFixed(1)}</div>
-                <div className="text-[10px] uppercase tracking-wider text-blue-600 font-sans mt-1">Single-Term Avg</div>
-                <div className="text-[10px] text-blue-500 font-sans">{stats.singleTerm.length} presidents</div>
-              </div>
-              <div className="text-center p-3 rounded-lg bg-gray-50 border border-gray-200">
-                <div className="font-serif text-xl font-bold text-gray-700">{stats.shortTerm.length}</div>
-                <div className="text-[10px] uppercase tracking-wider text-gray-500 font-sans mt-1">Died in Office</div>
-                <div className="text-[10px] text-gray-400 font-sans">&le; 1 year served</div>
-              </div>
+          <SectionCard title="Time in office and rating" subtitle="Average 2024 expert rating by total time served">
+            <div className="space-y-2">
+              <HBar label="More than 4 years" sub={`${stats.longer.length} presidents`} value={stats.longerAvg} maxValue={100} />
+              <HBar label="About 2 to 4 years" sub={`${stats.upTo4.length} presidents`} value={stats.upTo4Avg} maxValue={100} />
+              <HBar label="Under 2 years" sub={`${stats.brief.length}, all died in office`} value={stats.briefAvg} maxValue={100} />
             </div>
-            <div className="text-xs font-sans text-gray-500 leading-relaxed border-t border-gray-100 pt-4">
-              Presidents who served multiple terms averaged <strong className="text-presidential-blue">{(stats.multiTermAvg - stats.singleTermAvg).toFixed(1)} points higher</strong> than single-term presidents.
-              This suggests that electoral validation correlates with historical performance, though causation is complex — better presidents are more likely to win re-election.
-            </div>
+            <p className="text-xs font-sans text-gray-600 leading-relaxed border-t border-gray-100 pt-4 mt-4">
+              Presidents who served longer are rated higher on average. That does not show that time in office causes it: popular presidents are more likely to be re-elected, and longer terms leave more to judge.
+            </p>
           </SectionCard>
         </div>
 
         {/* Row 6: Achievement Impact + VP Pipeline */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-          <SectionCard title="Achievement Impact Analysis" subtitle={`Breakdown of ${stats.allAchievements.length} key achievements across all presidents`}>
-            <div className="flex items-center gap-8">
-              <DonutChart
-                size={140}
-                segments={[
-                  { value: stats.impactCounts.positive, color: '#059669' },
-                  { value: stats.impactCounts.mixed, color: '#d97706' },
-                  { value: stats.impactCounts.negative, color: '#dc2626' },
-                ]}
-              />
-              <div className="flex-1 space-y-4">
-                {[
-                  { label: 'Positive Impact', count: stats.impactCounts.positive, color: '#059669', pct: ((stats.impactCounts.positive / stats.allAchievements.length) * 100).toFixed(0) },
-                  { label: 'Mixed Impact', count: stats.impactCounts.mixed, color: '#d97706', pct: ((stats.impactCounts.mixed / stats.allAchievements.length) * 100).toFixed(0) },
-                  { label: 'Negative Impact', count: stats.impactCounts.negative, color: '#dc2626', pct: ((stats.impactCounts.negative / stats.allAchievements.length) * 100).toFixed(0) },
-                ].map(item => (
-                  <div key={item.label} className="flex items-center gap-3">
-                    <span className="w-4 h-4 rounded-sm shrink-0" style={{ backgroundColor: item.color }} />
-                    <div className="flex-1">
-                      <div className="text-sm font-sans font-medium text-gray-700">{item.label}</div>
-                      <div className="text-[10px] text-gray-400 font-sans">{item.count} events ({item.pct}%)</div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </SectionCard>
-
-          <SectionCard title="VP-to-President Pipeline" subtitle={`${stats.vpToPres.length} of ${stats.uniquePresidents.length} unique presidents previously served as Vice President`}>
+        <div>
+          <SectionCard title="Vice presidents who became president" subtitle={`${stats.vpToPres.length} of ${stats.uniquePresidents.length} people previously served as Vice President`}>
             <div className="mb-4">
               <div className="flex items-end gap-1 mb-2">
                 <span className="font-serif text-3xl font-bold text-presidential-blue">
@@ -576,7 +453,7 @@ export default function Analytics() {
                     className="flex items-center justify-between py-1.5 px-2 -mx-2 rounded hover:bg-presidential-parchment/50 transition-colors no-underline"
                   >
                     <span className="text-xs font-sans text-gray-700">{p.fullName}</span>
-                    <span className={`text-xs font-mono font-bold ${scoreColor}`}>{p.score ?? 'N/A'}</span>
+                    <span className={`text-xs font-mono font-bold ${scoreColor}`}>{p.score != null ? p.score.toFixed(1) : '—'}</span>
                   </Link>
                 );
               })}
@@ -585,7 +462,7 @@ export default function Analytics() {
         </div>
 
         {/* Row 7: Score Distribution Histogram */}
-        <SectionCard title="Score Distribution" subtitle="How presidential scores are distributed across the 0-100 range">
+        <SectionCard title="How the ratings spread" subtitle="Number of presidents in each ten-point band, 2024 expert survey">
           <div className="flex items-end gap-1 h-40">
             {(() => {
               const buckets = Array(10).fill(0);
@@ -598,67 +475,13 @@ export default function Analytics() {
                 const hPct = maxBucket > 0 ? (count / maxBucket) * 100 : 0;
                 const color = i >= 8 ? '#059669' : i >= 6 ? '#2563eb' : i >= 4 ? '#d97706' : '#dc2626';
                 return (
-                  <div key={i} className="flex-1 flex flex-col items-center gap-1">
+                  <div key={i} className="flex-1 h-full flex flex-col justify-end items-center gap-1">
                     <span className="text-[10px] font-mono text-gray-500">{count > 0 ? count : ''}</span>
-                    <div className="w-full rounded-t" style={{ height: `${Math.max(hPct, 2)}%`, backgroundColor: color, minHeight: count > 0 ? 8 : 2, opacity: count > 0 ? 1 : 0.2 }} />
+                    <div className="w-full rounded-t" style={{ height: `${Math.max(hPct * 0.8, 2)}%`, backgroundColor: color, minHeight: count > 0 ? 8 : 2, opacity: count > 0 ? 1 : 0.2 }} />
                     <span className="text-[9px] font-mono text-gray-400">{i * 10}–{i * 10 + 9}</span>
                   </div>
                 );
               });
-            })()}
-          </div>
-        </SectionCard>
-
-        {/* Row 8: Fun Comparative Stats */}
-        <SectionCard title="Presidential Records &amp; Superlatives" subtitle="Notable extremes and records across all administrations">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-            {(() => {
-              const scored = stats.scored;
-              const longestTerm = presidentsData
-                .map(p => ({ ...p, years: (p.term.end === 'Incumbent' ? 2026 : parseInt(p.term.end)) - parseInt(p.term.start) }))
-                .sort((a, b) => b.years - a.years)[0];
-              const shortestTerm = presidentsData
-                .map(p => ({ ...p, years: (p.term.end === 'Incumbent' ? 2026 : parseInt(p.term.end)) - parseInt(p.term.start) }))
-                .sort((a, b) => a.years - b.years)[0];
-              const mostAchievements = presidentsData
-                .map(p => ({ ...p, achCount: (p.keyAchievements || []).length }))
-                .sort((a, b) => b.achCount - a.achCount)[0];
-              const mostControversies = presidentsData
-                .map(p => ({ ...p, contCount: (p.controversies || []).length }))
-                .sort((a, b) => b.contCount - a.contCount)[0];
-              const bestLeader = stats.bestByDimension.leadership;
-              const bestCharacter = stats.bestByDimension.character;
-              const bestFP = stats.bestByDimension.foreignPolicy;
-              const bestDP = stats.bestByDimension.domesticPolicy;
-              const bestLegacy = stats.bestByDimension.legacy;
-
-              const highest = stats.top10[0];
-              const lowest = stats.bottom10[0];
-              const records = [
-                { title: 'Highest Overall Score', value: `${highest?.score ?? '—'}`, name: highest?.fullName, id: highest?.id },
-                { title: 'Lowest Overall Score', value: `${lowest?.score ?? '—'}`, name: lowest?.fullName, id: lowest?.id },
-                { title: 'Best Leadership', value: `${bestLeader.score}`, name: bestLeader.president.fullName, id: bestLeader.president.id },
-                { title: 'Best Character', value: `${bestCharacter.score}`, name: bestCharacter.president.fullName, id: bestCharacter.president.id },
-                { title: 'Best Foreign Policy', value: `${bestFP.score}`, name: bestFP.president.fullName, id: bestFP.president.id },
-                { title: 'Best Domestic Policy', value: `${bestDP.score}`, name: bestDP.president.fullName, id: bestDP.president.id },
-                { title: 'Strongest Legacy', value: `${bestLegacy.score}`, name: bestLegacy.president.fullName, id: bestLegacy.president.id },
-                { title: 'Longest Term', value: `${longestTerm.years} yrs`, name: longestTerm.fullName, id: longestTerm.id },
-                { title: 'Shortest Term', value: `${shortestTerm.years} yr`, name: shortestTerm.fullName, id: shortestTerm.id },
-                { title: 'Most Achievements', value: `${mostAchievements.achCount}`, name: mostAchievements.fullName, id: mostAchievements.id },
-                { title: 'Most Controversies', value: `${mostControversies.contCount}`, name: mostControversies.fullName, id: mostControversies.id },
-                { title: 'VP to President', value: `${stats.vpToPres.length}`, name: 'out of ' + stats.uniquePresidents.length },
-              ];
-              return records.map((rec, i) => (
-                <Link
-                  key={i}
-                  to={rec.id ? `/president/${rec.id}` : '#'}
-                  className="bg-presidential-parchment/50 border border-presidential-blue/5 rounded-lg p-4 hover:shadow-editorial transition-all no-underline group"
-                >
-                  <div className="text-[10px] uppercase tracking-widest text-gray-400 font-sans">{rec.title}</div>
-                  <div className="font-serif text-xl font-bold text-presidential-blue mt-1 group-hover:text-presidential-crimson transition-colors">{rec.value}</div>
-                  <div className="text-xs font-sans text-gray-500 mt-0.5">{rec.name}</div>
-                </Link>
-              ));
             })()}
           </div>
         </SectionCard>
@@ -671,6 +494,7 @@ export default function Analytics() {
           <Link to="/" className="text-xs font-sans text-presidential-blue hover:text-presidential-crimson transition-colors">
             &larr; Return to The American Presidency Encyclopedia
           </Link>
+          <Link to="/sources" className="ml-6 text-xs font-sans text-presidential-blue underline">Sources and method</Link>
         </div>
       </footer>
     </div>

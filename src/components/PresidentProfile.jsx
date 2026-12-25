@@ -1,6 +1,7 @@
 import { useParams, Link } from 'react-router-dom';
 import { useEffect } from 'react';
 import presidentsData from '../data/presidents.json';
+import { APSA, CSPAN, CSPAN_CATEGORIES, STANDING_STYLE } from '../data/surveys';
 
 const PARTY_COLORS = {
   'Independent': { accent: '#6b7280', bg: '#f9fafb', ring: 'ring-gray-300' },
@@ -12,73 +13,49 @@ const PARTY_COLORS = {
   'National Union': { accent: '#0d9488', bg: '#f0fdfa', ring: 'ring-teal-300' },
 };
 
-const RATING_LABELS = {
-  'Great': { color: 'text-emerald-700', bg: 'bg-emerald-50 border-emerald-200' },
-  'Near Great': { color: 'text-blue-700', bg: 'bg-blue-50 border-blue-200' },
-  'Above Average': { color: 'text-sky-700', bg: 'bg-sky-50 border-sky-200' },
-  'Average': { color: 'text-amber-700', bg: 'bg-amber-50 border-amber-200' },
-  'Below Average': { color: 'text-orange-700', bg: 'bg-orange-50 border-orange-200' },
-  'Poor': { color: 'text-red-700', bg: 'bg-red-50 border-red-200' },
-  'Too Early': { color: 'text-gray-500', bg: 'bg-gray-50 border-gray-200' },
-};
-
-function ScoreRing({ score, size = 120, strokeWidth = 8 }) {
-  if (score === null || score === undefined) {
-    return (
-      <div className="flex flex-col items-center gap-1">
-        <div
-          className="rounded-full border-4 border-dashed border-gray-300 flex items-center justify-center"
-          style={{ width: size, height: size }}
-        >
-          <span className="text-gray-400 font-serif text-sm">TBD</span>
-        </div>
-        <span className="text-[10px] uppercase tracking-widest text-gray-400 font-sans">Too Early</span>
-      </div>
-    );
-  }
-
-  const radius = (size - strokeWidth) / 2;
-  const circumference = 2 * Math.PI * radius;
-  const offset = circumference - (score / 100) * circumference;
-  const color = score >= 80 ? '#059669' : score >= 60 ? '#2563eb' : score >= 40 ? '#d97706' : '#dc2626';
-
+function SurveyPanel({ president }) {
+  const s = president.surveys;
+  if (!s) return <p className="text-xs font-sans text-gray-600">Not yet rated. Both surveys were taken before this term, and the 2024 one covers Donald Trump’s first term only.</p>;
   return (
-    <div className="flex flex-col items-center gap-1">
-      <div className="relative" style={{ width: size, height: size }}>
-        <svg width={size} height={size} className="-rotate-90">
-          <circle
-            cx={size / 2} cy={size / 2} r={radius}
-            fill="none" stroke="#e5e7eb" strokeWidth={strokeWidth}
-          />
-          <circle
-            cx={size / 2} cy={size / 2} r={radius}
-            fill="none" stroke={color} strokeWidth={strokeWidth}
-            strokeDasharray={circumference} strokeDashoffset={offset}
-            strokeLinecap="round"
-            className="transition-all duration-1000 ease-out"
-          />
-        </svg>
-        <div className="absolute inset-0 flex items-center justify-center">
-          <span className="font-serif text-2xl font-bold" style={{ color }}>{score}</span>
+    <div className="w-full space-y-5">
+      <div className="grid grid-cols-2 gap-3 text-center">
+        <div className="rounded-lg border border-presidential-blue/10 bg-presidential-parchment/40 p-3">
+          <div className="font-serif text-2xl font-bold text-presidential-blue">{s.apsa2024.rank}<span className="text-sm font-normal text-gray-500"> of {APSA.of}</span></div>
+          <div className="text-[11px] font-sans text-gray-600 mt-1">{APSA.short}</div>
+          <div className="text-[11px] font-mono text-gray-600">{s.apsa2024.rating.toFixed(1)} / 100</div>
+        </div>
+        <div className="rounded-lg border border-presidential-blue/10 bg-presidential-parchment/40 p-3">
+          {s.cspan2021 ? <>
+            <div className="font-serif text-2xl font-bold text-presidential-blue">{s.cspan2021.rank}<span className="text-sm font-normal text-gray-500"> of {CSPAN.of}</span></div>
+            <div className="text-[11px] font-sans text-gray-600 mt-1">{CSPAN.short}</div>
+            <div className="text-[11px] font-mono text-gray-600">{s.cspan2021.score} / 1000</div>
+          </> : <>
+            <div className="font-serif text-2xl font-bold text-gray-400">—</div>
+            <div className="text-[11px] font-sans text-gray-600 mt-1">Not in {CSPAN.short}</div>
+          </>}
         </div>
       </div>
-      <span className="text-[10px] uppercase tracking-widest text-gray-400 font-sans">Overall Score</span>
+      {s.cspan2021 && (
+        <div>
+          <h3 className="text-xs font-sans font-semibold text-gray-700 mb-2">C-SPAN 2021, rank among 44</h3>
+          <div className="space-y-2">
+            {CSPAN_CATEGORIES.map(([k, label]) => <RankBar key={k} label={label} rank={s.cspan2021.categories[k]} />)}
+          </div>
+        </div>
+      )}
+      <p className="text-[11px] font-sans text-gray-600 leading-relaxed">
+        Expert opinion, not fact. {president.fullName === 'Grover Cleveland' && 'Both surveys rate his two terms together. '}{president.id === 45 && 'Covers the first term only. '}<Link to="/sources" className="text-presidential-blue underline">How these were measured</Link>
+      </p>
     </div>
   );
 }
 
-function MiniBar({ label, value, maxValue = 100 }) {
-  if (value === null || value === undefined) return null;
-  const pct = (value / maxValue) * 100;
-  const color = value >= 75 ? 'bg-emerald-500' : value >= 50 ? 'bg-blue-500' : value >= 30 ? 'bg-amber-500' : 'bg-red-500';
-
+function RankBar({ label, rank }) {
   return (
-    <div className="flex items-center gap-3">
-      <span className="text-xs font-sans text-gray-500 w-28 shrink-0">{label}</span>
-      <div className="flex-1 h-2 bg-gray-100 rounded-full overflow-hidden">
-        <div className={`h-full rounded-full ${color} transition-all duration-700 ease-out`} style={{ width: `${pct}%` }} />
-      </div>
-      <span className="text-xs font-mono text-gray-600 w-8 text-right">{value}</span>
+    <div className="flex items-center gap-2">
+      <span className="text-[11px] font-sans text-gray-600 w-36 shrink-0">{label}</span>
+      <div className="flex-1 h-2 bg-gray-100 rounded-full overflow-hidden"><div className="h-full rounded-full bg-presidential-blue" style={{ width: `${((45 - rank) / 44) * 100}%` }} /></div>
+      <span className="text-xs font-mono text-gray-700 w-6 text-right">{rank}</span>
     </div>
   );
 }
@@ -121,7 +98,6 @@ export default function PresidentProfile() {
   }
 
   const partyStyle = PARTY_COLORS[president.party] || PARTY_COLORS['Independent'];
-  const ratingStyle = RATING_LABELS[president.consensusRating] || RATING_LABELS['Average'];
   const currentIndex = presidentsData.findIndex(p => p.id === president.id);
   const prevPresident = currentIndex > 0 ? presidentsData[currentIndex - 1] : null;
   const nextPresident = currentIndex < presidentsData.length - 1 ? presidentsData[currentIndex + 1] : null;
@@ -214,8 +190,8 @@ export default function PresidentProfile() {
               >
                 {president.party}
               </span>
-              <span className={`text-[10px] uppercase font-bold tracking-widest px-2.5 py-1 rounded border ${ratingStyle.bg}`}>
-                {president.consensusRating}
+              <span className={`text-[10px] uppercase font-bold tracking-widest px-2.5 py-1 rounded border ${STANDING_STYLE[president.standing]}`}>
+                {president.standing}
               </span>
             </div>
 
@@ -243,7 +219,7 @@ export default function PresidentProfile() {
               )}
               {president.birthState && (
                 <div className="bg-white/80 border border-presidential-blue/10 px-3 py-2 rounded shadow-sm">
-                  <span className="text-gray-400 block text-[10px] uppercase tracking-wider">Home State</span>
+                  <span className="text-gray-400 block text-[10px] uppercase tracking-wider">Birthplace</span>
                   <span className="font-semibold text-presidential-blue">{president.birthState}</span>
                 </div>
               )}
@@ -267,8 +243,9 @@ export default function PresidentProfile() {
             {president.notableQuote && (
               <blockquote className="border-l-4 border-presidential-crimson bg-white p-6 rounded-r-lg shadow-editorial italic font-serif text-gray-700 leading-relaxed">
                 &ldquo;{president.notableQuote}&rdquo;
-                <cite className="block mt-2 text-xs font-sans not-italic text-gray-400">
-                  &mdash; {president.fullName}
+                <cite className="block mt-2 text-xs font-sans not-italic text-gray-600">
+                  &mdash; {president.fullName}. {president.quoteSource}
+                  {president.quoteStatus !== 'Sourced' && <span className="ml-2 px-1.5 py-0.5 rounded border border-amber-300 bg-amber-50 text-amber-900">{president.quoteStatus}</span>}
                 </cite>
               </blockquote>
             )}
@@ -337,19 +314,9 @@ export default function PresidentProfile() {
 
           {/* Sidebar */}
           <div className="space-y-6">
-            {/* Score ring */}
-            <div className="bg-white border border-presidential-blue/10 rounded-lg p-6 shadow-editorial flex flex-col items-center">
-              <h2 className="font-serif text-sm font-bold text-presidential-blue mb-4 self-start">Performance Score</h2>
-              <ScoreRing score={president.score} />
-              {president.scoreBreakdown && (
-                <div className="w-full mt-6 space-y-3">
-                  <MiniBar label="Leadership" value={president.scoreBreakdown.leadership} />
-                  <MiniBar label="Domestic Policy" value={president.scoreBreakdown.domesticPolicy} />
-                  <MiniBar label="Foreign Policy" value={president.scoreBreakdown.foreignPolicy} />
-                  <MiniBar label="Character" value={president.scoreBreakdown.character} />
-                  <MiniBar label="Legacy" value={president.scoreBreakdown.legacy} />
-                </div>
-              )}
+            <div className="bg-white border border-presidential-blue/10 rounded-lg p-6 shadow-editorial">
+              <h2 className="font-serif text-sm font-bold text-presidential-blue mb-4">Expert Rankings</h2>
+              <SurveyPanel president={president} />
             </div>
 
             {/* Vice Presidents */}
