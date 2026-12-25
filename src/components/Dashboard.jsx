@@ -59,7 +59,7 @@ export default function Dashboard() {
             <h1 className="font-serif text-3xl md:text-5xl font-bold text-presidential-blue mt-1">
               The American Presidency
             </h1>
-            <p className="text-sm font-sans text-gray-500 mt-2 italic">An Interactive Encyclopedic Reference</p>
+            <p className="text-sm font-sans text-gray-600 mt-2 italic">An Interactive Encyclopedic Reference</p>
           </div>
           <div className="flex items-center gap-4">
             <Link
@@ -71,7 +71,7 @@ export default function Dashboard() {
               </svg>
               Analytics
             </Link>
-            <span className="text-xs font-mono text-gray-400 hidden md:block">
+            <span className="text-xs font-mono text-gray-600 hidden md:block">
               {presidentsData.length} records
             </span>
           </div>
@@ -89,7 +89,7 @@ export default function Dashboard() {
           ].map(stat => (
             <div key={stat.label} className="px-3">
               <div className="font-serif font-bold text-presidential-blue text-lg">{stat.value}</div>
-              <div className="text-[10px] uppercase tracking-widest text-gray-400 font-sans">{stat.label}</div>
+              <div className="text-[10px] uppercase tracking-widest text-gray-600 font-sans">{stat.label}</div>
             </div>
           ))}
         </div>
@@ -116,7 +116,7 @@ export default function Dashboard() {
             </div>
 
             <div className="mb-6">
-              <label className="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2">Political Party</label>
+              <label className="block text-xs font-bold uppercase tracking-wider text-gray-600 mb-2">Political Party</label>
               <div className="flex flex-wrap gap-1.5">
                 {filterOptions.parties.map(party => (
                   <button
@@ -135,7 +135,7 @@ export default function Dashboard() {
             </div>
 
             <div className="mb-6">
-              <label className="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2">Historical Era</label>
+              <label className="block text-xs font-bold uppercase tracking-wider text-gray-600 mb-2">Historical Era</label>
               <div className="flex flex-col gap-1">
                 {filterOptions.eras.map(era => (
                   <button
@@ -154,8 +154,9 @@ export default function Dashboard() {
             </div>
 
             <div>
-              <label className="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2">Expert Ranking (2024)</label>
+              <label className="block text-xs font-bold uppercase tracking-wider text-gray-600 mb-2">Expert Ranking (2024)</label>
               <select
+                aria-label="Filter by expert ranking"
                 value={selectedRating}
                 onChange={(e) => setSelectedRating(e.target.value)}
                 className="w-full border border-gray-200 p-2 text-xs bg-white font-sans text-gray-700 rounded focus:outline-none focus:border-presidential-blue"
@@ -177,14 +178,14 @@ export default function Dashboard() {
               onChange={(e) => setSearchQuery(e.target.value)}
               className="w-full border border-presidential-blue/10 bg-white px-5 py-4 pl-12 font-sans text-sm tracking-wide focus:outline-none focus:border-presidential-blue/40 placeholder-gray-400"
             />
-            <div className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400">
+            <div className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-600">
               <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
               </svg>
             </div>
           </div>
 
-          <div className="text-xs font-sans text-gray-500 tracking-wide">
+          <div className="text-xs font-sans text-gray-600 tracking-wide">
             Showing <span className="font-bold text-presidential-blue">{filteredPresidents.length}</span> administrations matching criteria
           </div>
 
@@ -200,7 +201,7 @@ export default function Dashboard() {
                   >
                     <div>
                       <div className="flex items-center justify-between mb-3">
-                        <span className="font-mono text-xs text-gray-400">No. {president.number}</span>
+                        <span className="font-mono text-xs text-gray-600">No. {president.number}</span>
                         <span className={`text-[10px] uppercase font-bold tracking-widest px-2 py-0.5 rounded ${theme.badge}`}>
                           {president.party}
                         </span>
@@ -222,7 +223,7 @@ export default function Dashboard() {
                           <h3 className="font-serif font-bold text-xl text-presidential-blue group-hover:text-presidential-crimson transition-colors">
                             {president.fullName}
                           </h3>
-                          <p className="text-xs font-sans italic text-gray-400 mt-0.5">&ldquo;{president.nickname}&rdquo;</p>
+                          <p className="text-xs font-sans italic text-gray-600 mt-0.5">&ldquo;{president.nickname}&rdquo;</p>
 
                           <div className="text-xs font-sans font-medium text-gray-600 mt-2 bg-presidential-parchment px-2.5 py-1 rounded inline-block">
                             {president.term.start} – {president.term.end}
@@ -236,7 +237,7 @@ export default function Dashboard() {
                     </div>
 
                     <div className="border-t border-gray-100 pt-4 mt-6 flex items-center justify-between">
-                      <span className="text-[11px] font-sans text-gray-400">
+                      <span className="text-[11px] font-sans text-gray-600">
                         Era: <strong className="text-gray-600 font-medium">{president.era}</strong>
                       </span>
                       <div className="flex items-center gap-3">
@@ -246,7 +247,7 @@ export default function Dashboard() {
                       </div>
                     </div>
 
-                    <div className="mt-3 text-[10px] uppercase tracking-widest font-sans text-presidential-blue/50 group-hover:text-presidential-crimson transition-colors text-center">
+                    <div className="mt-3 text-[10px] uppercase tracking-widest font-sans text-presidential-blue/75 group-hover:text-presidential-crimson transition-colors text-center">
                       View Full Profile &rarr;
                     </div>
                   </Link>
@@ -256,7 +257,7 @@ export default function Dashboard() {
           ) : (
             <div className="bg-white border border-dashed border-gray-200 text-center py-16 px-4 rounded-lg shadow-editorial">
               <p className="font-serif text-lg text-presidential-blue font-medium">No administrations match your search.</p>
-              <p className="text-xs font-sans text-gray-400 mt-1 max-w-md mx-auto">
+              <p className="text-xs font-sans text-gray-600 mt-1 max-w-md mx-auto">
                 Try a shorter search or clear a filter.
               </p>
               <button
@@ -271,7 +272,7 @@ export default function Dashboard() {
       </div>
 
       <footer className="border-t border-presidential-blue/10 bg-white px-6 py-6 md:px-12 mt-auto">
-        <div className="max-w-7xl mx-auto text-center text-xs font-sans text-gray-400">
+        <div className="max-w-7xl mx-auto text-center text-xs font-sans text-gray-600">
           <p>The American Presidency &mdash; An Interactive Encyclopedic Reference</p>
           <p className="mt-1">Rankings: 2024 Presidential Greatness Project expert survey. <Link to="/sources" className="text-presidential-blue underline">Sources and method</Link></p>
         </div>

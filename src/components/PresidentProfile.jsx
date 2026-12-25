@@ -20,17 +20,17 @@ function SurveyPanel({ president }) {
     <div className="w-full space-y-5">
       <div className="grid grid-cols-2 gap-3 text-center">
         <div className="rounded-lg border border-presidential-blue/10 bg-presidential-parchment/40 p-3">
-          <div className="font-serif text-2xl font-bold text-presidential-blue">{s.apsa2024.rank}<span className="text-sm font-normal text-gray-500"> of {APSA.of}</span></div>
+          <div className="font-serif text-2xl font-bold text-presidential-blue">{s.apsa2024.rank}<span className="text-sm font-normal text-gray-600"> of {APSA.of}</span></div>
           <div className="text-[11px] font-sans text-gray-600 mt-1">{APSA.short}</div>
           <div className="text-[11px] font-mono text-gray-600">{s.apsa2024.rating.toFixed(1)} / 100</div>
         </div>
         <div className="rounded-lg border border-presidential-blue/10 bg-presidential-parchment/40 p-3">
           {s.cspan2021 ? <>
-            <div className="font-serif text-2xl font-bold text-presidential-blue">{s.cspan2021.rank}<span className="text-sm font-normal text-gray-500"> of {CSPAN.of}</span></div>
+            <div className="font-serif text-2xl font-bold text-presidential-blue">{s.cspan2021.rank}<span className="text-sm font-normal text-gray-600"> of {CSPAN.of}</span></div>
             <div className="text-[11px] font-sans text-gray-600 mt-1">{CSPAN.short}</div>
             <div className="text-[11px] font-mono text-gray-600">{s.cspan2021.score} / 1000</div>
           </> : <>
-            <div className="font-serif text-2xl font-bold text-gray-400">—</div>
+            <div className="font-serif text-2xl font-bold text-gray-600">—</div>
             <div className="text-[11px] font-sans text-gray-600 mt-1">Not in {CSPAN.short}</div>
           </>}
         </div>
@@ -121,7 +121,7 @@ export default function PresidentProfile() {
             {prevPresident && (
               <Link
                 to={`/president/${prevPresident.id}`}
-                className="text-xs font-sans text-gray-400 hover:text-presidential-blue transition-colors flex items-center gap-1"
+                className="text-xs font-sans text-gray-600 hover:text-presidential-blue transition-colors flex items-center gap-1"
               >
                 <svg xmlns="http://www.w3.org/2000/svg" className="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" />
@@ -133,7 +133,7 @@ export default function PresidentProfile() {
             {nextPresident && (
               <Link
                 to={`/president/${nextPresident.id}`}
-                className="text-xs font-sans text-gray-400 hover:text-presidential-blue transition-colors flex items-center gap-1"
+                className="text-xs font-sans text-gray-600 hover:text-presidential-blue transition-colors flex items-center gap-1"
               >
                 {nextPresident.fullName}
                 <svg xmlns="http://www.w3.org/2000/svg" className="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
@@ -183,7 +183,7 @@ export default function PresidentProfile() {
           {/* Header info */}
           <div className="flex-1">
             <div className="flex flex-wrap items-center gap-3 mb-2">
-              <span className="font-mono text-xs text-gray-400">No. {president.number}</span>
+              <span className="font-mono text-xs text-gray-600">No. {president.number}</span>
               <span
                 className="text-[10px] uppercase font-bold tracking-widest px-2.5 py-1 rounded"
                 style={{ backgroundColor: partyStyle.bg, color: partyStyle.accent }}
@@ -198,35 +198,35 @@ export default function PresidentProfile() {
             <h1 className="font-serif text-3xl md:text-5xl font-bold text-presidential-blue leading-tight">
               {president.fullName}
             </h1>
-            <p className="text-sm font-sans italic text-gray-400 mt-1">&ldquo;{president.nickname}&rdquo;</p>
+            <p className="text-sm font-sans italic text-gray-600 mt-1">&ldquo;{president.nickname}&rdquo;</p>
 
             <div className="flex flex-wrap gap-4 mt-4 text-xs font-sans">
               <div className="bg-white/80 border border-presidential-blue/10 px-3 py-2 rounded shadow-sm">
-                <span className="text-gray-400 block text-[10px] uppercase tracking-wider">Term</span>
+                <span className="text-gray-600 block text-[10px] uppercase tracking-wider">Term</span>
                 <span className="font-semibold text-presidential-blue">{president.term.start} – {president.term.end}</span>
               </div>
               {president.born && (
                 <div className="bg-white/80 border border-presidential-blue/10 px-3 py-2 rounded shadow-sm">
-                  <span className="text-gray-400 block text-[10px] uppercase tracking-wider">Born</span>
+                  <span className="text-gray-600 block text-[10px] uppercase tracking-wider">Born</span>
                   <span className="font-semibold text-presidential-blue">{president.born}</span>
                 </div>
               )}
               {president.died && (
                 <div className="bg-white/80 border border-presidential-blue/10 px-3 py-2 rounded shadow-sm">
-                  <span className="text-gray-400 block text-[10px] uppercase tracking-wider">Died</span>
+                  <span className="text-gray-600 block text-[10px] uppercase tracking-wider">Died</span>
                   <span className="font-semibold text-presidential-blue">{president.died}</span>
                 </div>
               )}
               {president.birthState && (
                 <div className="bg-white/80 border border-presidential-blue/10 px-3 py-2 rounded shadow-sm">
-                  <span className="text-gray-400 block text-[10px] uppercase tracking-wider">Birthplace</span>
+                  <span className="text-gray-600 block text-[10px] uppercase tracking-wider">Birthplace</span>
                   <span className="font-semibold text-presidential-blue">{president.birthState}</span>
                 </div>
               )}
             </div>
 
             {president.previousRole && (
-              <p className="text-xs font-sans text-gray-500 mt-3">
+              <p className="text-xs font-sans text-gray-600 mt-3">
                 <span className="font-semibold text-gray-600">Before Presidency:</span> {president.previousRole}
               </p>
             )}
@@ -282,7 +282,7 @@ export default function PresidentProfile() {
                     <div className="flex-1 pb-4 border-b border-gray-50 last:border-0">
                       <div className="flex items-center gap-2 mb-1">
                         <h3 className="font-sans text-sm font-semibold text-presidential-charcoal">{ach.title}</h3>
-                        {ach.year && <span className="text-[10px] font-mono text-gray-400">{ach.year}</span>}
+                        {ach.year && <span className="text-[10px] font-mono text-gray-600">{ach.year}</span>}
                         {ach.impact && <ImpactBadge impact={ach.impact} />}
                       </div>
                       {ach.description && (
@@ -341,20 +341,20 @@ export default function PresidentProfile() {
               <h2 className="font-serif text-sm font-bold text-presidential-blue mb-3">Quick Facts</h2>
               <dl className="space-y-3 text-xs font-sans">
                 <div>
-                  <dt className="text-gray-400 uppercase tracking-wider text-[10px]">Party</dt>
+                  <dt className="text-gray-600 uppercase tracking-wider text-[10px]">Party</dt>
                   <dd className="text-gray-700 font-medium mt-0.5">{president.party}</dd>
                 </div>
                 <div>
-                  <dt className="text-gray-400 uppercase tracking-wider text-[10px]">Era</dt>
+                  <dt className="text-gray-600 uppercase tracking-wider text-[10px]">Era</dt>
                   <dd className="text-gray-700 font-medium mt-0.5">{president.era}</dd>
                 </div>
                 <div>
-                  <dt className="text-gray-400 uppercase tracking-wider text-[10px]">Term</dt>
+                  <dt className="text-gray-600 uppercase tracking-wider text-[10px]">Term</dt>
                   <dd className="text-gray-700 font-medium mt-0.5">{president.term.start} – {president.term.end}</dd>
                 </div>
                 {president.previousRole && (
                   <div>
-                    <dt className="text-gray-400 uppercase tracking-wider text-[10px]">Prior Role</dt>
+                    <dt className="text-gray-600 uppercase tracking-wider text-[10px]">Prior Role</dt>
                     <dd className="text-gray-700 font-medium mt-0.5">{president.previousRole}</dd>
                   </div>
                 )}
@@ -385,11 +385,11 @@ export default function PresidentProfile() {
                 to={`/president/${prevPresident.id}`}
                 className="group flex items-center gap-3 bg-white border border-presidential-blue/10 rounded-lg px-5 py-4 shadow-editorial hover:shadow-editorial-hover transition-all"
               >
-                <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 text-gray-400 group-hover:text-presidential-blue transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 text-gray-600 group-hover:text-presidential-blue transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" />
                 </svg>
                 <div>
-                  <span className="text-[10px] uppercase tracking-wider text-gray-400 font-sans block">Previous</span>
+                  <span className="text-[10px] uppercase tracking-wider text-gray-600 font-sans block">Previous</span>
                   <span className="text-sm font-serif font-semibold text-presidential-blue group-hover:text-presidential-crimson transition-colors">
                     {prevPresident.fullName}
                   </span>
@@ -402,12 +402,12 @@ export default function PresidentProfile() {
                 className="group flex items-center gap-3 bg-white border border-presidential-blue/10 rounded-lg px-5 py-4 shadow-editorial hover:shadow-editorial-hover transition-all text-right"
               >
                 <div>
-                  <span className="text-[10px] uppercase tracking-wider text-gray-400 font-sans block">Next</span>
+                  <span className="text-[10px] uppercase tracking-wider text-gray-600 font-sans block">Next</span>
                   <span className="text-sm font-serif font-semibold text-presidential-blue group-hover:text-presidential-crimson transition-colors">
                     {nextPresident.fullName}
                   </span>
                 </div>
-                <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 text-gray-400 group-hover:text-presidential-blue transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 text-gray-600 group-hover:text-presidential-blue transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
                 </svg>
               </Link>

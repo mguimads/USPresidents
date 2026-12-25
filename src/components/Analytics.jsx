@@ -18,7 +18,7 @@ function SectionCard({ title, subtitle, children, className = '' }) {
     <section className={`bg-white border border-presidential-blue/10 rounded-lg shadow-editorial overflow-hidden ${className}`}>
       <div className="px-6 pt-6 pb-4 border-b border-gray-100">
         <h2 className="font-serif text-lg font-bold text-presidential-blue">{title}</h2>
-        {subtitle && <p className="text-xs font-sans text-gray-400 mt-1">{subtitle}</p>}
+        {subtitle && <p className="text-xs font-sans text-gray-600 mt-1">{subtitle}</p>}
       </div>
       <div className="p-6">{children}</div>
     </section>
@@ -35,7 +35,7 @@ function HBar({ label, value, maxValue, color = '#1e3a5f', suffix = '', sub, onC
     >
       <span className="text-xs font-sans text-gray-600 w-36 shrink-0 truncate group-hover:text-presidential-blue transition-colors">
         {label}
-        {sub && <span className="block text-[10px] text-gray-400 font-normal">{sub}</span>}
+        {sub && <span className="block text-[10px] text-gray-600 font-normal">{sub}</span>}
       </span>
       <div className="flex-1 h-5 bg-gray-50 rounded overflow-hidden border border-gray-100">
         <div
@@ -54,14 +54,14 @@ function StatBox({ label, value, sub, accent = false }) {
   return (
     <div className={`rounded-lg border p-4 text-center ${accent ? 'bg-presidential-blue text-white border-presidential-blue' : 'bg-white border-presidential-blue/10'}`}>
       <div className={`font-serif text-2xl font-bold ${accent ? 'text-white' : 'text-presidential-blue'}`}>{value}</div>
-      <div className={`text-[10px] uppercase tracking-widest font-sans mt-1 ${accent ? 'text-blue-200' : 'text-gray-400'}`}>{label}</div>
-      {sub && <div className={`text-[10px] font-sans mt-1 ${accent ? 'text-blue-200' : 'text-gray-500'}`}>{sub}</div>}
+      <div className={`text-[10px] uppercase tracking-widest font-sans mt-1 ${accent ? 'text-blue-200' : 'text-gray-600'}`}>{label}</div>
+      {sub && <div className={`text-[10px] font-sans mt-1 ${accent ? 'text-blue-200' : 'text-gray-600'}`}>{sub}</div>}
     </div>
   );
 }
 
 function MiniRankRow({ rank, president, score, highlight }) {
-  const scoreColor = score >= 80 ? 'text-emerald-600' : score >= 60 ? 'text-blue-600' : score >= 40 ? 'text-amber-600' : 'text-red-600';
+  const scoreColor = score >= 80 ? 'text-emerald-700' : score >= 60 ? 'text-blue-600' : score >= 40 ? 'text-amber-700' : 'text-red-600';
   return (
     <Link
       to={`/president/${president.id}`}
@@ -74,7 +74,7 @@ function MiniRankRow({ rank, president, score, highlight }) {
         <span className="text-sm font-sans font-medium text-gray-700 group-hover:text-presidential-blue transition-colors truncate block">
           {president.fullName}
         </span>
-        <span className="text-[10px] font-sans text-gray-400">{president.term.start}–{president.term.end}</span>
+        <span className="text-[10px] font-sans text-gray-600">{president.term.start}–{president.term.end}</span>
       </div>
       <span className={`text-sm font-mono font-bold ${scoreColor} shrink-0`}>{score.toFixed(1)}</span>
     </Link>
@@ -255,7 +255,7 @@ export default function Analytics() {
             </svg>
             Back to Encyclopedia
           </Link>
-          <span className="text-xs font-mono text-gray-400">{stats.scored.length} presidents rated</span>
+          <span className="text-xs font-mono text-gray-600">{stats.scored.length} presidents rated</span>
         </div>
       </nav>
 
@@ -264,7 +264,7 @@ export default function Analytics() {
         <div className="max-w-7xl mx-auto">
           <span className="text-xs font-semibold uppercase tracking-widest text-presidential-crimson">Volume II</span>
           <h1 className="font-serif text-3xl md:text-5xl font-bold text-presidential-blue mt-1">Analytics &amp; Statistics</h1>
-          <p className="text-sm font-sans text-gray-500 mt-2 italic">What {stats.scored.length} presidents look like through two expert surveys. Ratings are the 2024 Presidential Greatness Project means unless stated.</p>
+          <p className="text-sm font-sans text-gray-600 mt-2 italic">What {stats.scored.length} presidents look like through two expert surveys. Ratings are the 2024 Presidential Greatness Project means unless stated.</p>
         </div>
       </header>
 
@@ -291,7 +291,7 @@ export default function Analytics() {
               {Object.entries(PARTY_COLORS).map(([party, color]) => (
                 <div key={party} className="flex items-center gap-1.5">
                   <span className="w-3 h-3 rounded-full" style={{ backgroundColor: color }} />
-                  <span className="text-[10px] font-sans text-gray-500">{party}</span>
+                  <span className="text-[10px] font-sans text-gray-600">{party}</span>
                 </div>
               ))}
             </div>
@@ -434,7 +434,7 @@ export default function Analytics() {
                 <span className="font-serif text-3xl font-bold text-presidential-blue">
                   {((stats.vpToPres.length / stats.uniquePresidents.length) * 100).toFixed(0)}%
                 </span>
-                <span className="text-xs font-sans text-gray-400 mb-1">of presidents were former VPs</span>
+                <span className="text-xs font-sans text-gray-600 mb-1">of presidents were former VPs</span>
               </div>
               <div className="w-full h-4 bg-gray-100 rounded-full overflow-hidden">
                 <div
@@ -445,7 +445,7 @@ export default function Analytics() {
             </div>
             <div className="space-y-1 max-h-48 overflow-y-auto">
               {stats.vpToPres.map(p => {
-                const scoreColor = p.score >= 80 ? 'text-emerald-600' : p.score >= 60 ? 'text-blue-600' : p.score >= 40 ? 'text-amber-600' : p.score != null ? 'text-red-600' : 'text-gray-400';
+                const scoreColor = p.score >= 80 ? 'text-emerald-700' : p.score >= 60 ? 'text-blue-600' : p.score >= 40 ? 'text-amber-700' : p.score != null ? 'text-red-600' : 'text-gray-600';
                 return (
                   <Link
                     key={p.id}
@@ -476,9 +476,9 @@ export default function Analytics() {
                 const color = i >= 8 ? '#059669' : i >= 6 ? '#2563eb' : i >= 4 ? '#d97706' : '#dc2626';
                 return (
                   <div key={i} className="flex-1 h-full flex flex-col justify-end items-center gap-1">
-                    <span className="text-[10px] font-mono text-gray-500">{count > 0 ? count : ''}</span>
+                    <span className="text-[10px] font-mono text-gray-600">{count > 0 ? count : ''}</span>
                     <div className="w-full rounded-t" style={{ height: `${Math.max(hPct * 0.8, 2)}%`, backgroundColor: color, minHeight: count > 0 ? 8 : 2, opacity: count > 0 ? 1 : 0.2 }} />
-                    <span className="text-[9px] font-mono text-gray-400">{i * 10}–{i * 10 + 9}</span>
+                    <span className="text-[9px] font-mono text-gray-600">{i * 10}–{i * 10 + 9}</span>
                   </div>
                 );
               });
